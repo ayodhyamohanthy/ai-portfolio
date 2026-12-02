@@ -12,6 +12,11 @@ scispaceAgent:'https://scispace.com/guides/scispace-ai-research-super-agent',
 scispacePitfalls:'https://learn.scispace.com/tutorials/research-workflow-scispace-agent-discovery-writing',
 compare:'https://academiainsider.com/elicit-vs-consensus-vs-scispace/',
 pilot:'https://aiforacademic.world/blog/elicit-consensus-scispace-undermind-2026',
+jchm:'https://jchm.in/archive/volume/13/issue/2/article/27050/pdf',
+arxiv:'https://arxiv.org/abs/2312.03769',
+ph:'https://www.producthunt.com/products/typeset',
+ijels:'https://e-journal.usd.ac.id/index.php/IJELS/article/download/9146/4265',
+tay:'https://aarontay.substack.com/p/using-large-language-models-to-generate',
 ubc:'https://wiki.ubc.ca/AI-powered_search_tools_at-a-glance_comparison,_2025',
 llms:'https://scispace.com/llms.txt'
 };
@@ -90,7 +95,19 @@ return <main className="native-case-page"><aside className="native-case-rail"><L
 <p>No results exist for this concept, and none are claimed. The plan: (1) a known-item check, where researchers answer questions whose sources they already know, measuring how often they catch a seeded wrong citation with and without the evidence tray; (2) a plan-approval test, measuring whether researchers can predict what a run will do and cost before approving; (3) a task test on the review record, measuring time to produce a defensible search log. Success is judged on error catch rate and confidence, not engagement. Marked <b>PLANNED</b>.</p>
 </Section>
 
-<Section n="09 · FIVE MOVES" title="Five moves that could make the agent the one researchers trust.">
+<Section n="09 · WHY REDESIGN, WITH EVIDENCE" title="Where the product falls short today, from public sources.">
+<p>Each finding below is from a source I read on 3 Dec 2026, labeled by kind: peer-reviewed audit, arXiv study, independent blog test, technology review, or user reviews. User reviews are anecdotes, not controlled studies, and I say so. Each finding maps to the move it backs.</p>
+<div className="autonomy-ladder">
+<article><b>E1</b><div><h3>Answers can be wrong on the details that matter</h3><p>In a 13-paper test, 50% of SciSpace&apos;s answers to objective questions aligned with a human reviewer; an informed evaluator rated the human higher in accuracy, SciSpace higher in structure and completeness (<A h={S.arxiv}>arXiv 2312.03769</A>, arXiv study, Dec 2023). A peer-reviewed audit found the SciSpace custom GPT misinterpreted &quot;Cronbach&apos;s alpha if item deleted&quot; across sessions and produced inaccurate DOIs, with in-text citations missing (<A h={S.jchm}>J Community Health Management 13(2)</A>, peer-reviewed audit, 2026). Caveat: that audit tested the custom GPT inside ChatGPT, not the standalone product. <b>Backs moves 1 and 4.</b></p></div></article>
+<article><b>E2</b><div><h3>Heavy users hit the credit wall mid-work</h3><p>User reviews report that credits run out fast under heavy use (<A h={S.ph}>Product Hunt reviews</A>, user reviews, read 3 Dec 2026; anecdotes, not a controlled study). <b>Backs move 2.</b></p></div></article>
+<article><b>E3</b><div><h3>The answer hides which papers it used</h3><p>An independent reviewer found the literature review page summarizes direct answers from only the top 5 ranked papers (<A h={S.tay}>Aaron Tay</A>, independent blog test, Jul 2023). <b>Backs move 3.</b></p></div></article>
+<article><b>E4</b><div><h3>Oversimplification and misread niche terms</h3><p>User reviews report answers that oversimplify or misread niche terms, and one clinical-research reviewer reports fabricated or incorrect references (<A h={S.ph}>Product Hunt reviews</A>, user reviews, read 3 Dec 2026). <b>Backs moves 1 and 4.</b></p></div></article>
+<article><b>E5</b><div><h3>Outputs do not fit the formats research needs</h3><p>A technology review notes rigid templates and a Copilot that cannot respond with charts, tables or graphics (<A h={S.ijels}>IJELS 10(2)</A>, technology review, Sep 2024). <b>Backs move 3.</b></p></div></article>
+</div>
+<p>None of these sources measured SciSpace&apos;s latest version, and none is my measurement. They are cited so the moves below argue from evidence, not taste.</p>
+</Section>
+
+<Section n="10 · FIVE MOVES" title="Five moves that could make the agent the one researchers trust.">
 <div className="autonomy-ladder">
 <article><b>1</b><div><h3>Make every claim checkable in one tap</h3><p>Pin each generated claim to its source passage, and show checked and unchecked counts. Competitors already cite; the opening is making verification the default posture, not an extra click.</p><p className="proof-line">First proof: known-item test, seeded wrong citation, catch rate with and without the tray.</p></div></article>
 <article><b>2</b><div><h3>Plan, price, then run</h3><p>Show a plan and its credit estimate before any multi-step agent job, with edit and resume. Control over a long chain of actions is what researchers will pay attention to.</p><p className="proof-line">First proof: can a researcher predict the run and its cost from the plan card alone?</p></div></article>
@@ -101,7 +118,7 @@ return <main className="native-case-page"><aside className="native-case-rail"><L
 <p><em>These are design hypotheses from public sources, untested. They are not claims about what SciSpace does or plans, and they do not guarantee market position.</em></p>
 </Section>
 
-<Section n="10 · DECISIONS AND TRADEOFFS" title="What the concept gives up.">
+<Section n="11 · DECISIONS AND TRADEOFFS" title="What the concept gives up.">
 <div className="autonomy-ladder">
 <article><b>D1</b><div><h3>Speed vs verification</h3><p>Flagging unsourced claims slows export. I accept that: one wrong citation costs a researcher more than a minute.</p></div></article>
 <article><b>D2</b><div><h3>Plan screens vs flow</h3><p>A plan card adds a step. It only appears for multi-step jobs, so reading and chatting stay instant.</p></div></article>
@@ -109,7 +126,7 @@ return <main className="native-case-page"><aside className="native-case-rail"><L
 </div>
 </Section>
 
-<Section n="11 · STEP BY STEP" title="The process I used, with the artifact each step produced.">
+<Section n="12 · STEP BY STEP" title="The process I used, with the artifact each step produced.">
 <p>This is the same AI-native, agentic-first process as the <Link href="/work/skipwait">Skipwait case</Link> and the <Link href="/process/in-practice">process kit</Link>. Provenance on every row: CONCEPT means I drew it for this exploration, SOURCED means it comes from the public pages listed below, PLANNED means not yet run.</p>
 <div className="agentic-steps">
 <article><b>01</b><div><h3>Brief</h3><p>Section 01 above · the trust-layer brief</p><em>CONCEPT</em></div></article>
@@ -125,7 +142,7 @@ return <main className="native-case-page"><aside className="native-case-rail"><L
 </div>
 </Section>
 
-<Section n="13 · FOR THIS ROLE" title="This role, answered by this site.">
+<Section n="14 · FOR THIS ROLE" title="This role, answered by this site.">
 <p>SciSpace is hiring a Senior AI Product Designer for the AI Research Co-Scientist. This page and the rest of my portfolio answer each ask in the role description, plainly, in their no-jargon spirit. Every link opens the evidence.</p>
 <div className="sci-table" role="table" aria-label="Role requirements mapped to portfolio evidence">
 <div role="row" className="scimap"><b role="rowheader">LLMs, Generative UI, conversational and agentic AI</b><span>Skipwait&apos;s agent layer: <Link href="/work/skipwait">autonomy ladder L0 to L3, consent and approval patterns</Link>. Conversational agent patterns: <Link href="/components">components</Link> and <Link href="/resources">live interaction patterns</Link>.</span></div>
@@ -143,12 +160,17 @@ return <main className="native-case-page"><aside className="native-case-rail"><L
 </div>
 </Section>
 
-<Section n="12 · SOURCES" title="Every product fact on this page, with its source.">
+<Section n="13 · SOURCES" title="Every product fact on this page, with its source.">
 <ul className="sci-sources">
 <li><A h={S.scispaceAgent}>SciSpace guide: the SciSpace Agent</A> (scispace.com, 23 Jul 2025). Agent scope and positioning.</li>
 <li><A h={S.scispacePitfalls}>SciSpace Academy: AI research workflow, discovery to writing</A>. Pitfalls and the verify-and-decide rule.</li>
 <li><A h={S.compare}>Academia Insider: Elicit vs Consensus vs SciSpace (2026)</A>. Independent comparison, checked against vendor pages on 2 Nov 2026; affiliate disclosure on the page.</li>
 <li><A h={S.pilot}>AI for Academic: Elicit, Consensus, SciSpace, Undermind comparison</A>. Reproducible-record point.</li>
+<li><A h={S.arxiv}>arXiv 2312.03769: GPT vs Human for Scientific Reviews</A> (Wu et al., Dec 2023). 50% objective-answer alignment.</li>
+<li><A h={S.jchm}>J Community Health Management 13(2): Evaluation of ScholarAI and SciSpace</A> (Aggarwal et al., 2026). Cronbach&apos;s alpha misread; inaccurate DOIs. Tested the custom GPT, not the standalone product.</li>
+<li><A h={S.tay}>Aaron Tay: LLMs for direct answers</A> (Jul 2023). Top-5-papers summaries.</li>
+<li><A h={S.ijels}>IJELS 10(2): SciSpace technology review</A> (Sep 2024). Rigid templates, no chart/table output.</li>
+<li><A h={S.ph}>Product Hunt reviews of Typeset/SciSpace</A> (read 3 Dec 2026). User anecdotes on credits, oversimplification, incorrect references.</li>
 </ul>
 <p>Facts were read on 3 Dec 2026 and change often. Corrections welcome.</p>
 </Section>
