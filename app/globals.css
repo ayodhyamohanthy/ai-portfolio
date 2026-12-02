@@ -874,3 +874,27 @@
 .agentic-steps{background:#d9d9dc;border-color:#d9d9dc}
 .agentic-steps article{background:#fff}
 .agentic-steps em{color:#4f7a14;border-color:#bcc9a6}
+/* SciSpace concept case (2026-12-03) */
+.sci-table{display:grid;gap:1px;background:#d9d9dc;border:1px solid #d9d9dc;margin:12px 0}
+.sci-table>div{display:grid;grid-template-columns:130px repeat(3,1fr);gap:1px;background:#d9d9dc}
+.sci-table>div>*{background:#fff;padding:10px 12px;font-size:12.5px;line-height:1.5;color:#4d4d52}
+.sci-table b{color:#1d1d1f;font-weight:600}
+.sci-wires{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:12px}
+.sci-wire{margin:0}
+.sci-wire figcaption{font:10px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.08em;color:#4f7a14;margin-bottom:8px}
+.w-card{background:#fff;border:1.5px dashed #9aa68a;border-radius:10px;padding:14px;display:grid;gap:8px;font-size:12.5px;color:#3d3d42;line-height:1.5}
+.w-card b{color:#1d1d1f;font-size:13px}
+.w-card ol,.w-card ul{margin:0;padding-left:18px}
+.w-card blockquote{margin:0;padding:8px 10px;background:#f1f6e4;border-left:3px solid #5f8c1f;font-size:12px}
+.w-meta{margin:0;color:#6b6b6b;font-size:11.5px}
+.w-row{display:flex;gap:8px;flex-wrap:wrap}
+.w-btn{background:#1d1d1f;color:#fff;border-radius:99px;padding:6px 12px;font-size:11.5px}
+.w-btn.ghost{background:#fff;color:#1d1d1f;border:1px solid #bbb}
+.w-chip{border-radius:99px;padding:4px 10px;font-size:11px}
+.w-chip.ok{background:#e6f2d2;color:#35560c}.w-chip.warn{background:#fdecc8;color:#6b4a06}
+.sci-sources{margin:10px 0 0;padding-left:18px;display:grid;gap:8px;color:#4d4d52;font-size:13.5px;line-height:1.55}
+@media(max-width:760px){.sci-table>div{grid-template-columns:1fr}.sci-table>div:first-child{display:none}}
+.agentic-spotlight.sci{margin-top:14px}
+.native-story-block figure.sci-wire{display:block;background:none;min-height:0;overflow:visible}
+.sci-wire figcaption{display:block}
+@media(max-width:760px){.sci-table>div>span[data-t]::before{content:attr(data-t) ' · ';font-weight:600;color:#1d1d1f}}
