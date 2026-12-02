@@ -1,0 +1,10 @@
+import Link from 'next/link';
+export const metadata={title:'Agentic and AI-native work | Ayodhya Mohanthy',description:'Every agentic-first and AI-native project of mine, each as its own case study with the step-by-step process and real artifacts, labeled by provenance.'};
+const items=[
+{href:'/work/skipwait',n:'01',t:'Skipwait',k:'OWN PRODUCT · LIVE · PUBLIC BUILD',d:'A private referral network designed agent-first: consent-gated assistants, approval cards, reviewable activity. Full step-by-step case.'},
+{href:'/work/scispace',n:'02',t:'SciSpace, agent-first',k:'CONCEPT · NOT AFFILIATED',d:'An unaffiliated design exploration of an AI research assistant, from public sources. Five moves, labeled concept.'},
+{href:'/work/freecoffee',n:'03',t:'FreeCoffee',k:'OWN PRODUCT · PUBLIC REPO · DEMO DATA',d:'Mac advertising on your terms. An operating manual for AI engineers and honest states as the design rule.'},
+{href:'/work/seatswap',n:'04',t:'SeatSwap',k:'OWN PRODUCT · PUBLIC BUILD PACK · LIVE PWA',d:'A train berth-swap PWA designed as a build pack for many AI agents working in claimed lanes.'},
+{href:'/work/ayodhya-system',n:'05',t:'ayodhya. design system',k:'OWN WORK · LIVE ON THIS SITE',d:'An agent-readable design system, process kit, harness reference and dated benchmark mirror.'},
+{href:'/process/in-practice',n:'06',t:'The process, applied',k:'PROCESS KIT · 10 STEPS',d:'The AI-native design process run end to end on Skipwait, with copyable artifacts and provenance chips.'}];
+export default function Page(){return <main className="agentic-hub"><header><Link href="/">Ayodhya Mohanthy</Link><p>AGENTIC-FIRST · AI-NATIVE · ALL WORK</p><h1>Every agentic and AI-native project, as a case study.</h1><span>Each page walks through the process step by step, with the real artifact at each step. Labels say what each artifact is: from the build, from the repo, concept or planned. Projects that are not mine are not listed.</span></header><div className="agentic-hub-grid">{items.map(i=><Link key={i.href} href={i.href}><span>{i.n} · {i.k}</span><b>{i.t}</b><p>{i.d}</p><i>Read the case ↗</i></Link>)}</div></main>}
