@@ -6,7 +6,7 @@ const items=[
 {href:'/work/freecoffee',n:'03',t:'FreeCoffee',k:'OWN PRODUCT · PUBLIC REPO · DEMO DATA',d:'Mac advertising on your terms. An operating manual for AI engineers and honest states as the design rule.'},
 {href:'/work/seatswap',n:'04',t:'SeatSwap',k:'OWN PRODUCT · PUBLIC BUILD PACK · LIVE PWA',d:'A train berth-swap PWA designed as a build pack for many AI agents working in claimed lanes.'},
 {href:'/work/ayodhya-system',n:'05',t:'ayodhya. design system',k:'OWN WORK · LIVE ON THIS SITE',d:'An agent-readable design system, process kit, harness reference and dated benchmark mirror.'},
-{href:'/process/in-practice',n:'06',t:'The process, applied',k:'PROCESS KIT · 10 STEPS',d:'The AI-native design process run end to end on Skipwait, with copyable artifacts and provenance chips.'}];
+{href:'/decisions',n:'00',t:'Decisions and tradeoffs',k:'LIBRARY · ALL WORKS',d:'Every agentic decision across the works below, with the tradeoff it accepted and its source.'},{href:'/process/in-practice',n:'06',t:'The process, applied',k:'PROCESS KIT · 10 STEPS',d:'The AI-native design process run end to end on Skipwait, with copyable artifacts and provenance chips.'}];
 
 const internal=[
 {n:'07',t:'ayodhya.lens',k:'IN DEVELOPMENT · NO PUBLIC ARTIFACT YET',d:'A local design-review layer I am building as a Chrome extension: four lenses (States, Authority, Evidence, Craft), overlay markers on the page, and a "copy for agent" export. Shown here because it is mine and in progress; there is no public build to link yet.'},
