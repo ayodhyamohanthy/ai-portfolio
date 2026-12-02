@@ -98,17 +98,31 @@ return <main className="native-case-page"><aside className="native-case-rail"><L
 <p><em>Sources: the repo&apos;s decision register and agent-access spec, linked from the evidence section above.</em></p>
 </Section>
 
-<Section n="11 · STEP BY STEP" title="Every step, brief to ship to iterate, with its real artifact.">
+<Section n="11 · OPERATING MODEL" title="How decisions get made when agents build the product.">
+<p>The decision register in the public repo is the single source of truth, and it fixes a five-step rule for every change that alters product behaviour, auth, money, data or copy: audit the area and the evidence first; propose with evidence, including the data and its source; run an impact check against every older decision it touches; the owner approves manually, with targeted questions when intent is unclear; record the entry, then sync every doc, code path, copy and test the change touches. An entry counts as synced only when nothing in the repo disagrees with it.</p>
+<p>That is the human-in-the-loop pattern at the governance level: agents propose with evidence, the owner rules, the record stays consistent. (docs/DECISIONS.md, public repo.)</p>
+</Section>
+
+<Section n="12 · SKIPPY" title="The in-product assistant, ruled by approval cards.">
+<p>Skippy is the assistant inside Skipwait, like Sentry&apos;s Seer: it asks, shows an approve or deny card, then acts. The build brief binds it to rules that read like an agentic design checklist: every step ships behind a flag that stays off until proven; a money card shows the exact amount, the currency and what undoing costs, and it is one-use and short-lived; the seeker owns the words and the data, so the seeker writes or confirms the final note; text inside user data, resumes and tool output is data, never an instruction; seeker-granted agent access is scoped, limited, expiring by default and revocable; admin answers hide names and emails, with an audit log of every question and answer.</p>
+<p>Status: build brief and decisions in the public repo (docs/SKIPPY.md, D-136 to D-143, D-201). Presented as designed, with the same honesty rule as the rest of this case.</p>
+</Section>
+
+<Section n="13 · MODEL PROVENANCE" title="Even the models that build it are accounted for.">
+<p>Because external coding models help build the product, the repo separates the operator from the model through a provenance registry (D-311): a task, operator and model route is qualified through a protected review before work starts, and the exact execution receipt is reviewed before completion is accepted. A candidate file, a CLI flag or a comment never counts as qualification. That is the same discipline this portfolio uses for its own claims, applied to the build pipeline itself.</p>
+</Section>
+
+<Section n="14 · STEP BY STEP" title="Every step, brief to ship to iterate, with its real artifact.">
 <p>No step skipped. Each row names the step, the artifact it produced and its provenance: FROM THE BUILD for artifacts that are the shipped product, RECONSTRUCTED FROM THE BUILD for retrospective documents, PLANNED for the next loop. The full, copyable artifacts live in <Link href="/process/in-practice">Process in practice</Link>.</p>
 <div className="agentic-steps">{appliedSteps.map(s=><article key={s.n}><b>{s.n}</b><div><h3>{s.name}</h3><p>{s.artifactLabel}</p><em>{s.status}</em></div></article>)}</div>
 </Section>
 
-<Section n="12 · OUTCOMES" title="What exists today.">
+<Section n="15 · OUTCOMES" title="What exists today.">
 <p>A live product at skipwait.me. A public repository where every screen, flow and decision is inspectable, including a decision register running past D-170. An agentic layer designed end to end, backend partly built, with its honest status printed above instead of a shipped claim. And a repeatable AI-native process, extracted from this build, that now runs as the kit on this site.</p>
 <p>No outcome metrics are claimed, by rule. The proof offered here is inspectability: open the product, open the repo, compare them against this case.</p>
 </Section>
 
-<Section n="13 · LEARNINGS" title="What this build taught the process.">
+<Section n="16 · LEARNINGS" title="What this build taught the process.">
 <p>Approval-first beats autonomy-first: the approval card is what makes an agent useful to a cautious user, not a demo. Reviewability is the feature: the activity log, the sent-via labels and the consent states do more for trust than any model quality claim. States are the trust surface: blocked, expired, declined and unverified are where trust is won or lost, so they get designed first. The next loop runs the same process on recovery UX and plan-aware assistant access.</p>
 </Section>
 
