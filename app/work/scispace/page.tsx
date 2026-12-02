@@ -125,6 +125,24 @@ return <main className="native-case-page"><aside className="native-case-rail"><L
 </div>
 </Section>
 
+<Section n="13 · FOR THIS ROLE" title="This role, answered by this site.">
+<p>SciSpace is hiring a Senior AI Product Designer for the AI Research Co-Scientist. This page and the rest of my portfolio answer each ask in the role description, plainly, in their no-jargon spirit. Every link opens the evidence.</p>
+<div className="sci-table" role="table" aria-label="Role requirements mapped to portfolio evidence">
+<div role="row" className="scimap"><b role="rowheader">LLMs, Generative UI, conversational and agentic AI</b><span>Skipwait&apos;s agent layer: <Link href="/work/skipwait">autonomy ladder L0 to L3, consent and approval patterns</Link>. Conversational agent patterns: <Link href="/components">components</Link> and <Link href="/resources">live interaction patterns</Link>.</span></div>
+<div role="row" className="scimap"><b role="rowheader">Data-heavy interfaces</b><span>The <Link href="/work/freecoffee">FreeCoffee dashboard</Link> renders a full ledger with exact numbers, honestly labeled as simulated. The <Link href="/benchmarks">benchmark mirror</Link> is a 207-model data table refreshed from a live API.</span></div>
+<div role="row" className="scimap"><b role="rowheader">Full ownership across the development cycle</b><span>I own Skipwait, FreeCoffee and SeatSwap end to end: brief, decisions register, screens, build with agents, deploy, and validators I run before each ship. The <Link href="/agentic-work">agentic work hub</Link> shows all of them.</span></div>
+<div role="row" className="scimap"><b role="rowheader">Research-based, data-driven decisions</b><span>This concept is built from public sources with a <a href="#story">sources section</a> and untested hypotheses labeled as such. Evaluations are planned and labeled PLANNED instead of invented metrics.</span></div>
+<div role="row" className="scimap"><b role="rowheader">Working with PM, growth, engineering, founders</b><span>I work as a hands-on IC across the same seams: product calls in the decision registers, engineering tradeoffs like tRPC and Cloudflare choices, and the visual language set solo (the <Link href="/work/ayodhya-system">ayodhya. system</Link>, FreeCoffee&apos;s design authority file).</span></div>
+<div role="row" className="scimap"><b role="rowheader">Hard problems and vague requirements</b><span>Skipwait started with no client brief; its decision register runs past D-170. This SciSpace concept started from a job link and a public product, nothing else.</span></div>
+<div role="row" className="scimap"><b role="rowheader">High-quality interfaces, fast</b><span>This concept case went from research to a live, reviewed page in one day (3 Dec 2026). The products above are shipped, not mocked.</span></div>
+<div role="row" className="scimap"><b role="rowheader">Design systems and guidelines</b><span>The <Link href="/work/ayodhya-system">ayodhya. system</Link> is agent-readable: principles, tokens, component schemas. SeatSwap has a design-system doc in its build pack; FreeCoffee&apos;s DESIGN.md is the code&apos;s authority.</span></div>
+<div role="row" className="scimap"><b role="rowheader">Desktop, web, mobile</b><span>SeatSwap and Skipwait are mobile-first PWAs. Every case on this site is verified at desktop and 390px widths before it ships.</span></div>
+<div role="row" className="scimap"><b role="rowheader">Quick, effective prototyping</b><span>The wireframes above were drawn as code in the same session as the research. The <Link href="/resources">patterns page</Link> has running, interactive prototypes.</span></div>
+<div role="row" className="scimap"><b role="rowheader">Articulate simply, no jargon</b><span>The case pages you are reading are the sample. Short sentences, plain words, every claim traced.</span></div>
+<div role="row" className="scimap"><b role="rowheader">Experience and background</b><span>My evidence profile is at <Link href="/capabilities">/capabilities</Link>. I keep resume content off this site by design.</span></div>
+</div>
+</Section>
+
 <Section n="12 · SOURCES" title="Every product fact on this page, with its source.">
 <ul className="sci-sources">
 <li><A h={S.scispaceAgent}>SciSpace guide: the SciSpace Agent</A> (scispace.com, 23 Jul 2025). Agent scope and positioning.</li>
