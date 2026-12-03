@@ -149,17 +149,30 @@ return <main className="native-case-page"><aside className="native-case-rail"><L
 <p>The growth strategy is versioned like code, and it says the quiet part out loud: as recorded on 1 Dec 2026 (D-429), 2 of 39 directory companies had a verified referrer, the previous version&apos;s day-14 stop rule passed with no reset, and seeker volume waits behind a go-live gate of 10 real companies with a referrer (D-426). Paid ads and a broad launch are explicitly &quot;not now.&quot; That is the state of the marketplace as the repo records it, and it is the only adoption figure anywhere on this page. (docs/GROWTH_STRATEGY.md, public repo.)</p>
 </Section>
 
-<Section n="18 · STEP BY STEP" title="Every step, brief to ship to iterate, with its real artifact.">
+<Section n="18 · HUMAN NATURE BY RULE" title="The habit levers, written as binding rules.">
+<p>Skipwait is a marketplace where careers are at stake, so the psychology consumer apps use to hook people is governed by written, binding rules in DESIGN.md (public repo), not left to taste. Each row names a documented lever and the rule that aims or refuses it. This is the same human-nature layer I mapped for the <Link href="/work/scispace">SciSpace concept</Link>, except here the lines are shipped rules, not proposals.</p>
+<div className="sci-table" role="table" aria-label="Psychology levers and Skipwait rules">
+<div role="row" className="scimap"><b role="rowheader">Variable reward and streaks: refused</b><span>Rule 11 bans streaks, response-rate chips, rankings, read receipts and per-referrer counts. The only responsiveness signal is company-level, needs a minimum of 3 referrers and 3 answered asks, and otherwise says &quot;Not enough data yet&quot; (D-104).</span></div>
+<div role="row" className="scimap"><b role="rowheader">Loss aversion and honest money</b><span>Rule 13: money lines say what the code does; a balance that failed to load says so instead of showing 0; basic referring stays free and referrers are never paid (D-055). Loss framing is never used to push a purchase.</span></div>
+<div role="row" className="scimap"><b role="rowheader">Defaults and consent</b><span>A seeker is private until a referrer accepts, and the agent asks before it acts (the autonomy ladder in section 05). The default is the choice the user would defend.</span></div>
+<div role="row" className="scimap"><b role="rowheader">Endowed progress, aimed well</b><span>People finish what they feel they have started (Nunes and Drèze, 2006). The goal-focused UI (D-120) makes the seeker&apos;s real progress the interface: one primary action per screen, honest busy labels, real counts only.</span></div>
+<div role="row" className="scimap"><b role="rowheader">Social proof, only real</b><span>The single adoption figure on this page is the recorded one: 2 of 39 directory companies with a verified referrer on 1 Dec 2026 (D-429). DESIGN.md bans invented numbers outright.</span></div>
+<div role="row" className="scimap"><b role="rowheader">Trust cues by consistency</b><span>Rule 4: every figure the product computes renders in one mono numeral style, so a number always looks like a fact the system stands behind, and prose never disguises one.</span></div>
+</div>
+<p>The pattern: levers that create anxiety are refused in writing; levers that create momentum are aimed at the seeker&apos;s real progress. Habit mechanics serve the person, or they do not ship.</p>
+</Section>
+
+<Section n="19 · STEP BY STEP" title="Every step, brief to ship to iterate, with its real artifact.">
 <p>No step skipped. Each row names the step, the artifact it produced and its provenance: FROM THE BUILD for artifacts that are the shipped product, RECONSTRUCTED FROM THE BUILD for retrospective documents, PLANNED for the next loop. The full, copyable artifacts live in <Link href="/process/in-practice">Process in practice</Link>.</p>
 <div className="agentic-steps">{appliedSteps.map(s=><article key={s.n}><b>{s.n}</b><div><h3>{s.name}</h3><p>{s.artifactLabel}</p><em>{s.status}</em></div></article>)}</div>
 </Section>
 
-<Section n="19 · OUTCOMES" title="What exists today.">
+<Section n="20 · OUTCOMES" title="What exists today.">
 <p>A live product at skipwait.me. A public repository where every screen, flow and decision is inspectable, including a decision register running past D-440. The vision file (D-446) describes the far point, a protocol for verified-insider introductions that people and AI assistants call, and it is explicit that no page claims any of it before it works (D-153). An agentic layer designed end to end, backend partly built, with its honest status printed above instead of a shipped claim. And a repeatable AI-native process, extracted from this build, that now runs as the kit on this site.</p>
 <p>No outcome metrics are claimed, by rule. The proof offered here is inspectability: open the product, open the repo, compare them against this case.</p>
 </Section>
 
-<Section n="20 · LEARNINGS" title="What this build taught the process.">
+<Section n="21 · LEARNINGS" title="What this build taught the process.">
 <p>Approval-first beats autonomy-first: the approval card is what makes an agent useful to a cautious user, not a demo. Reviewability is the feature: the activity log, the sent-via labels and the consent states do more for trust than any model quality claim. States are the trust surface: blocked, expired, declined and unverified are where trust is won or lost, so they get designed first. The next loop runs the same process on recovery UX and plan-aware assistant access.</p>
 </Section>
 
