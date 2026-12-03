@@ -25,7 +25,14 @@ elicitSR:'https://elicit.com/solutions/systematic-review',
 scite:'https://scite.ai/assistant',
 pricing:'https://scispace.com/pricing',
 capterra:'https://www.capterra.com/p/178127/Scispace/reviews/',
-tp:'https://www.trustpilot.com/review/scispace.com'
+tp:'https://www.trustpilot.com/review/scispace.com',
+hook:'https://www.nirandfar.com/how-to-manufacture-desire/',
+endowed:'https://students.marshall.usc.edu/sites/default/files/jnunes/intellcont/Endowed%20Progress%20Effect-1.pdf',
+defaults:'https://www.science.org/doi/10.1126/science.1091721',
+prospect:'https://web.mit.edu/curhan/www/docs/Articles/15341%5FReadings/Behavioral%5FDecision%5FTheory/Kahneman%5FTversky%5F1979%5FProspect%5Ftheory.pdf',
+cialdini:'https://cialdini.com/principles',
+ikea:'https://www.hbs.edu/ris/Publication%20Files/11-091.pdf',
+zeigarnik:'https://dictionary.apa.org/zeigarnik-effect'
 };
 const A=({h,children}:{h:string;children:ReactNode})=><a href={h} target="_blank" rel="noopener noreferrer">{children}</a>;
 function Section({n,title,children}:{n:string;title:string;children:ReactNode}){
@@ -47,13 +54,13 @@ return <main className="native-case-page"><aside className="native-case-rail"><L
 <div role="row" className="scimap"><b role="rowheader">Desktop, web, mobile</b><span>Mobile-first PWAs (Skipwait, SeatSwap); every page here verified at 1440 and 390.</span></div>
 <div role="row" className="scimap"><b role="rowheader">Quick prototyping</b><span>This concept went research to live page in a day; <Link href="/resources">interactive prototypes</Link> run on the site.</span></div>
 <div role="row" className="scimap"><b role="rowheader">Trends and new tools</b><span><Link href="/fresh">AI-native news</Link> and a dated <Link href="/benchmarks">model benchmark mirror</Link>.</span></div>
-<div role="row" className="scimap"><b role="rowheader">Simple, jargon-free articulation</b><span>The page you are reading is the sample. Full mapping: <a href="#role-map">section 17</a> below.</span></div>
+<div role="row" className="scimap"><b role="rowheader">Simple, jargon-free articulation</b><span>The page you are reading is the sample. Full mapping: <a href="#role-map">section 18</a> below.</span></div>
 </div></div></section>
 
 <section className="native-story-block text-block role-strip" data-rv><div className="native-story-copy"><span>ABSTRACT</span><h2>The field converged on cited answers. The open position is checkable work.</h2>
 <div className="sci-table" role="table" aria-label="Abstract of this case">
 <div role="row" className="scimap"><b role="rowheader">Problem</b><span>AI research tools all promise cited answers now. Public audits and 498 user reviews still find wrong details, hidden sources and costs that surface mid-run.</span></div>
-<div role="row" className="scimap"><b role="rowheader">Method</b><span>A first-principles read of the public record: vendor pages, independent comparisons, academic audits, and 417 Trustpilot plus 81 Capterra reviews. Every source is linked in section 18, all read 3 Dec 2026.</span></div>
+<div role="row" className="scimap"><b role="rowheader">Method</b><span>A first-principles read of the public record: vendor pages, independent comparisons, academic audits, and 417 Trustpilot plus 81 Capterra reviews. Every source is linked in section 19, all read 3 Dec 2026.</span></div>
 <div role="row" className="scimap"><b role="rowheader">Finding</b><span>Citation is table stakes. What is left to win is verifiability: a researcher able to check, price and defend every step the agent takes.</span></div>
 <div role="row" className="scimap"><b role="rowheader">Contribution</b><span>A trust layer for a research agent: an autonomy ladder, five evidence-backed moves, ten AI-native opportunities, and work already in motion. Concept, unaffiliated, no invented results.</span></div>
 </div></div></section>
@@ -190,7 +197,22 @@ return <main className="native-case-page"><aside className="native-case-rail"><L
 <p>Rows 1 to 4 and 6 to 8 extend the five moves in section 12. Rows 5, 9 and 10 are new ground the current evidence does not demand; they are on the map because a map should show what is missing, not only what hurts. All ten stay concepts until tested.</p>
 </Section>
 
-<Section n="14 · DECISIONS AND TRADEOFFS" title="What the concept gives up.">
+<Section n="14 · HUMAN NATURE LAYER" title="Habit mechanics, aimed at the researcher&apos;s own side.">
+<p>The largest consumer products are designed around human nature, and a research tool is not exempt from psychology. The question is aim. In a trust product, each lever either pulls toward the researcher&apos;s long-term interest or it is a dark pattern. Each row names a documented effect with its source, the SciSpace moment it could shape, and the line it must not cross. The effects are established research; the applications are my concepts.</p>
+<div className="sci-table" role="table" aria-label="Psychology effects mapped to SciSpace moments">
+<div role="row" className="scimap"><b role="rowheader">The Hook loop</b><span>Trigger, action, reward, investment: the loop behind habit-forming products (<A h={S.hook}>Nir Eyal</A>). Moment: watch agents (opportunity 5) supply the external trigger; the library, saved questions and review record are the investment that makes each visit better than the last. Line: investment must stay exportable, because value that cannot leave is lock-in, not a hook.</span></div>
+<div role="row" className="scimap"><b role="rowheader">Variable reward</b><span>Variable reward is the loop&apos;s engine, but the variable can be real. Moment: new-paper briefs arrive when science moves, so the variable is whether the field advanced, not whether the app pinged. Line: no streaks, no manufactured randomness, no infinite scroll of papers.</span></div>
+<div role="row" className="scimap"><b role="rowheader">Endowed progress</b><span>People push harder toward a goal they feel they have started; a car-wash card with two free stamps was completed far more often (<A h={S.endowed}>Nunes and Drèze, J Consumer Research, 2006</A>). Moment: a screening run shows 48 of 200 screened with decisions logged; the review record visibly grows each session. Line: progress must count real work, never pre-inflated.</span></div>
+<div role="row" className="scimap"><b role="rowheader">Open loops</b><span>Unfinished tasks stay on the mind (the <A h={S.zeigarnik}>Zeigarnik effect</A>). Moment: a paused agent run (state F4) sits as a named, resumable loop instead of vanishing. Line: the loop is surfaced so it can be closed, never to nag.</span></div>
+<div role="row" className="scimap"><b role="rowheader">Loss aversion</b><span>Losses weigh more than equivalent gains (<A h={S.prospect}>Kahneman and Tversky, Econometrica, 1979</A>). Moment: a run states its credit cost before it starts, so nothing feels taken mid-work, the top complaint in the reviews. Line: clarity about real cost only; no fake scarcity, no countdown timers.</span></div>
+<div role="row" className="scimap"><b role="rowheader">Default effects</b><span>Defaults decide outcomes as large as organ-donation rates across countries (<A h={S.defaults}>Johnson and Goldstein, Science, 2003</A>). Moment: the defaults here are sources shown, plan approval on, disclosure generated. Line: every default must be the choice the researcher would defend to their co-authors.</span></div>
+<div role="row" className="scimap"><b role="rowheader">Social proof</b><span>People follow people like them (<A h={S.cialdini}>Cialdini&apos;s principles</A>). Moment: SciSpace&apos;s own &quot;1 million+ researchers&quot; claim already works this lever in marketing; inside the product, show only real verification counts. Line: never a fabricated number or an unverifiable testimonial.</span></div>
+<div role="row" className="scimap"><b role="rowheader">The IKEA effect</b><span>People value what they help build (<A h={S.ikea}>Norton, Mochon and Ariely, 2011</A>). Moment: the plan-edit step and custom extraction templates make the output partly the researcher&apos;s own work. Line: co-creation is real control, not busywork dressed as agency.</span></div>
+</div>
+<p>The pattern across all eight: the levers that make consumer apps compulsive are redirected to make careful work easier to finish. If a lever ever has to choose between engagement and the researcher, this concept drops the lever. That is &quot;no dark patterns&quot; as a design rule, not a slogan.</p>
+</Section>
+
+<Section n="15 · DECISIONS AND TRADEOFFS" title="What the concept gives up.">
 <div className="autonomy-ladder">
 <article><b>D1</b><div><h3>Speed vs verification</h3><p>Flagging unsourced claims slows export. I accept that: one wrong citation costs a researcher more than a minute.</p></div></article>
 <article><b>D2</b><div><h3>Plan screens vs flow</h3><p>A plan card adds a step. It only appears for multi-step jobs, so reading and chatting stay instant.</p></div></article>
@@ -198,7 +220,7 @@ return <main className="native-case-page"><aside className="native-case-rail"><L
 </div>
 </Section>
 
-<Section n="15 · STEP BY STEP" title="The process I used, with the artifact each step produced.">
+<Section n="16 · STEP BY STEP" title="The process I used, with the artifact each step produced.">
 <p>This is the same AI-native, agentic-first process as the <Link href="/work/skipwait">Skipwait case</Link> and the <Link href="/process/in-practice">process kit</Link>. Provenance on every row: CONCEPT means I drew it for this exploration, SOURCED means it comes from the public pages listed below, PLANNED means not yet run.</p>
 <div className="agentic-steps">
 <article><b>01</b><div><h3>Brief</h3><p>Section 01 above · the trust-layer brief</p><em>CONCEPT</em></div></article>
@@ -209,18 +231,19 @@ return <main className="native-case-page"><aside className="native-case-rail"><L
 <article><b>06</b><div><h3>Human-in-the-loop points</h3><p>Section 08 · where approval sits</p><em>CONCEPT</em></div></article>
 <article><b>07</b><div><h3>States and recovery</h3><p>Section 09 · five failure states</p><em>CONCEPT</em></div></article>
 <article><b>08</b><div><h3>Evaluation plan</h3><p>Section 10 · three tests, none run</p><em>PLANNED</em></div></article>
-<article><b>09</b><div><h3>Moves and decisions</h3><p>Sections 11, 12, 14 · five moves, three tradeoffs</p><em>CONCEPT</em></div></article>
+<article><b>09</b><div><h3>Moves and decisions</h3><p>Sections 11, 12, 15 · five moves, three tradeoffs</p><em>CONCEPT</em></div></article>
 <article><b>10</b><div><h3>Opportunity map</h3><p>Section 13 · ten AI-native opportunities</p><em>CONCEPT</em></div></article>
-<article><b>11</b><div><h3>Next loop</h3><p>Prototype the evidence tray and plan card, then run the known-item test with real researchers</p><em>PLANNED</em></div></article>
+<article><b>11</b><div><h3>Human nature layer</h3><p>Section 14 · eight documented effects, aimed and bounded</p><em>SOURCED + CONCEPT</em></div></article>
+<article><b>12</b><div><h3>Next loop</h3><p>Prototype the evidence tray and plan card, then run the known-item test with real researchers</p><em>PLANNED</em></div></article>
 </div>
 </Section>
 
-<Section n="16 · ALREADY STARTED" title="The job, started before day one.">
+<Section n="17 · ALREADY STARTED" title="The job, started before day one.">
 <p>This role asks for someone who takes vague, hard problems from research to shipped interfaces. I did not wait for a loop to start. From public sources alone, this page already holds: a market map, 498 reviews read for themes, an evidence file with academic audits, an autonomy ladder, five moves with first proofs, a ten-row opportunity map and an evaluation plan, all live and linked. That is the work the role describes, taken as far as an outsider honestly can.</p>
 <p>The next loops are queued, not imagined: prototype the evidence tray and plan card as running code on this site; run the known-item test with five researchers; re-read the review sites quarterly so the evidence file never goes stale; score the opportunity map against SciSpace&apos;s real constraints once inside. Until then, everything here stays concept and unaffiliated, because that is the honest label.</p>
 </Section>
 
-<div id="role-map"></div><Section n="17 · FOR THIS ROLE" title="This role, answered by this site.">
+<div id="role-map"></div><Section n="18 · FOR THIS ROLE" title="This role, answered by this site.">
 <p>SciSpace is hiring a Senior AI Product Designer for the AI Research Co-Scientist. This page and the rest of my portfolio answer each ask in the role description, plainly, in their no-jargon spirit. Every link opens the evidence.</p>
 <div className="sci-table" role="table" aria-label="Role requirements mapped to portfolio evidence">
 <div role="row" className="scimap"><b role="rowheader">LLMs, Generative UI, conversational and agentic AI</b><span>Skipwait&apos;s agent layer: <Link href="/work/skipwait">autonomy ladder L0 to L3, consent and approval patterns</Link>. Conversational agent patterns: <Link href="/components">components</Link> and <Link href="/resources">live interaction patterns</Link>.</span></div>
@@ -238,7 +261,7 @@ return <main className="native-case-page"><aside className="native-case-rail"><L
 </div>
 </Section>
 
-<Section n="18 · SOURCES" title="Every product fact on this page, with its source.">
+<Section n="19 · SOURCES" title="Every product fact on this page, with its source.">
 <ul className="sci-sources">
 <li><A h={S.scispaceAgent}>SciSpace guide: the SciSpace Agent</A> (scispace.com, 23 Jul 2025). Agent scope and positioning.</li>
 <li><A h={S.scispacePitfalls}>SciSpace Academy: AI research workflow, discovery to writing</A>. Pitfalls and the verify-and-decide rule.</li>
@@ -256,6 +279,13 @@ return <main className="native-case-page"><aside className="native-case-rail"><L
 <li><A h={S.pricing}>SciSpace pricing</A> (scispace.com). The &quot;1 million+ researchers&quot; claim and plan structure.</li>
 <li><A h={S.capterra}>Capterra: SciSpace reviews</A> (81 reviews, 4.3 of 5, read 3 Dec 2026). Billing, formatting and pricing complaints; praise for explanations.</li>
 <li><A h={S.tp}>Trustpilot: SciSpace reviews</A> (417 reviews, 4.3 of 5, read 3 Dec 2026). Credit-limit and access complaints; support praised; SciSpace replies noting unlimited agent usage on Advanced and Max plans.</li>
+<li><A h={S.hook}>Nir Eyal: the Hooked model</A> (nirandfar.com). Trigger, action, variable reward, investment.</li>
+<li><A h={S.endowed}>Nunes and Drèze: The Endowed Progress Effect</A> (Journal of Consumer Research, 2006). Artificial advancement increases effort.</li>
+<li><A h={S.defaults}>Johnson and Goldstein: Do Defaults Save Lives?</A> (Science, 2003). Default effects on organ-donation consent.</li>
+<li><A h={S.prospect}>Kahneman and Tversky: Prospect Theory</A> (Econometrica, 1979). Losses weigh more than gains.</li>
+<li><A h={S.cialdini}>Cialdini: principles of persuasion</A> (cialdini.com). Social proof.</li>
+<li><A h={S.ikea}>Norton, Mochon and Ariely: The IKEA Effect</A> (Journal of Consumer Psychology, 2012). Labor leads to love.</li>
+<li><A h={S.zeigarnik}>APA Dictionary: Zeigarnik effect</A>. Unfinished tasks are remembered better.</li>
 </ul>
 <p>Facts were read on 3 Dec 2026 and change often. Corrections welcome.</p>
 </Section>
