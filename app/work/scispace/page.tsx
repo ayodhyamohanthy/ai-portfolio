@@ -29,6 +29,19 @@ export default function SciSpaceConcept(){
 return <main className="native-case-page"><aside className="native-case-rail"><Link href="/">Ayodhya Mohanthy</Link><div><p>CONCEPT · SELF-INITIATED · NOT AFFILIATED</p><h1>SciSpace, agent-first</h1><span>A design exploration of how an AI research assistant earns a researcher&apos;s trust when it acts for them. Built with my AI-native, agentic-first process, step by step. Not client work, no inside access, no claimed results.</span><div><i>CONCEPT</i><i>AGENTIC-FIRST</i><i>ILLUSTRATIVE</i></div></div><nav><a href="#story">Read the concept ↓</a><Link href="/work/skipwait">The shipped case: Skipwait ↗</Link><Link href="/process/in-practice">The process ↗</Link></nav></aside><article className="native-case-story" id="story">
 
 <header data-rv className="native-case-hero dense"><div><p>CONCEPT CASE STUDY · BRIEF TO NEXT LOOP</p><h2>Make the agent&apos;s work checkable, not just fast.</h2><div className="native-impact-line"><span>Read this first</span><b>I have no affiliation with SciSpace and no inside data. Everything about the product comes from public pages linked in the sources section. Wireframes are illustrative concepts I drew. Nothing here is a result, a metric or a claim about SciSpace&apos;s internals.</b></div></div></header>
+<section className="native-story-block text-block role-strip" data-rv><div className="native-story-copy"><span>FOR THE SCISPACE SENIOR AI PRODUCT DESIGNER ROLE</span><h2>Every requirement, answered in this portfolio.</h2>
+<div className="sci-table" role="table" aria-label="Role requirements answered">
+<div role="row" className="scimap"><b role="rowheader">LLMs, Generative UI, agentic AI</b><span><Link href="/work/skipwait">Skipwait&apos;s agent layer</Link>: autonomy ladder, consent, approval cards. Conversational patterns: <Link href="/components">components</Link>, <Link href="/resources">live patterns</Link>.</span></div>
+<div role="row" className="scimap"><b role="rowheader">Conversational AI interfaces</b><span>Skippy, the chat-first assistant inside Skipwait, ruled by approve/deny cards (<Link href="/work/skipwait">case, section 14</Link>).</span></div>
+<div role="row" className="scimap"><b role="rowheader">Data-heavy dashboards</b><span><Link href="/work/freecoffee">FreeCoffee ledger dashboard</Link>; <Link href="/benchmarks">207-model benchmark mirror</Link> from a live API.</span></div>
+<div role="row" className="scimap"><b role="rowheader">Research-based, data-driven decisions</b><span>This case is built from <a href="#story">cited public sources</a>; hypotheses are labeled, metrics never invented.</span></div>
+<div role="row" className="scimap"><b role="rowheader">Ownership across the cycle</b><span>Three owned products, brief to deploy, on the <Link href="/agentic-work">agentic work hub</Link>.</span></div>
+<div role="row" className="scimap"><b role="rowheader">Design systems</b><span><Link href="/work/ayodhya-system">ayodhya.</Link>: agent-readable principles, tokens, schemas. Plus two product-level design contracts in the cases.</span></div>
+<div role="row" className="scimap"><b role="rowheader">Desktop, web, mobile</b><span>Mobile-first PWAs (Skipwait, SeatSwap); every page here verified at 1440 and 390.</span></div>
+<div role="row" className="scimap"><b role="rowheader">Quick prototyping</b><span>This concept went research to live page in a day; <Link href="/resources">interactive prototypes</Link> run on the site.</span></div>
+<div role="row" className="scimap"><b role="rowheader">Trends and new tools</b><span><Link href="/fresh">AI-native news</Link> and a dated <Link href="/benchmarks">model benchmark mirror</Link>.</span></div>
+<div role="row" className="scimap"><b role="rowheader">Simple, jargon-free articulation</b><span>The page you are reading is the sample. Full mapping: <a href="#role-map">section 14</a> below.</span></div>
+</div></div></section>
 
 <Section n="01 · THE BRIEF" title="Self-set brief: what would make a research agent the one researchers trust most?">
 <p>SciSpace says its Agent is built for the scientific community and can search for papers, summarize them, help write, check a draft and prepare slides in one continuous sequence (<A h={S.scispaceAgent}>SciSpace guide</A>). That is a long chain of actions taken on a researcher&apos;s behalf. The design question for any agent like this is not only how much it can do, but how a careful researcher stays in control of it.</p>
@@ -142,7 +155,7 @@ return <main className="native-case-page"><aside className="native-case-rail"><L
 </div>
 </Section>
 
-<Section n="14 · FOR THIS ROLE" title="This role, answered by this site.">
+<div id="role-map"></div><Section n="14 · FOR THIS ROLE" title="This role, answered by this site.">
 <p>SciSpace is hiring a Senior AI Product Designer for the AI Research Co-Scientist. This page and the rest of my portfolio answer each ask in the role description, plainly, in their no-jargon spirit. Every link opens the evidence.</p>
 <div className="sci-table" role="table" aria-label="Role requirements mapped to portfolio evidence">
 <div role="row" className="scimap"><b role="rowheader">LLMs, Generative UI, conversational and agentic AI</b><span>Skipwait&apos;s agent layer: <Link href="/work/skipwait">autonomy ladder L0 to L3, consent and approval patterns</Link>. Conversational agent patterns: <Link href="/components">components</Link> and <Link href="/resources">live interaction patterns</Link>.</span></div>
