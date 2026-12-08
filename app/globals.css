@@ -1044,3 +1044,4 @@ a.hal-src{border-bottom:1px solid var(--violet);color:#57544e}
 .sd-desk .sd-card{margin:0}
 .ss-device-cap{max-width:360px;margin:10px auto 0;color:#8d8a84;font-size:12.5px;text-align:center}
 @media(max-width:760px){.ss-device{max-width:100%}}
+.ss-story .ss-cap{color:#b9b6af}
