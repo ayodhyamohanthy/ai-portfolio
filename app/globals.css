@@ -1004,3 +1004,7 @@ a.hal-src{border-bottom:1px solid var(--violet);color:#57544e}
 .ss-cap a{color:#e9e7e2;border-bottom:1px solid #b9ff47;text-decoration:none}
 .ss-scene .ss-honest{margin-top:18px}
 @media(max-width:760px){.ss-facts>div{grid-template-columns:1fr;gap:4px}}
+/* overrides: neutral theme styles nav/headings for light pages */
+.ss-story nav{position:static;background:#0c0c0e;box-shadow:none;backdrop-filter:none}
+.ss-story h1,.ss-story h2,.ss-story h3{color:#e9e7e2;background:none;-webkit-text-fill-color:#e9e7e2;text-shadow:none}
+.ss-story .ss-act h2{color:#e9e7e2;-webkit-text-fill-color:#e9e7e2}
