@@ -145,3 +145,46 @@ export const Bandwidth=()=>(
 );
 
 export {Frame};
+
+export const Materials=()=>(
+  <div className="gm-grid">
+    <div className="gm-tile">
+      <span className="gu-lab">Latency &middot; 20s deep search</span>
+      <div className="gm-tl"><i style={{width:'40%'}}/></div>
+      <span className="gm-tl-t">8s of 20s</span>
+      <div className="gm-skel">
+        <div className="gm-sk-txt">12 papers screened &middot; 6 kept</div>
+        <div className="gm-sk-row"/>
+        <div className="gm-sk-row gm-sk-2"/>
+      </div>
+      <span className="rd-chip">Partial results</span>
+    </div>
+    <div className="gm-tile">
+      <span className="gu-lab">Streaming tool calls</span>
+      <div className="gm-tool"><span>search_papers</span><span className="rd-v rd-v-ok">done &middot; 1.2s</span></div>
+      <div className="gm-tool"><span>read_full_text</span><span className="gm-stream">&#9608;&#9608;&#9613;</span></div>
+      <div className="gm-tool gm-queued"><span>extract_methods</span><span className="gu-meta">queued</span></div>
+    </div>
+    <div className="gm-tile">
+      <span className="gu-lab">Ambiguous query</span>
+      <div className="rd-qbar"><span>&ldquo;effect of sleep&rdquo;</span></div>
+      <div className="rd-chips"><span className="rd-chip">Duration or quality?</span><span className="rd-chip">Which population?</span><span className="rd-chip">Memory or mood?</span></div>
+    </div>
+    <div className="gm-tile">
+      <span className="gu-lab">Imperfect output</span>
+      <div className="gu-sent"><span><span className="gu-dot gu-dot-mid"/>Melatonin helps older adults sleep.</span><span className="rd-v rd-v-warn2">Could not be checked</span></div>
+      <div className="gu-btnrow"><span className="gu-btn">Show anyway</span><span className="gu-btn">Regenerate</span></div>
+    </div>
+    <div className="gm-tile">
+      <span className="gu-lab">Failure recovery</span>
+      <div className="gu-sent"><span><span className="gu-dot gu-dot-lo"/>3. Extract methods</span><span className="rd-v rd-v-no">Failed &middot; 6 credits spent</span></div>
+      <div className="gu-btnrow"><span className="gu-btn">Resume</span><span className="gu-btn">Narrow scope</span><span className="gu-btn">Keep 2 steps</span></div>
+    </div>
+    <div className="gm-tile">
+      <span className="gu-lab">Prompt &amp; context</span>
+      <div className="rd-chips"><span className="rd-chip">sleep &amp; memory review <span className="gm-x">&#10005;</span></span><span className="rd-chip">41 papers <span className="gm-x">&#10005;</span></span><span className="rd-chip">cap 25 credits <span className="gm-x">&#10005;</span></span></div>
+      <div className="gu-sub">Context 62%<div className="gu-bar"><i style={{width:'62%'}}/></div></div>
+      <div className="gu-sub">Credits 9 of 22<div className="gu-bar"><i style={{width:'41%'}}/></div></div>
+    </div>
+  </div>
+);

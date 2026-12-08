@@ -2,7 +2,7 @@ import Link from 'next/link';
 import type {ReactNode} from 'react';
 import {GlimpsePlan,GlimpseLedger,CoverageScreen,RecoveryScreen,RoleScreen,ShareScreen,ChatRedesign} from '../story/live';
 import SiteRedesign from './redesign';
-import {Frame as GFrame,CiteTrust,GenUI,AgentSteps,Artifact,Atomic,Funnel,Bandwidth} from './genui';
+import {Frame as GFrame,CiteTrust,GenUI,AgentSteps,Artifact,Atomic,Funnel,Bandwidth,Materials} from './genui';
 
 export const metadata={
   title:'SciSpace, shown not told: a near-zero-text visual case (concept) - Ayodhya Mohanthy',
@@ -131,6 +131,7 @@ return <main className="ss-story vz-page">
       <GFrame label="Run control &middot; pause &middot; steer &middot; undo &middot; concept"><AgentSteps/></GFrame>
       <GFrame label="Copy-ready artifact &middot; no filler &middot; concept"><Artifact/></GFrame>
       <GFrame label="Atomic system &middot; tokens to templates &middot; concept"><Atomic/></GFrame>
+      <GFrame label="Design materials &middot; latency &middot; streams &middot; ambiguity &middot; failure &middot; context &middot; concept"><Materials/></GFrame>
     </div>
   </section>
 
