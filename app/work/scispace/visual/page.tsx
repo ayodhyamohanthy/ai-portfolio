@@ -50,11 +50,19 @@ const PainExport=()=><div className="ss-device">
   <div className="sd-card"><b>review.pdf</b><div className="sd-muted">Your reviewer asks how it was made. The file carries no record.</div></div>
 </div>;
 
-const Pair=({n,pain,fix}:{n:string;pain:ReactNode;fix:ReactNode})=>(
+const Proof=({src,alt,tag}:{src:string;alt:string;tag:string})=>(
+  <figure className="vz-proof">
+    <img loading="lazy" src={src} alt={alt}/>
+    <figcaption><Tag tone="real">{tag}</Tag></figcaption>
+  </figure>
+);
+
+const Pair=({n,pain,fix,proof}:{n:string;pain:ReactNode;fix:ReactNode;proof?:ReactNode})=>(
   <div className="vz-pair">
     <div className="vz-cell"><span className="vz-badge vz-x">&#10005;</span><span className="vz-n">{n}</span>{pain}</div>
     <div className="ps-arrow">&#8594;</div>
     <div className="vz-cell"><span className="vz-badge vz-ok">&#10003;</span>{fix}</div>
+    {proof}
   </div>
 );
 
@@ -88,10 +96,10 @@ return <main className="ss-story">
 
   <section className="ps-wrap" style={{paddingTop:0}}>
     <Pair n="1" pain={<PainCredits/>} fix={<GlimpsePlan/>}/>
-    <Pair n="2" pain={<PainTrust/>} fix={<GlimpseLedger/>}/>
-    <Pair n="3" pain={<PainCoverage/>} fix={<CoverageScreen/>}/>
+    <Pair n="2" pain={<PainTrust/>} fix={<GlimpseLedger/>} proof={<Proof src="/scispace-story/real-citation-verifier.png" alt="SciSpace guide: Citation Verifier checks whether sources support your claims" tag="Real &middot; scispace.com guide &middot; 7 Oct 2026"/>}/>
+    <Pair n="3" pain={<PainCoverage/>} fix={<CoverageScreen/>} proof={<Proof src="/scispace-story/real-litsearch.png" alt="SciSpace Literature Search page with Standard, High Quality and Deep Review modes" tag="Real &middot; scispace.com/search &middot; 8 Dec 2026"/>}/>
     <Pair n="4" pain={<PainDeadRun/>} fix={<RecoveryScreen/>}/>
-    <Pair n="5" pain={<PainLost/>} fix={<RoleScreen/>}/>
+    <Pair n="5" pain={<PainLost/>} fix={<RoleScreen/>} proof={<Proof src="/scispace-story/real-agents.png" alt="SciSpace Agent Gallery showing 200 of 3420 agents" tag="Real &middot; scispace.com/agents &middot; 8 Dec 2026"/>}/>
     <Pair n="6" pain={<PainExport/>} fix={<ShareScreen/>}/>
   </section>
 
