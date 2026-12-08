@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import type {ReactNode} from 'react';
 import {GlimpsePlan,GlimpseLedger,CoverageScreen,RecoveryScreen,RoleScreen,ShareScreen,ChatRedesign} from '../story/live';
+import SiteRedesign from './redesign';
 
 export const metadata={
   title:'SciSpace, shown not told: a near-zero-text visual case (concept) - Ayodhya Mohanthy',
@@ -117,7 +118,12 @@ return <main className="ss-story">
   </section>
 
   <section className="ss-today" style={{paddingTop:0}}>
-    <div style={{textAlign:'center'}}><Tag tone="concept">The redesign &middot; chat-first &middot; concept &middot; made-up data</Tag></div>
+    <div style={{textAlign:'center',marginBottom:22}}><Tag tone="concept">The whole site, redesigned &middot; concept &middot; inspired by ChatGPT &middot; not OpenAI &middot; made-up data unless tagged real</Tag></div>
+    <SiteRedesign/>
+  </section>
+
+  <section className="ss-today" style={{paddingTop:0}}>
+    <div style={{textAlign:'center'}}><Tag tone="concept">The agent thread &middot; chat-first &middot; concept &middot; made-up data</Tag></div>
     <ChatRedesign/>
   </section>
 
