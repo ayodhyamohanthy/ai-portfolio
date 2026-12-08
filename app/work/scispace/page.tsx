@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import {GlimpsePlan,GlimpseLedger,GlimpseRunning} from './story/live';
 import type {ReactNode} from 'react';
 import Reveal from '../../Reveal';
 
@@ -41,6 +42,7 @@ return <section className="native-story-block text-block" data-rv><div className
 
 export default function SciSpaceConcept(){
 return <main className="native-case-page"><aside className="native-case-rail"><Link href="/">Ayodhya Mohanthy</Link><div><p>CONCEPT · SELF-INITIATED · NOT AFFILIATED</p><h1>SciSpace, agent-first</h1><span>A design exploration of how an AI research assistant earns a researcher&apos;s trust when it acts for them. Built with my AI-native, agentic-first process, step by step. Not client work, no inside access, no claimed results.</span><div><i>CONCEPT</i><i>AGENTIC-FIRST</i><i>ILLUSTRATIVE</i></div></div><nav><a href="#story">Read the concept ↓</a><Link href="/work/scispace/story">The visual story ↗</Link><Link href="/work/skipwait">The shipped case: Skipwait ↗</Link><Link href="/process/in-practice">The process ↗</Link><Link href="/process/human-agent">The Checkable Loop ↗</Link></nav></aside><article className="native-case-story" id="story">
+<section className="home-glimpse" data-rv><span className="hg-eyebrow">AI-native, live on this page &middot; not screenshots</span><h2>The agent&apos;s work, visible. Plan, cost, verdicts, state.</h2><p>Three live concept components from this exploration: a plan with a cost cap, a claim ledger with verdicts, and a running agent. Rendered with no images and no scripts. Concept screens, made-up data, not SciSpace screens.</p><div className="ss-glimpse-grid"><GlimpsePlan/><GlimpseLedger/><GlimpseRunning/></div><Link className="hg-link" href="/work/scispace/story">Open the full visual story ↗</Link></section>
 
 <header data-rv className="native-case-hero dense"><div><p>CONCEPT CASE STUDY · BRIEF TO NEXT LOOP</p><h2>Make the agent&apos;s work checkable, not just fast.</h2><div className="native-impact-line"><span>Read this first</span><b>I have no affiliation with SciSpace and no inside data. Everything about the product comes from public pages linked in the sources section. Wireframes are illustrative concepts I drew. Nothing here is a result, a metric or a claim about SciSpace&apos;s internals.</b></div></div></header>
 <section className="native-story-block text-block role-strip" data-rv><div className="native-story-copy"><span>FOR THE SCISPACE SENIOR AI PRODUCT DESIGNER ROLE</span><h2>Every requirement, answered in this portfolio.</h2>
