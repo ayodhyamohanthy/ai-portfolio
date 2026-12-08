@@ -73,6 +73,7 @@ return <main className="ss-story vz-page">
   <nav className="ss-nav">
     <Link className="ss-word" href="/">Ayodhya Mohanthy</Link>
     <div>
+      <Link href="/work/scispace/proto">Prototype</Link>
       <Link href="/work/scispace/story">Story</Link>
       <Link href="/work/scispace">Deep dive</Link>
       <Link href="/work/skipwait">Skipwait</Link>

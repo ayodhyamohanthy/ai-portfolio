@@ -1275,3 +1275,21 @@ a.hal-src{border-bottom:1px solid var(--violet);color:#57544e}
 .gm-x{margin-left:4px;color:#b9b7b0}
 .rd-v-warn2{background:#fdf3e2;color:#a5670a}
 @media(max-width:760px){.gm-grid{grid-template-columns:1fr}}
+.pi-page{padding-bottom:110px}
+.pi-stage{margin:0 auto 26px;max-width:860px;padding:0 4vw;display:flex;flex-direction:column;gap:8px}
+.pi-num{font:600 10px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#8d8a84}
+.pi-btn{cursor:pointer;border:none;background:none;font:inherit}
+button.rd-chip{cursor:pointer}
+button.gu-btn{cursor:pointer}
+.pi-on{background:#1e7a4f!important;color:#fff!important;border-color:#1e7a4f!important}
+.pi-step{text-align:left;width:100%;cursor:pointer;background:none}
+.pi-dim{opacity:.4}
+.pi-anim i{animation:pi-run 2.2s ease-in-out infinite alternate}
+@keyframes pi-run{from{width:55%}to{width:85%}}
+.pi-bar{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;display:flex;align-items:center;gap:14px;background:#171718;border:1px solid #333;border-radius:99px;padding:10px 18px;box-shadow:0 12px 32px rgba(0,0,0,.5);z-index:50}
+.pi-dots{display:flex;gap:6px}
+.pi-d{width:9px;height:9px;border-radius:50%;background:#3a3a41}
+.pi-d-on{background:#b9ff47}
+.pi-count{font:600 11px 'IBM Plex Mono',ui-monospace,monospace;color:#b9b6af}
+.pi-bar .gu-btn{background:#fff}
+.pi-page .rd-send{cursor:pointer}
