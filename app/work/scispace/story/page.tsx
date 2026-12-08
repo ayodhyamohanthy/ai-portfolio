@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import type {ReactNode} from 'react';
-import {GlimpsePlan,GlimpseLedger,GlimpseRunning,PlanScreen,LedgerScreen,CoverageScreen,RecoveryScreen,RoleScreen,ShareScreen,EmptyScreen,RunningScreen,LowCreditsScreen,RetractionScreen,ReturnScreen,UploadScreen,DesktopScreen} from './live';
+import {GlimpsePlan,GlimpseLedger,GlimpseRunning,PainFixMap,PlanScreen,LedgerScreen,CoverageScreen,RecoveryScreen,RoleScreen,ShareScreen,EmptyScreen,RunningScreen,LowCreditsScreen,RetractionScreen,ReturnScreen,UploadScreen,DesktopScreen} from './live';
 
 export const metadata={
   title:'SciSpace in 12 screens, a visual design story (concept) - Ayodhya Mohanthy',
@@ -46,6 +46,12 @@ return <main className="ss-story">
       <GlimpseLedger/>
       <GlimpseRunning/>
     </div>
+  </section>
+
+  <section className="ps-wrap">
+    <span className="ss-eyebrow">Problems &rarr; solutions, at a glance</span>
+    <p className="ss-cap" style={{marginTop:10}}>Each pain point, its design fix, and the data behind the call: evidence strength, build cost and risk. Estimates are labelled estimates; strength labels follow the evidence rules in scene 05.</p>
+    <PainFixMap/>
   </section>
 
   <div className="ss-act"><b>ACT I</b><h2>The question</h2></div>

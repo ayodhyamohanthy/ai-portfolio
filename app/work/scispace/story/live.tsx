@@ -228,3 +228,57 @@ export function DesktopScreen(){return <div>
   </div></div>
   <Cap>Live HTML component. Concept screen, made-up data. On a phone, swipe sideways to see the whole screen.</Cap>
 </div>;}
+
+const PainFix=({pain,painSub,fix,fixSub,chips}:{pain:string;painSub:string;fix:string;fixSub:string;chips:[string,string][]})=>(
+  <div className="ps-row">
+    <div className="ps-card ps-pain"><span className="ps-mark">&#10005;</span><b>{pain}</b>{painSub}</div>
+    <div className="ps-arrow">&#8594;</div>
+    <div className="ps-card ps-fix"><span className="ps-mark">&#10003;</span><b>{fix}</b>{fixSub}</div>
+    <div className="ps-chips">{chips.map(([k,v])=><span key={k} className={`ps-chip ${k==='Evidence'?'ev':(k.startsWith('Build')?'est':'')}`}>{k}: {v}</span>)}</div>
+  </div>
+);
+
+export function PainFixMap(){return <>
+  <PainFix
+    pain="Credits are hard to predict"
+    painSub="People feel ambushed when the bill lands. Gap 1."
+    fix="Plan and price before every run"
+    fixSub="Steps, a credit range and a spend cap. Approve once. Cost becomes a choice, not a surprise."
+    chips={[['Evidence','Strong: SciSpace help text + reviews'],['Build','3-5 engineer-weeks (estimate)'],['User cost','One extra screen per run'],['Risk','Wrong estimate, start with a ceiling']]}
+  />
+  <PainFix
+    pain="No way to tell which answers to trust"
+    painSub="Verification is a separate audit you have to ask for. Gaps 2 and 3."
+    fix="Every sentence carries a live verdict"
+    fixSub="Supports, not in the source, or could not be checked - inline, as the agent writes. Export flags, never blocks."
+    chips={[['Evidence','Medium: strong demand signal, behaviour unproven'],['Build','6-10 engineer-weeks (estimate)'],['User cost','Visual noise, some latency'],['Risk','A sure-looking wrong verdict hurts more than none']]}
+  />
+  <PainFix
+    pain="Nobody sees how well the search did"
+    painSub="A result hides what was missed. Gap 2."
+    fix="A coverage strip on every result"
+    fixSub="Found 48, read 41 full texts, 7 abstract only, 3 sources would not open. One line, tap for detail."
+    chips={[['Evidence','Medium: category trust concern + Microsoft guidance'],['Build','2-3 engineer-weeks (estimate)'],['User cost','One line of text'],['Risk','Low numbers alarm - honestly shows retrieval gaps']]}
+  />
+  <PainFix
+    pain="A stopped run means lost work"
+    painSub="Failure is expected, and today it is a dead end. Gap 1."
+    fix="Recovery as a first-class screen"
+    fixSub="What finished stays. What failed, in plain words. Resume from the failed step or take a smaller scope."
+    chips={[['Evidence','Medium: reviewer complaints + PAIR and NN/g guidance'],['Build','4-8 engineer-weeks (estimate)'],['User cost','Low'],['Risk','Refunding failed-step credits is a business call']]}
+  />
+  <PainFix
+    pain="New users cannot see what the agent can do"
+    painSub="Most researchers have not heard of tools like this, and price meets people paying out of pocket. Gaps 4, 5 and 6."
+    fix="First run by role, with prices shown"
+    fixSub="Student, reviewer or writer. Three starter jobs, each with a sample result, a cost range and a stated limit."
+    chips={[['Evidence','Weak to medium: test before building'],['Build','2-3 engineer-weeks (estimate)'],['User cost','One skippable question'],['Risk','Wrong segment, keep an all-tasks list']]}
+  />
+  <PainFix
+    pain="Reviewers cannot verify the process"
+    painSub="Trust stops at the tool's border; uploads feel risky. Gaps 2 and 7."
+    fix="A run record that travels"
+    fixSub="Queries, sources, dates, counts and who decided each call - exported with an AI-use statement, machine-readable."
+    chips={[['Evidence','Medium: no journal-demand evidence yet'],['Build','5-8 engineer-weeks (estimate)'],['User cost','Low'],['Risk','Logs hold sensitive queries, privacy review required']]}
+  />
+</>;}

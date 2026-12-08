@@ -1052,3 +1052,19 @@ a.hal-src{border-bottom:1px solid var(--violet);color:#57544e}
 .home-glimpse>p{color:#b9b6af;font-size:14.5px;max-width:640px;margin:0}
 .home-glimpse .ss-glimpse-grid{padding:0;max-width:none}
 .home-glimpse .hg-link{display:inline-block;margin-top:22px;color:#e9e7e2;border-bottom:1px solid #b9ff47;text-decoration:none;font-size:14.5px}
+/* problems -> solutions, visual pairs */
+.ps-wrap{padding:4vw 5vw 8vw;max-width:1200px}
+.ps-row{display:grid;grid-template-columns:1fr 44px 1fr;gap:14px;align-items:stretch;margin:16px 0}
+.ps-card{border-radius:16px;padding:18px 18px 16px;position:relative;font-size:14.5px;line-height:1.5}
+.ps-pain{background:#1d1313;border:1px solid #45262a;color:#e9cfc9}
+.ps-fix{background:#101b12;border:1px solid #1f4a2e;color:#cdeeda}
+.ps-mark{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;font-weight:800;font-size:16px;margin-bottom:10px}
+.ps-pain .ps-mark{background:#b3261e;color:#fff}
+.ps-fix .ps-mark{background:#1e7a4f;color:#fff}
+.ps-card b{display:block;font-size:15.5px;margin-bottom:4px;color:#fff}
+.ps-arrow{display:grid;place-items:center;color:#b9ff47;font-size:22px;font-weight:700}
+.ps-chips{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;margin-top:-4px}
+.ps-chip{font:600 10.5px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.1em;border:1px solid #3a3a41;border-radius:99px;padding:4px 10px;color:#b9b6af;text-transform:uppercase}
+.ps-chip.ev{color:#b9ff47;border-color:#3d4a1f}
+.ps-chip.est{color:#d8b25c;border-color:#4a3d1f}
+@media(max-width:760px){.ps-row{grid-template-columns:1fr}.ps-arrow{transform:rotate(90deg);height:26px}}
