@@ -162,7 +162,7 @@ return <main className="ss-story vz-page">
     <Sec n="08">Try it: the interactive prototype</Sec>
     <div style={{textAlign:'center',marginBottom:22}}><Tag tone="concept">Interactive prototype &middot; concept &middot; made-up data &middot; not affiliated with SciSpace or OpenAI</Tag></div>
     <div className="vz-embed">
-      <iframe src="/vibe-proto/" title="Interactive SciSpace concept prototype by Ayodhya Mohanthy" loading="lazy"/>
+      <iframe src="/vibe-proto" title="Interactive SciSpace concept prototype by Ayodhya Mohanthy" loading="lazy"/>
     </div>
     <p className="vz-embed-cap">Built by Ayodhya. A 2-minute guided tour runs inside. <a href="https://050ce23d187cbfe00c2aeed94607aa9fe7bae16a.web.vibecode.run/" target="_blank" rel="noopener noreferrer">Open full screen &#8599;</a></p>
   </section>
