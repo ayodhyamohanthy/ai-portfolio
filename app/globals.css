@@ -1278,7 +1278,7 @@ a.hal-src{border-bottom:1px solid var(--violet);color:#57544e}
 .pi-page{padding-bottom:110px}
 .pi-stage{margin:0 auto 26px;max-width:860px;padding:0 4vw;display:flex;flex-direction:column;gap:8px}
 .pi-num{font:600 10px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#8d8a84}
-.pi-btn{cursor:pointer;border:none;background:none;font:inherit}
+.pi-btn{cursor:pointer;font:inherit}
 button.rd-chip{cursor:pointer}
 button.gu-btn{cursor:pointer}
 .pi-on{background:#1e7a4f!important;color:#fff!important;border-color:#1e7a4f!important}
