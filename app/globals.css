@@ -1188,3 +1188,4 @@ a.hal-src{border-bottom:1px solid var(--violet);color:#57544e}
 .vz-st-lost{border-style:dashed;opacity:.5}
 .vz-st-x{background:#b3261e;border-color:#b3261e}
 .vz-empty{display:grid;place-items:center;padding:26px 0;font-size:30px;color:#c9c7c0}
+.vz-page .vz-hide{display:none}

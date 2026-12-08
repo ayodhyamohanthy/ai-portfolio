@@ -79,7 +79,7 @@ export function CoverageScreen(){return <div>
       <div className="sd-row" style={{marginTop:6}}><span><b>7</b> abstract only</span><span className="sd-muted">3 sources could not open</span></div>
       <div className="sd-link" style={{marginTop:8}}>See which papers and sources</div>
     </div>
-    <div className="sd-muted">How well the system did, not only what it did. One line on every result.</div>
+    <div className="sd-muted vz-hide">How well the system did, not only what it did. One line on every result.</div>
   </div>
   <Cap>Live HTML component. Concept screen, made-up data. Not a SciSpace screen.</Cap>
 </div>;}
@@ -105,7 +105,7 @@ export function RoleScreen(){return <div>
     <div className="sd-role"><b>Student</b><span className="sd-muted">Explain a paper simply. about 1 credit</span></div>
     <div className="sd-role"><b>Reviewer</b><span className="sd-muted">Check the claims in a draft. about 3 to 5 credits</span></div>
     <div className="sd-role"><b>Writer</b><span className="sd-muted">Build a cited related-work section. about 4 to 8 credits</span></div>
-    <div className="sd-muted">Each starter job shows a sample result, a cost range and a stated limit.</div>
+    <div className="sd-muted vz-hide">Each starter job shows a sample result, a cost range and a stated limit.</div>
     <div className="sd-btn">Start as a student</div>
     <div className="sd-link" style={{textAlign:'center',marginTop:8}}>Show all tasks</div>
   </div>
@@ -121,7 +121,7 @@ export function ShareScreen(){return <div>
     <div className="sd-card"><div className="sd-row"><span>The report</span><span className="sd-toggle">On</span></div></div>
     <div className="sd-card"><div className="sd-row"><span>The claim ledger and verdicts</span><span className="sd-toggle">On</span></div></div>
     <div className="sd-card"><div className="sd-row"><span>The run record</span><span className="sd-toggle">On</span></div></div>
-    <div className="sd-muted">Edits by others are marked with their name.</div>
+    <div className="vz-hide sd-muted">Edits by others are marked with their name.</div>
     <div className="sd-btn">Share</div>
     <div className="sd-note">Example address. Concept screen.</div>
   </div>
@@ -291,7 +291,7 @@ export function ChatRedesign(){return <div className="cg-chat">
     <div className="cg-agent">
       <div className="cg-avatar">&#10022;</div>
       <div className="cg-agentcol">
-        <div className="cg-msg">Here is the plan before any credits are spent. Edit any step, or approve once.</div>
+        <div className="cg-msg vz-hide">Here is the plan before any credits are spent. Edit any step, or approve once.</div>
         <div className="cg-plan">
           <div className="sd-row"><span>1. Search 3 sources</span><span className="sd-muted">1-2 credits</span></div>
           <div className="sd-row" style={{marginTop:4}}><span>2. Screen titles and abstracts</span><span className="sd-muted">4-8</span></div>
