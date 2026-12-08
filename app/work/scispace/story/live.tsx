@@ -282,3 +282,33 @@ export function PainFixMap(){return <>
     chips={[['Evidence','Medium: no journal-demand evidence yet'],['Build','5-8 engineer-weeks (estimate)'],['User cost','Low'],['Risk','Logs hold sensitive queries, privacy review required']]}
   />
 </>;}
+
+export function ChatRedesign(){return <div className="cg-chat">
+  <div className="cg-head"><b>SciSpace</b><span>Agent &middot; Plan first</span></div>
+  <div className="cg-pills"><span className="cg-pill">Search Papers</span><span className="cg-pill">Literature Review</span><span className="cg-pill">Draft</span></div>
+  <div className="cg-body">
+    <div className="cg-user">Screen 48 papers on sleep and memory in older adults, then draft the related-work paragraph.</div>
+    <div className="cg-agent">
+      <div className="cg-avatar">&#10022;</div>
+      <div className="cg-agentcol">
+        <div className="cg-msg">Here is the plan before any credits are spent. Edit any step, or approve once.</div>
+        <div className="cg-plan">
+          <div className="sd-row"><span>1. Search 3 sources</span><span className="sd-muted">1-2 credits</span></div>
+          <div className="sd-row" style={{marginTop:4}}><span>2. Screen titles and abstracts</span><span className="sd-muted">4-8</span></div>
+          <div className="sd-row" style={{marginTop:4}}><span>3. Extract methods</span><span className="sd-muted">6-12</span></div>
+          <div className="sd-row" style={{marginTop:8,borderTop:'1px solid #ececec',paddingTop:8}}><b>Estimate 11-22 credits</b><span className="sd-muted">Cap 25</span></div>
+          <span className="cg-approved">Approved by you</span>
+        </div>
+        <div className="cg-steps">
+          <div><span className="cg-ok">&#10003;</span> Search 3 sources. 48 papers found.</div>
+          <div><span className="cg-ok">&#10003;</span> Screen titles and abstracts. 12 shortlisted.</div>
+          <div><span className="cg-run"/> Extract methods. 41 of 48 full texts read.</div>
+        </div>
+        <div className="cg-msg">Short sleep is linked to weaker recall in older adults.<span className="sd-chip chip-ok">Supports</span></div>
+        <div className="cg-msg" style={{marginTop:6}}>Naps improve recall by 30%.<span className="sd-chip chip-bad">Not in the source</span></div>
+        <div className="cg-coverage">Coverage: 48 found &middot; 41 full texts &middot; 7 abstract only &middot; 3 sources could not open</div>
+      </div>
+    </div>
+  </div>
+  <div className="cg-composer"><span className="cg-plus">+</span>Message SciSpace&hellip;<span className="cg-send">&#8593;</span></div>
+</div>;}

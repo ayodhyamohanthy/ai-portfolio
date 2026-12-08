@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import type {ReactNode} from 'react';
-import {GlimpsePlan,GlimpseLedger,GlimpseRunning,PainFixMap,PlanScreen,LedgerScreen,CoverageScreen,RecoveryScreen,RoleScreen,ShareScreen,EmptyScreen,RunningScreen,LowCreditsScreen,RetractionScreen,ReturnScreen,UploadScreen,DesktopScreen} from './live';
+import {GlimpsePlan,GlimpseLedger,GlimpseRunning,PainFixMap,ChatRedesign,PlanScreen,LedgerScreen,CoverageScreen,RecoveryScreen,RoleScreen,ShareScreen,EmptyScreen,RunningScreen,LowCreditsScreen,RetractionScreen,ReturnScreen,UploadScreen,DesktopScreen} from './live';
 
 export const metadata={
   title:'SciSpace in 12 screens, a visual design story (concept) - Ayodhya Mohanthy',
@@ -48,10 +48,23 @@ return <main className="ss-story">
     </div>
   </section>
 
+  <section className="ss-today">
+    <span className="ss-eyebrow">Where SciSpace starts today</span>
+    <p className="ss-cap" style={{marginTop:10}}>SciSpace already ships a chat-first surface: one composer, &quot;Give me any task to work on&quot;, with Search Papers, Literature Review, Draft, Diagrams and Presentation one tap away, and their claim of 11 million+ researchers. This case starts from what is real, then asks what the agent&apos;s work should show on it.</p>
+    <figure><img loading="eager" src="/scispace-story/real-today-chat.png" alt="SciSpace's real product home at scispace.com: a chat-first composer with task chips for Search Papers, Literature Review, Draft, Diagrams and Presentation"/><figcaption>SciSpace&apos;s real product home, captured 8 Dec 2026 from scispace.com. Their screen and their claims, shown as the starting point. Everything after this section is my concept, not their product.</figcaption></figure>
+  </section>
+
   <section className="ps-wrap">
     <span className="ss-eyebrow">Problems &rarr; solutions, at a glance</span>
     <p className="ss-cap" style={{marginTop:10}}>Each pain point, its design fix, and the data behind the call: evidence strength, build cost and risk. Estimates are labelled estimates; strength labels follow the evidence rules in scene 05.</p>
     <PainFixMap/>
+  </section>
+
+  <section className="ss-today" style={{paddingTop:0}}>
+    <span className="ss-eyebrow">The redesign, chat-first</span>
+    <p className="ss-cap" style={{marginTop:10}}>The same trust layer inside the conversational style researchers already know from ChatGPT: a clean thread, a rounded composer, and the agent&apos;s plan, cost, steps, verdicts and coverage visible in the reply. Live HTML below, no image, no scripts.</p>
+    <ChatRedesign/>
+    <p className="ss-device-cap">Live HTML component. Concept redesign in a chat-first style inspired by ChatGPT; not an OpenAI product and not endorsed by OpenAI or SciSpace. Made-up data.</p>
   </section>
 
   <div className="ss-act"><b>ACT I</b><h2>The question</h2></div>
