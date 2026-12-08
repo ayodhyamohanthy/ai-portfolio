@@ -14,41 +14,41 @@ const Tag=({children,tone}:{children:ReactNode;tone?:'real'|'concept'|'est'})=>(
 
 const PainCredits=()=><div className="ss-device">
   <div className="sd-row"><div className="sd-title">Run finished</div></div>
-  <div className="sd-card"><div className="sd-row"><span>This run used</span><b style={{color:'#b3261e',fontSize:20}}>62 credits</b></div>
-  <div className="sd-row" style={{marginTop:6}}><span>Your balance</span><b>3 left</b></div></div>
-  <div className="sd-muted">No estimate was shown before the run.</div>
+  <div className="sd-card">
+    <div className="sd-row"><span>Estimate</span><span className="sd-chip chip-bad">&#10005;</span></div>
+    <div className="sd-row" style={{marginTop:6}}><span>This run used</span><b style={{color:'#b3261e',fontSize:20}}>62 credits</b></div>
+    <div className="sd-row" style={{marginTop:6}}><span>Your balance</span><b>3 left</b></div>
+  </div>
 </div>;
 
 const PainTrust=()=><div className="ss-device">
   <div className="sd-title">Report</div>
   <div className="sd-card">
-    <div className="sd-sent">Naps improve recall by 30%.</div>
-    <div className="sd-sent">Melatonin helps older adults sleep.</div>
-    <div className="sd-sent">Exercise beats medication.</div>
+    <div className="sd-sent">Naps improve recall by 30%.<span className="sd-chip chip-warn">?</span></div>
+    <div className="sd-sent">Melatonin helps older adults sleep.<span className="sd-chip chip-warn">?</span></div>
+    <div className="sd-sent">Exercise beats medication.<span className="sd-chip chip-warn">?</span></div>
   </div>
-  <div className="sd-muted">Which of these can you defend? Nothing says.</div>
 </div>;
 
 const PainCoverage=()=><div className="ss-device">
   <div className="sd-title">Literature review</div>
-  <div className="sd-card"><b>6 sections, 41 citations.</b><div className="sd-muted">Looks complete. 7 papers were abstract-only and 3 sources never opened. You see none of that.</div></div>
+  <div className="sd-card"><div className="sd-row"><b>6 sections, 41 citations</b><span className="sd-chip chip-ok">Complete</span></div></div>
 </div>;
 
 const PainDeadRun=()=><div className="ss-device">
   <div className="sd-title">Run failed</div>
-  <div className="sd-card"><b>Something went wrong.</b><div className="sd-muted">Step 3 of 5. The first two steps are gone.</div></div>
+  <div className="sd-card"><div className="vz-steps"><span className="vz-st vz-st-lost"/><span className="vz-st vz-st-lost"/><span className="vz-st vz-st-x">&#10005;</span><span className="vz-st"/><span className="vz-st"/></div></div>
   <div className="sd-btn">Start over</div>
 </div>;
 
 const PainLost=()=><div className="ss-device">
   <div className="sd-title">Welcome</div>
-  <div className="sd-card"><div className="sd-muted" style={{textAlign:'center',padding:'14px 0'}}>Your library is empty.</div></div>
-  <div className="sd-muted">What can this do for you, and what does it cost? Nothing says.</div>
+  <div className="sd-card"><div className="vz-empty">?</div></div>
 </div>;
 
 const PainExport=()=><div className="ss-device">
   <div className="sd-title">Export</div>
-  <div className="sd-card"><b>review.pdf</b><div className="sd-muted">Your reviewer asks how it was made. The file carries no record.</div></div>
+  <div className="sd-card"><div className="sd-row"><b>review.pdf</b></div><div className="sd-row" style={{marginTop:6}}><span className="sd-muted">Record</span><span className="sd-chip chip-bad">&#10005;</span></div></div>
 </div>;
 
 const Proof=({src,alt,tag}:{src:string;alt:string;tag:string})=>(
@@ -68,7 +68,7 @@ const Pair=({n,pain,fix,proof}:{n:string;pain:ReactNode;fix:ReactNode;proof?:Rea
 );
 
 export default function SciSpaceVisual(){
-return <main className="ss-story">
+return <main className="ss-story vz-page">
   <nav className="ss-nav">
     <Link className="ss-word" href="/">Ayodhya Mohanthy</Link>
     <div>
@@ -118,7 +118,7 @@ return <main className="ss-story">
   </section>
 
   <section className="ss-today" style={{paddingTop:0}}>
-    <div style={{textAlign:'center',marginBottom:22}}><Tag tone="concept">The whole site, redesigned &middot; concept &middot; inspired by ChatGPT &middot; not OpenAI &middot; made-up data unless tagged real</Tag></div>
+    <div style={{textAlign:'center',marginBottom:22}}><Tag tone="concept">Redesigned &middot; concept &middot; inspired by ChatGPT &middot; not OpenAI</Tag></div>
     <SiteRedesign/>
   </section>
 

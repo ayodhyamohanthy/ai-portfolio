@@ -45,7 +45,6 @@ const Search=()=>(
     <div className="rd-res"><div className="rd-res-t">Short sleep is linked to weaker recall in older adults.</div><div className="rd-res-m"><span className="rd-v rd-v-ok">Supports</span><span className="rd-src">Full text</span></div></div>
     <div className="rd-res"><div className="rd-res-t">Naps improve recall by 30%.</div><div className="rd-res-m"><span className="rd-v rd-v-no">Not in the source</span><span className="rd-src rd-src-warn">Abstract only</span></div></div>
     <div className="rd-res"><div className="rd-res-t">Exercise beats medication for sleep onset.</div><div className="rd-res-m"><span className="rd-v rd-v-mid">Mixed</span><span className="rd-src">Full text</span></div></div>
-    <div className="rd-foot-note">Every result shows its verdict and how it was read.</div>
   </div>
 );
 
@@ -68,7 +67,6 @@ const Agents=()=>(
         </div>
       ))}
     </div>
-    <div className="rd-foot-note">Cost shown before the run. Agent names from SciSpace&apos;s real gallery; costs made up.</div>
   </div>
 );
 
@@ -89,7 +87,6 @@ const Pricing=()=>(
         </div>
       ))}
     </div>
-    <div className="rd-foot-note">24-hour money-back. <b>Real prices</b> from the dated capture.</div>
   </div>
 );
 
