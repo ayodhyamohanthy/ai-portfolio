@@ -1045,3 +1045,10 @@ a.hal-src{border-bottom:1px solid var(--violet);color:#57544e}
 .ss-device-cap{max-width:360px;margin:10px auto 0;color:#8d8a84;font-size:12.5px;text-align:center}
 @media(max-width:760px){.ss-device{max-width:100%}}
 .ss-story .ss-cap{color:#b9b6af}
+/* home: live AI-native glimpse band */
+.home-glimpse{background:#0c0c0e;color:#e9e7e2;border-radius:20px;padding:34px 30px 38px;margin:0 0 26px;font-family:'DM Sans',sans-serif}
+.home-glimpse .hg-eyebrow{font:600 10.5px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.2em;color:#b9ff47;text-transform:uppercase}
+.home-glimpse h2{font-family:Manrope,sans-serif;font-size:clamp(26px,3vw,40px);letter-spacing:-.035em;margin:12px 0 10px;font-weight:500;color:#e9e7e2;-webkit-text-fill-color:#e9e7e2;background:none;text-shadow:none}
+.home-glimpse>p{color:#b9b6af;font-size:14.5px;max-width:640px;margin:0}
+.home-glimpse .ss-glimpse-grid{padding:0;max-width:none}
+.home-glimpse .hg-link{display:inline-block;margin-top:22px;color:#e9e7e2;border-bottom:1px solid #b9ff47;text-decoration:none;font-size:14.5px}
