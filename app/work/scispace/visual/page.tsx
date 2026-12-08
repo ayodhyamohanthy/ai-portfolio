@@ -2,6 +2,7 @@ import Link from 'next/link';
 import type {ReactNode} from 'react';
 import {GlimpsePlan,GlimpseLedger,CoverageScreen,RecoveryScreen,RoleScreen,ShareScreen,ChatRedesign} from '../story/live';
 import SiteRedesign from './redesign';
+import {Frame as GFrame,CiteTrust,GenUI,AgentSteps,Artifact,Atomic,Funnel,Bandwidth} from './genui';
 
 export const metadata={
   title:'SciSpace, shown not told: a near-zero-text visual case (concept) - Ayodhya Mohanthy',
@@ -120,6 +121,25 @@ return <main className="ss-story vz-page">
   <section className="ss-today" style={{paddingTop:0}}>
     <div style={{textAlign:'center',marginBottom:22}}><Tag tone="concept">Redesigned &middot; concept &middot; inspired by ChatGPT &middot; not OpenAI</Tag></div>
     <SiteRedesign/>
+  </section>
+
+  <section className="ss-today" style={{paddingTop:0}}>
+    <div style={{textAlign:'center',marginBottom:22}}><Tag tone="concept">Generative UI &middot; concept &middot; made-up data</Tag></div>
+    <div className="rd-wrap">
+      <GFrame label="Verify in context &middot; concept &middot; made-up data"><CiteTrust/></GFrame>
+      <GFrame label="One query, intent-shaped renders &middot; concept &middot; made-up data"><GenUI/></GFrame>
+      <GFrame label="Run control &middot; pause &middot; steer &middot; undo &middot; concept"><AgentSteps/></GFrame>
+      <GFrame label="Copy-ready artifact &middot; no filler &middot; concept"><Artifact/></GFrame>
+      <GFrame label="Atomic system &middot; tokens to templates &middot; concept"><Atomic/></GFrame>
+    </div>
+  </section>
+
+  <section className="ss-today" style={{paddingTop:0}}>
+    <div style={{textAlign:'center',marginBottom:22}}><Tag tone="est">The two questions &middot; hypothesis + estimate &middot; not SciSpace data</Tag></div>
+    <div className="rd-wrap">
+      <GFrame label="Drop-off hypothesis &middot; made-up shape &middot; validate with SciSpace"><Funnel/></GFrame>
+      <GFrame label="Per component &middot; estimate &middot; engineer-weeks &middot; ask their team first"><Bandwidth/></GFrame>
+    </div>
   </section>
 
   <section className="ss-today" style={{paddingTop:0}}>
