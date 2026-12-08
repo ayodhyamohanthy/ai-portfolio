@@ -13,6 +13,10 @@ const Tag=({children,tone}:{children:ReactNode;tone?:'real'|'concept'|'est'})=>(
   <span className={`vz-tag ${tone?'vz-'+tone:''}`}>{children}</span>
 );
 
+const Sec=({n,children}:{n:string;children:ReactNode})=>(
+  <div className="vz-sec"><span>{n}</span><b>{children}</b></div>
+);
+
 const PainCredits=()=><div className="ss-device">
   <div className="sd-row"><div className="sd-title">Run finished</div></div>
   <div className="sd-card">
@@ -73,8 +77,6 @@ return <main className="ss-story vz-page">
   <nav className="ss-nav">
     <Link className="ss-word" href="/">Ayodhya Mohanthy</Link>
     <div>
-      <Link href="/work/scispace/proto">Prototype</Link>
-      <Link href="/work/scispace/story">Story</Link>
       <Link href="/work/scispace">Deep dive</Link>
       <Link href="/work/skipwait">Skipwait</Link>
     </div>
@@ -91,6 +93,7 @@ return <main className="ss-story vz-page">
   </header>
 
   <section className="ss-today" style={{paddingTop:0}}>
+    <Sec n="01">The product today</Sec>
     <figure style={{marginTop:0}}>
       <img loading="eager" src="/scispace-story/real-today-chat.png" alt="SciSpace's real product home: a chat-first composer with task chips"/>
       <figcaption><Tag tone="real">Real &middot; scispace.com &middot; 8 Dec 2026</Tag></figcaption>
@@ -98,6 +101,7 @@ return <main className="ss-story vz-page">
   </section>
 
   <section className="ps-wrap" style={{paddingTop:0}}>
+    <Sec n="02">Six pains, six fixes</Sec>
     <Pair n="1" pain={<PainCredits/>} fix={<GlimpsePlan/>}/>
     <Pair n="2" pain={<PainTrust/>} fix={<GlimpseLedger/>} proof={<Proof src="/scispace-story/real-citation-verifier.png" alt="SciSpace guide: Citation Verifier checks whether sources support your claims" tag="Real &middot; scispace.com guide &middot; 7 Oct 2026"/>}/>
     <Pair n="3" pain={<PainCoverage/>} fix={<CoverageScreen/>} proof={<Proof src="/scispace-story/real-litsearch.png" alt="SciSpace Literature Search page with Standard, High Quality and Deep Review modes" tag="Real &middot; scispace.com/search &middot; 8 Dec 2026"/>}/>
@@ -107,6 +111,7 @@ return <main className="ss-story vz-page">
   </section>
 
   <section className="ss-today" style={{paddingTop:0}}>
+    <Sec n="03">What it costs today</Sec>
     <div className="ss-today-grid">
       <figure style={{marginTop:0}}>
         <img loading="eager" src="/scispace-story/real-pricing.png" alt="SciSpace's real pricing page: Premium, Advanced and Max plans in INR, billed annually"/>
@@ -120,11 +125,13 @@ return <main className="ss-story vz-page">
   </section>
 
   <section className="ss-today" style={{paddingTop:0}}>
+    <Sec n="04">Chat-first redesign</Sec>
     <div style={{textAlign:'center',marginBottom:22}}><Tag tone="concept">Redesigned &middot; concept &middot; inspired by ChatGPT &middot; not OpenAI</Tag></div>
     <SiteRedesign/>
   </section>
 
   <section className="ss-today" style={{paddingTop:0}}>
+    <Sec n="05">Generative UI and the atomic system</Sec>
     <div style={{textAlign:'center',marginBottom:22}}><Tag tone="concept">Generative UI &middot; concept &middot; made-up data</Tag></div>
     <div className="rd-wrap">
       <GFrame label="Verify in context &middot; concept &middot; made-up data"><CiteTrust/></GFrame>
@@ -137,6 +144,7 @@ return <main className="ss-story vz-page">
   </section>
 
   <section className="ss-today" style={{paddingTop:0}}>
+    <Sec n="06">Funnel and build cost</Sec>
     <div style={{textAlign:'center',marginBottom:22}}><Tag tone="est">The two questions &middot; hypothesis + estimate &middot; not SciSpace data</Tag></div>
     <div className="rd-wrap">
       <GFrame label="Drop-off hypothesis &middot; made-up shape &middot; validate with SciSpace"><Funnel/></GFrame>
@@ -145,8 +153,18 @@ return <main className="ss-story vz-page">
   </section>
 
   <section className="ss-today" style={{paddingTop:0}}>
+    <Sec n="07">The agent thread</Sec>
     <div style={{textAlign:'center'}}><Tag tone="concept">The agent thread &middot; chat-first &middot; concept &middot; made-up data</Tag></div>
     <ChatRedesign/>
+  </section>
+
+  <section className="ss-today" style={{paddingTop:0}} id="proto">
+    <Sec n="08">Try it: the interactive prototype</Sec>
+    <div style={{textAlign:'center',marginBottom:22}}><Tag tone="concept">Interactive prototype &middot; concept &middot; made-up data &middot; not affiliated with SciSpace or OpenAI</Tag></div>
+    <div className="vz-embed">
+      <iframe src="/vibe-proto/" title="Interactive SciSpace concept prototype by Ayodhya Mohanthy" loading="lazy"/>
+    </div>
+    <p className="vz-embed-cap">Built by Ayodhya. A 2-minute guided tour runs inside. <a href="https://050ce23d187cbfe00c2aeed94607aa9fe7bae16a.web.vibecode.run/" target="_blank" rel="noopener noreferrer">Open full screen &#8599;</a></p>
   </section>
 
   <footer className="ss-credits">

@@ -2,7 +2,7 @@ import Link from 'next/link';
 export const metadata={title:'Agentic and AI-native work | Ayodhya Mohanthy',description:'Every agentic-first and AI-native project of mine, each as its own case study with the step-by-step process and real artifacts, labeled by provenance.'};
 const items=[
 {href:'/work/skipwait',n:'01',t:'Skipwait',k:'OWN PRODUCT · LIVE · PUBLIC BUILD',d:'A private referral network designed agent-first: consent-gated assistants, approval cards, reviewable activity. Full step-by-step case.'},
-{href:'/work/scispace',n:'02',t:'SciSpace, agent-first',k:'CONCEPT · NOT AFFILIATED',d:'An unaffiliated design exploration of an AI research assistant, from public sources. Five moves, labeled concept.'},
+{href:'/work/scispace/visual',n:'02',t:'SciSpace, agent-first',k:'CONCEPT · NOT AFFILIATED',d:'An unaffiliated design exploration of an AI research assistant, from public sources. Five moves, labeled concept.'},
 {href:'/work/freecoffee',n:'03',t:'FreeCoffee',k:'OWN PRODUCT · PUBLIC REPO · DEMO DATA',d:'Mac advertising on your terms. An operating manual for AI engineers and honest states as the design rule.'},
 {href:'/work/seatswap',n:'04',t:'SeatSwap',k:'OWN PRODUCT · PUBLIC BUILD PACK · LIVE PWA',d:'A train berth-swap PWA designed as a build pack for many AI agents working in claimed lanes.'},
 {href:'/work/ayodhya-system',n:'05',t:'ayodhya. design system',k:'OWN WORK · LIVE ON THIS SITE',d:'An agent-readable design system, process kit, harness reference and dated benchmark mirror.'},
