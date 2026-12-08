@@ -1008,3 +1008,39 @@ a.hal-src{border-bottom:1px solid var(--violet);color:#57544e}
 .ss-story nav{position:static;background:#0c0c0e;box-shadow:none;backdrop-filter:none}
 .ss-story h1,.ss-story h2,.ss-story h3{color:#e9e7e2;background:none;-webkit-text-fill-color:#e9e7e2;text-shadow:none}
 .ss-story .ss-act h2{color:#e9e7e2;-webkit-text-fill-color:#e9e7e2}
+/* live concept components: pure HTML/CSS screens, no image loading */
+.ss-glimpse{padding:2vw 5vw 8vw;max-width:1200px}
+.ss-glimpse-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:22px;margin-top:26px}
+.ss-device{background:#f7f4f0;color:#1c1a17;border-radius:22px;border:1px solid #e2ddd6;padding:18px 16px;font:14px/1.5 'DM Sans',sans-serif;max-width:360px;margin:0 auto;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+.ss-device.wide{max-width:720px}
+.sd-title{font-weight:700;font-size:19px;letter-spacing:-.01em}
+.sd-sub{color:#6e675e;font-size:12px;margin:2px 0 10px}
+.sd-card{background:#fff;border:1px solid #e6e1d9;border-radius:12px;padding:12px 14px;margin:10px 0}
+.sd-card.tint{background:#f3ece4;border-color:#eadfd2}
+.sd-row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.sd-muted{color:#6e675e;font-size:12px}
+.sd-link{color:#1e7a4f;font-weight:600;font-size:12.5px}
+.sd-btn{display:block;text-align:center;background:#2b211c;color:#fff;border-radius:12px;padding:11px 14px;font-weight:600;font-size:14px;margin:12px 0 0}
+.sd-btn.ghost{background:#fff;color:#1c1a17;border:1px solid #ddd5ca}
+.sd-btn-row{display:flex;gap:10px}.sd-btn-row .sd-btn{flex:1}
+.sd-chip{display:inline-block;font-size:10.5px;font-weight:600;border-radius:99px;padding:3px 9px;margin-left:6px;white-space:nowrap}
+.chip-ok{background:#e3f2e8;color:#1e7a4f;border:1px solid #bcd9c6}
+.chip-bad{background:#fbe7e5;color:#b3261e;border:1px solid #efc5c1}
+.chip-warn{background:#faf0dd;color:#8a5a00;border:1px solid #ecd9ae}
+.sd-sent{padding:8px 0;border-top:1px solid #eee7dd;font-size:13.5px}
+.sd-sent:first-of-type{border-top:0}
+.sd-flag{color:#8a5a00;font-weight:600;font-size:12px;margin-top:10px}
+.sd-live{display:inline-flex;align-items:center;gap:7px;font-size:11px;font-weight:700;letter-spacing:.08em;color:#b3261e;text-transform:uppercase}
+.sd-live::before{content:'';width:8px;height:8px;border-radius:50%;background:#b3261e;animation:sspulse 1.4s ease-in-out infinite}
+@keyframes sspulse{0%,100%{opacity:1}50%{opacity:.25}}
+.sd-bar{height:6px;border-radius:99px;background:#ece5da;overflow:hidden;margin:6px 0 2px}
+.sd-bar i{display:block;height:100%;background:#1e7a4f;border-radius:99px}
+.sd-note{color:#8a5a00;font-size:11.5px;margin-top:10px}
+.sd-toggle{font-size:11px;font-weight:700;color:#1e7a4f}
+.sd-field{background:#fff;border:1px solid #ddd5ca;border-radius:10px;padding:10px 12px;font-size:13px;margin:8px 0}
+.sd-role{border:1px solid #e6e1d9;border-radius:12px;padding:11px 13px;margin:8px 0;background:#fff}
+.sd-role b{display:block;font-size:14px}
+.sd-desk{display:grid;grid-template-columns:1fr 1.2fr 1fr;gap:12px;min-width:680px}
+.sd-desk .sd-card{margin:0}
+.ss-device-cap{max-width:360px;margin:10px auto 0;color:#8d8a84;font-size:12.5px;text-align:center}
+@media(max-width:760px){.ss-device{max-width:100%}}

@@ -1,14 +1,11 @@
 import Link from 'next/link';
 import type {ReactNode} from 'react';
+import {GlimpsePlan,GlimpseLedger,GlimpseRunning,PlanScreen,LedgerScreen,CoverageScreen,RecoveryScreen,RoleScreen,ShareScreen,EmptyScreen,RunningScreen,LowCreditsScreen,RetractionScreen,ReturnScreen,UploadScreen,DesktopScreen} from './live';
 
 export const metadata={
   title:'SciSpace in 12 screens, a visual design story (concept) - Ayodhya Mohanthy',
   description:'A self-initiated, evidence-labeled visual story: how SciSpace agents can show what ran, what it cost, and whether it holds up. Concept screens with made-up data; estimates labeled.',
 };
-
-const Shot=({src,alt,cap}:{src:string;alt:string;cap?:string})=>(
-  <figure><img loading="eager" src={src} alt={alt}/>{cap?<figcaption>{cap}</figcaption>:null}</figure>
-);
 
 const Facts=({rows}:{rows:[string,ReactNode][]})=>(
   <dl className="ss-facts">{rows.map(([k,v])=><div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
@@ -37,8 +34,19 @@ return <main className="ss-story">
     <span className="ss-eyebrow">Concept &middot; Self-initiated &middot; Not affiliated with SciSpace</span>
     <h1>SciSpace in 12 screens: a design case study.</h1>
     <p>Agents now do long, costly work. This story asks: can a researcher see what ran, what it cost, and whether it holds up? Told in four acts and twenty-three scenes.</p>
-    <div className="ss-honest"><b>Honest label.</b> Built from public sources only. Each line says whether it is evidence or my own hypothesis. Screens are concepts with made-up data, not tested with users. Build costs are estimates. The goal below is a goal, not a claim.</div>
+    <p style={{fontFamily:'Manrope,sans-serif',fontSize:'clamp(19px,2.4vw,28px)',letterSpacing:'-.02em',color:'#e9e7e2',maxWidth:760,marginTop:26}}>AI-native design: the screen shows what the agent did, what it cost, and whether it holds up.</p>
+    <div className="ss-honest"><b>Honest label.</b> Built from public sources only. Each line says whether it is evidence or my own hypothesis. The components below are live HTML, not images: concept screens with made-up data, not tested with users. Build costs are estimates. The goal below is a goal, not a claim.</div>
   </header>
+
+  <section className="ss-glimpse">
+    <span className="ss-eyebrow">The 5-second glimpse</span>
+    <p className="ss-cap" style={{marginTop:10}}>Three live concept components, not screenshots. They render with no image loading and no scripts. Made-up data, not SciSpace screens.</p>
+    <div className="ss-glimpse-grid">
+      <GlimpsePlan/>
+      <GlimpseLedger/>
+      <GlimpseRunning/>
+    </div>
+  </section>
 
   <div className="ss-act"><b>ACT I</b><h2>The question</h2></div>
 
@@ -96,7 +104,7 @@ return <main className="ss-story">
   <div className="ss-act"><b>ACT II</b><h2>Six moves</h2></div>
 
   <Scene n="07" act="ACT II" label="Concept screen, move 1 of 6. Made-up data." title="Plan and price before the run">
-    <Shot src="/scispace-story/01-plan-before-run.jpg" alt="Concept screen: a multi-step plan with an estimated credit range and a spend cap before the run starts" cap="Concept screen. Made-up data. Not a SciSpace screen."/>
+    <PlanScreen/>
     <p className="ss-cap">Every multi-step task opens as a plan: steps, sources, an estimated credit range and a cap the user sets. Edit any step. Approve once. Finished steps stay if the run stops. Answers gap 1. Cost becomes a choice, not a surprise.</p>
     <Facts rows={[
       ['Verdict','Good'],
@@ -111,7 +119,7 @@ return <main className="ss-story">
   </Scene>
 
   <Scene n="08" act="ACT II" label="Concept screen, move 2 of 6. Made-up data." title="A live claim ledger">
-    <Shot src="/scispace-story/02-claim-ledger.jpg" alt="Concept screen: a report where each sentence carries an inline verdict from a citation check" cap="Concept screen. Made-up data. Not a SciSpace screen."/>
+    <LedgerScreen/>
     <p className="ss-cap">Each sentence in a report carries one of the Citation Verifier verdicts, shown inline and updated as the agent writes. Unchecked claims are counted at the top. Export asks for a decision on each flagged claim. Answers gaps 2 and 3. Turns an audit into a state of the document.</p>
     <Facts rows={[
       ['Verdict','Good, with a condition'],
@@ -127,7 +135,7 @@ return <main className="ss-story">
   </Scene>
 
   <Scene n="09" act="ACT II" label="Concept screen, move 3 of 6. Made-up data." title="Coverage you can read">
-    <Shot src="/scispace-story/03-coverage-strip.jpg" alt="Concept screen: a one-line coverage strip on a result showing papers found, full texts read, and abstract-only count" cap="Concept screen. Made-up data. Not a SciSpace screen."/>
+    <CoverageScreen/>
     <p className="ss-cap">A one-line coverage strip on every result: papers found, full texts read, abstract-only count, sources it could not open. Tap to see which. Answers gap 2. It shows how well the system did, not only what it did.</p>
     <Facts rows={[
       ['Verdict','Good'],
@@ -142,7 +150,7 @@ return <main className="ss-story">
   </Scene>
 
   <Scene n="10" act="ACT II" label="Concept screen, move 4 of 6. Made-up data." title="Recovery as a first-class screen">
-    <Shot src="/scispace-story/04-recovery.jpg" alt="Concept screen: recovery after a stopped run, showing what finished, what failed, and a resume option" cap="Concept screen. Made-up data. Not a SciSpace screen."/>
+    <RecoveryScreen/>
     <p className="ss-cap">When a run stops: what finished, what failed and why in plain words, resume from the failed step, a smaller scope offered. Credits spent on a failed step are shown, and refunding them is a policy question for the team. Answers gap 1. Failure is expected, so design it.</p>
     <Facts rows={[
       ['Verdict','Good'],
@@ -157,7 +165,7 @@ return <main className="ss-story">
   </Scene>
 
   <Scene n="11" act="ACT II" label="Concept screen, move 5 of 6. Made-up data." title="A menu of jobs, by role">
-    <Shot src="/scispace-story/05-role-first-run.jpg" alt="Concept screen: a first run that asks whether you are a student, reviewer or writer, then offers three starter jobs" cap="Concept screen. Made-up data. Not a SciSpace screen."/>
+    <RoleScreen/>
     <p className="ss-cap">First run asks one question: student, reviewer or writer. Then three starter jobs with a sample result, a cost range and a stated limit. Answers gaps 4, 5 and 6.</p>
     <Facts rows={[
       ['Verdict','Good, unproven'],
@@ -172,7 +180,7 @@ return <main className="ss-story">
   </Scene>
 
   <Scene n="12" act="ACT II" label="Concept screen, move 6 of 6. Made-up data." title="A run record that travels">
-    <Shot src="/scispace-story/13-share-with-record.jpg" alt="Concept screen: sharing a report together with its run record" cap="Concept screen. Made-up data. Not a SciSpace screen."/>
+    <ShareScreen/>
     <p className="ss-cap">Every run produces a log: queries, sources, dates, filters, counts, who decided each call. It exports with an AI-use statement and in a machine-readable form so other agents and tools can read the provenance. Answers gaps 2 and 7. Reviewers get a record outside any one tool.</p>
     <Facts rows={[
       ['Verdict','Good for the long term'],
@@ -190,7 +198,7 @@ return <main className="ss-story">
   <p className="ss-cap" style={{padding:'0 5vw',maxWidth:1200}}>Design is also what happens when it is empty, slow, low on credits, wrong, or private.</p>
 
   <Scene n="13" act="ACT III" label="Concept screen, state 1 of 6. Made-up data." title="First visit, empty library">
-    <Shot src="/scispace-story/07-empty-library.jpg" alt="Concept screen: an empty library on a first visit with a role pick and three starter jobs" cap="Concept screen. Made-up data. Not a SciSpace screen."/>
+    <EmptyScreen/>
     <p className="ss-cap">Role pick (student, reviewer, writer), then three starter jobs with a cost shown. Show all tasks is one tap away.</p>
     <Facts rows={[
       ['What the user expects','To see what this does for me in one look, and to start without setup.'],
@@ -199,7 +207,7 @@ return <main className="ss-story">
   </Scene>
 
   <Scene n="14" act="ACT III" label="Concept screen, state 2 of 6. Made-up data." title="Running">
-    <Shot src="/scispace-story/08-running-state.jpg" alt="Concept screen: a run in progress with current step, papers read, cost so far, and pause" cap="Concept screen. Made-up data. Not a SciSpace screen."/>
+    <RunningScreen/>
     <p className="ss-cap">Live strip: current step, papers read, cost so far, pause. No fake progress bars.</p>
     <Facts rows={[
       ['What the user expects','Proof that it is working, and how long.'],
@@ -208,7 +216,7 @@ return <main className="ss-story">
   </Scene>
 
   <Scene n="15" act="ACT III" label="Concept screen, state 3 of 6. Made-up data." title="Credits too low for the plan">
-    <Shot src="/scispace-story/09-low-credits.jpg" alt="Concept screen: credits too low for the plan, offering a smaller scope and showing when credits reset" cap="Concept screen. Made-up data. Not a SciSpace screen."/>
+    <LowCreditsScreen/>
     <p className="ss-cap">Show the part of the plan the balance covers, offer a smaller scope, and show when credits reset. Upgrade is one option, not the only one.</p>
     <Facts rows={[
       ['What the user expects','To know what I can still do, not a wall.'],
@@ -217,7 +225,7 @@ return <main className="ss-story">
   </Scene>
 
   <Scene n="16" act="ACT III" label="Concept screen, state 4 of 6. Made-up data." title="Cited paper retracted or corrected">
-    <Shot src="/scispace-story/10-retraction-and-disagreement.jpg" alt="Concept screen: a cited paper was retracted, the claim is flagged and replacement sources are offered" cap="Concept screen. Made-up data. Not a SciSpace screen."/>
+    <RetractionScreen/>
     <p className="ss-cap">Flag the claim, show the notice, offer replacement sources. Requires a retraction data source, which I have not confirmed SciSpace has.</p>
     <Facts rows={[
       ['What the user expects','To be told before a reviewer tells me.'],
@@ -226,7 +234,7 @@ return <main className="ss-story">
   </Scene>
 
   <Scene n="17" act="ACT III" label="Concept screen, state 5 of 6. Made-up data." title="Returning after weeks">
-    <Shot src="/scispace-story/11-offline-return.jpg" alt="Concept screen: welcome back after time away, with a summary of what finished while offline" cap="Concept screen. Made-up data. Not a SciSpace screen."/>
+    <ReturnScreen/>
     <p className="ss-cap">Library opens on the last record with Run again on new sources.</p>
     <Facts rows={[
       ['What the user expects','To resume where I was.'],
@@ -235,7 +243,7 @@ return <main className="ss-story">
   </Scene>
 
   <Scene n="18" act="ACT III" label="Concept screen, state 6 of 6. Made-up data." title="Confidential upload">
-    <Shot src="/scispace-story/12-upload-privacy.jpg" alt="Concept screen: a confidential upload flow that states how the file is stored and used before it is added" cap="Concept screen. Made-up data. Not a SciSpace screen."/>
+    <UploadScreen/>
     <p className="ss-cap">Say how an upload is stored and used before it is added, in one line with a link. The policy itself is SciSpace&apos;s, which I have not seen in full.</p>
     <Facts rows={[
       ['What the user expects','To know who sees my paper and whether it trains a model.'],
@@ -244,7 +252,7 @@ return <main className="ss-story">
   </Scene>
 
   <Scene n="19" act="ACT III" label="Concept screen, made-up data." title="On desktop: plan, report and evidence side by side">
-    <div className="ss-wide"><Shot src="/scispace-story/14-desktop-workspace.jpg" alt="Concept desktop screen with plan, report with claim ledger, and evidence panes side by side" cap="Concept screen. Made-up data. On a phone, swipe sideways to see the whole screen."/></div>
+    <DesktopScreen/>
   </Scene>
 
   <div className="ss-act"><b>ACT IV</b><h2>The system and the proof</h2></div>
