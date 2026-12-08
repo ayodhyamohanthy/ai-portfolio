@@ -1,0 +1,120 @@
+import Link from 'next/link';
+import type {ReactNode} from 'react';
+import {GlimpsePlan,GlimpseLedger,CoverageScreen,RecoveryScreen,RoleScreen,ShareScreen,ChatRedesign} from '../story/live';
+
+export const metadata={
+  title:'SciSpace, shown not told: a near-zero-text visual case (concept) - Ayodhya Mohanthy',
+  description:'A design-only walkthrough: SciSpace today, six pains shown as UI, six fixes shown as UI, and a chat-first redesign. Real captures credited; concepts labelled with made-up data.',
+};
+
+const Tag=({children,tone}:{children:ReactNode;tone?:'real'|'concept'|'est'})=>(
+  <span className={`vz-tag ${tone?'vz-'+tone:''}`}>{children}</span>
+);
+
+const PainCredits=()=><div className="ss-device">
+  <div className="sd-row"><div className="sd-title">Run finished</div></div>
+  <div className="sd-card"><div className="sd-row"><span>This run used</span><b style={{color:'#b3261e',fontSize:20}}>62 credits</b></div>
+  <div className="sd-row" style={{marginTop:6}}><span>Your balance</span><b>3 left</b></div></div>
+  <div className="sd-muted">No estimate was shown before the run.</div>
+</div>;
+
+const PainTrust=()=><div className="ss-device">
+  <div className="sd-title">Report</div>
+  <div className="sd-card">
+    <div className="sd-sent">Naps improve recall by 30%.</div>
+    <div className="sd-sent">Melatonin helps older adults sleep.</div>
+    <div className="sd-sent">Exercise beats medication.</div>
+  </div>
+  <div className="sd-muted">Which of these can you defend? Nothing says.</div>
+</div>;
+
+const PainCoverage=()=><div className="ss-device">
+  <div className="sd-title">Literature review</div>
+  <div className="sd-card"><b>6 sections, 41 citations.</b><div className="sd-muted">Looks complete. 7 papers were abstract-only and 3 sources never opened. You see none of that.</div></div>
+</div>;
+
+const PainDeadRun=()=><div className="ss-device">
+  <div className="sd-title">Run failed</div>
+  <div className="sd-card"><b>Something went wrong.</b><div className="sd-muted">Step 3 of 5. The first two steps are gone.</div></div>
+  <div className="sd-btn">Start over</div>
+</div>;
+
+const PainLost=()=><div className="ss-device">
+  <div className="sd-title">Welcome</div>
+  <div className="sd-card"><div className="sd-muted" style={{textAlign:'center',padding:'14px 0'}}>Your library is empty.</div></div>
+  <div className="sd-muted">What can this do for you, and what does it cost? Nothing says.</div>
+</div>;
+
+const PainExport=()=><div className="ss-device">
+  <div className="sd-title">Export</div>
+  <div className="sd-card"><b>review.pdf</b><div className="sd-muted">Your reviewer asks how it was made. The file carries no record.</div></div>
+</div>;
+
+const Pair=({n,pain,fix}:{n:string;pain:ReactNode;fix:ReactNode})=>(
+  <div className="vz-pair">
+    <div className="vz-cell"><span className="vz-badge vz-x">&#10005;</span><span className="vz-n">{n}</span>{pain}</div>
+    <div className="ps-arrow">&#8594;</div>
+    <div className="vz-cell"><span className="vz-badge vz-ok">&#10003;</span>{fix}</div>
+  </div>
+);
+
+export default function SciSpaceVisual(){
+return <main className="ss-story">
+  <nav className="ss-nav">
+    <Link className="ss-word" href="/">Ayodhya Mohanthy</Link>
+    <div>
+      <Link href="/work/scispace/story">Story</Link>
+      <Link href="/work/scispace">Deep dive</Link>
+      <Link href="/work/skipwait">Skipwait</Link>
+    </div>
+  </nav>
+
+  <header className="ss-hero" style={{paddingBottom:'3vw'}}>
+    <span className="ss-eyebrow">Concept &middot; Self-initiated &middot; Not affiliated with SciSpace</span>
+    <h1>SciSpace, shown not told.</h1>
+    <div style={{display:'flex',gap:8,flexWrap:'wrap',marginTop:16}}>
+      <Tag tone="real">Real capture &middot; dated</Tag>
+      <Tag tone="concept">Concept &middot; made-up data</Tag>
+      <Tag tone="est">Estimate &middot; engineer-weeks</Tag>
+    </div>
+  </header>
+
+  <section className="ss-today" style={{paddingTop:0}}>
+    <figure style={{marginTop:0}}>
+      <img loading="eager" src="/scispace-story/real-today-chat.png" alt="SciSpace's real product home: a chat-first composer with task chips"/>
+      <figcaption><Tag tone="real">Real &middot; scispace.com &middot; 8 Dec 2026</Tag></figcaption>
+    </figure>
+  </section>
+
+  <section className="ps-wrap" style={{paddingTop:0}}>
+    <Pair n="1" pain={<PainCredits/>} fix={<GlimpsePlan/>}/>
+    <Pair n="2" pain={<PainTrust/>} fix={<GlimpseLedger/>}/>
+    <Pair n="3" pain={<PainCoverage/>} fix={<CoverageScreen/>}/>
+    <Pair n="4" pain={<PainDeadRun/>} fix={<RecoveryScreen/>}/>
+    <Pair n="5" pain={<PainLost/>} fix={<RoleScreen/>}/>
+    <Pair n="6" pain={<PainExport/>} fix={<ShareScreen/>}/>
+  </section>
+
+  <section className="ss-today" style={{paddingTop:0}}>
+    <div className="ss-today-grid">
+      <figure style={{marginTop:0}}>
+        <img loading="eager" src="/scispace-story/real-pricing.png" alt="SciSpace's real pricing page: Premium, Advanced and Max plans in INR, billed annually"/>
+        <figcaption><Tag tone="real">Real &middot; scispace.com/pricing &middot; 8 Dec 2026 &middot; prices can change</Tag></figcaption>
+      </figure>
+      <figure style={{marginTop:0}}>
+        <img loading="eager" src="/scispace-story/real-credits-help.jpg" alt="SciSpace help article: My credits got consumed too fast, April 2026"/>
+        <figcaption><Tag tone="real">Real &middot; SciSpace help center &middot; Apr 2026 article</Tag></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section className="ss-today" style={{paddingTop:0}}>
+    <div style={{textAlign:'center'}}><Tag tone="concept">The redesign &middot; chat-first &middot; concept &middot; made-up data</Tag></div>
+    <ChatRedesign/>
+  </section>
+
+  <footer className="ss-credits">
+    <p>8 DEC 2026 &middot; Made by Ayodhya Mohanthy. Self-initiated, not commissioned by SciSpace. Real captures are SciSpace&apos;s own public pages; everything else is concept with made-up data, chat style inspired by ChatGPT, not an OpenAI product. Words and evidence: <Link href="/work/scispace/story">the story</Link> and <Link href="/work/scispace">the deep dive</Link>.</p>
+  </footer>
+</main>;
+}

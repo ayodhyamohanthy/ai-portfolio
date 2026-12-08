@@ -24,6 +24,7 @@ return <main className="ss-story">
   <nav className="ss-nav">
     <Link className="ss-word" href="/">Ayodhya Mohanthy</Link>
     <div>
+      <Link href="/work/scispace/visual">Visual</Link>
       <Link href="/work/scispace">Deep dive</Link>
       <Link href="/work/skipwait">Skipwait</Link>
       <Link href="/process/human-agent">Process</Link>
