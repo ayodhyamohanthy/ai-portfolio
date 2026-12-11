@@ -103,7 +103,7 @@ export default function HomeProcess() {
                 alt="The prototype at phone width: a literature review answer with its citation pill and the run's counts."
               />
             </a>
-            <p>The prototype on a phone, mid-run: a cited answer, the counts behind it, and a follow-up box. <a href="/prototype/" target="_blank" rel="noopener noreferrer">Open it full screen ↗</a></p>
+            <p>The prototype on a phone, mid-run: a cited answer with the counts behind it. <a href="/prototype/" target="_blank" rel="noopener noreferrer">Open it full screen ↗</a></p>
           </div>
         ) : live ? (
           <iframe src="/prototype/" title="Interactive AI research workspace prototype by Ayodhya Mohanthy" />
