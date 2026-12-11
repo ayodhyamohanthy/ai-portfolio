@@ -35,11 +35,5 @@
       "destination": "/agentic-work",
       "permanent": true
     }
-  ],
-  "rewrites": [
-    {
-      "source": "/prototype/:path*",
-      "destination": "/prototype/index.html"
-    }
   ]
 }

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Interactive prototype - Ayodhya Mohanthy</title>
+<meta name="description" content="A working AI research workspace prototype by Ayodhya Mohanthy. Concept, sample data, not affiliated with any company." />
+<meta name="author" content="Ayodhya Mohanthy" />
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#212121" media="(prefers-color-scheme: dark)" />
+<link rel="icon" type="image/svg+xml" href="/prototype/favicon.svg" />
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem("scispace-theme") || "system";
+      var dark = t === "dark" || (t === "system" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+      if (dark) document.documentElement.classList.add("dark");
+    } catch (e) { }
+  })();
+</script>
+<script type="module" crossorigin src="/prototype/app.js"></script>
+<link rel="stylesheet" crossorigin href="/prototype/app.css">
+<style>
+  /* The portfolio embed shows the product, not the interview scaffolding. */
+  div[class*="h-dvh"] > div[class*="bg-tooltip"] { display: none !important; }
+</style>
+
+</head>
+<body>
+<div id="root"></div>
+</body>
+</html>
