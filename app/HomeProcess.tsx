@@ -24,17 +24,23 @@ export default function HomeProcess() {
       setLive(true);
       return;
     }
+    /* Wait until the section is properly on screen and any scroll to it has
+       settled, so loading the frame cannot interrupt the jump. */
+    let timer = 0;
     const io = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
-          setLive(true);
           io.disconnect();
+          timer = window.setTimeout(() => setLive(true), 450);
         }
       },
-      {rootMargin: '400px'}
+      {threshold: 0.35}
     );
     io.observe(el);
-    return () => io.disconnect();
+    return () => {
+      io.disconnect();
+      window.clearTimeout(timer);
+    };
   }, [live]);
 
   useEffect(() => {
