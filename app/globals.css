@@ -1398,3 +1398,11 @@ button.gu-btn{cursor:pointer}
 .hp-poster span{position:absolute;left:12px;bottom:12px;font:9px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:#21261f;background:#d7ff7a;border-radius:999px;padding:6px 11px}
 @media(max-width:900px){.hp-poster{height:520px}}
 @media(max-width:600px){.hp-poster{height:480px}}
+
+/* Phones get the artifact as a full-width render inside a phone bezel, not a squeezed frame. */
+.hp-phone{background:#0b0f0b;border-radius:14px 14px 0 0;padding:14px 0 0;border:1px solid #2e352e;border-top:0}
+.hp-phone a{display:block;width:min(300px,78vw);margin:0 auto;border:7px solid #1b211b;border-radius:26px;overflow:hidden;background:#fff;box-shadow:0 16px 44px #0007;text-decoration:none}
+.hp-phone img{display:block;width:100%;height:auto}
+.hp-phone p{color:#9aa392;font-size:12px;line-height:1.55;margin:12px auto 14px;max-width:34ch;text-align:center}
+.hp-phone p a{display:inline;width:auto;margin:0;border:0;border-radius:0;background:none;box-shadow:none;color:#d7ff7a;text-decoration:none;border-bottom:1px solid #3a4a2a}
+.home-process{margin:0 0 6px}

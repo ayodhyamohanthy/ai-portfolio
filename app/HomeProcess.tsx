@@ -16,6 +16,18 @@ const moves: [string, string, string][] = [
 export default function HomeProcess() {
   const box = useRef<HTMLDivElement>(null);
   const [live, setLive] = useState(false);
+  const [phone, setPhone] = useState(false);
+
+  /* On a phone the app's own layout does not fit a narrow column without
+     clipping, so phones get a full-width render of the artifact that opens it
+     properly instead of a squeezed frame. */
+  useEffect(() => {
+    const mq = window.matchMedia('(max-width: 700px)');
+    const sync = () => setPhone(mq.matches);
+    sync();
+    mq.addEventListener('change', sync);
+    return () => mq.removeEventListener('change', sync);
+  }, []);
 
   useEffect(() => {
     const el = box.current;
@@ -83,7 +95,17 @@ export default function HomeProcess() {
           <p>LIVE PROTOTYPE · CLICK A DEMO<span className="hp-hint"> · THEN OPEN A CITATION</span></p>
           <a href="/prototype/" target="_blank" rel="noopener noreferrer">Full screen ↗</a>
         </div>
-        {live ? (
+        {phone ? (
+          <div className="hp-phone">
+            <a href="/prototype/" target="_blank" rel="noopener noreferrer">
+              <img
+                src="/process/ai-native/phone-answer.jpg"
+                alt="The prototype at phone width: a literature review answer with its citation pill and the run's counts."
+              />
+            </a>
+            <p>The prototype on a phone, mid-run: a cited answer, the counts behind it, and a follow-up box. <a href="/prototype/" target="_blank" rel="noopener noreferrer">Open it full screen ↗</a></p>
+          </div>
+        ) : live ? (
           <iframe src="/prototype/" title="Interactive AI research workspace prototype by Ayodhya Mohanthy" />
         ) : (
           <a className="hp-poster" href="/process/ai-native">
