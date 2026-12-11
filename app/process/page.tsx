@@ -7,7 +7,7 @@ export default function ProcessGuide(){return <main className="pg2">
 <p className="pg2-eyebrow">THE MANUAL · AI-NATIVE DESIGN · BRIEF → SHIPPED</p>
 <h1>Design with AI,<br/>end to end.</h1>
 <p className="pg2-sub"><i>Start with one line. Ship something real.</i></p>
-<p className="pg2-lede">Ten steps, written for someone who has never designed with AI before. The full landscape of tools, each with a when-to-pick-it line. Working templates, ready to copy. The failure modes of every step, and the test that tells you when to move on. The philosophy behind it lives in <Link href="/process/ai-native">the companion essay</Link>. Then watch all ten steps run on a very complex AI product: <Link href="/process/in-practice">Skipwait, end to end</Link>.</p>
+<p className="pg2-lede">Ten steps, written for someone who has never designed with AI before. The full landscape of tools, each with a when-to-pick-it line. Working templates, ready to copy. The failure modes of every step, and the test that tells you when to move on. The five moves behind it, with a working prototype you can click, live in <Link href="/process/ai-native">the process page</Link>. Then watch all ten steps run on a very complex AI product: <Link href="/process/in-practice">Skipwait, end to end</Link>.</p>
 <ol className="pg2-journey">{steps.map(s=><li key={s.n}><a href={`#step-${s.n}`}><span>{s.n}</span><b>{s.name}</b></a></li>)}</ol>
 </header><SystemTrail current="Apply"/>
 {steps.map((s,i)=><section className={`pg2-step ${i%2?'alt':''}`} key={s.n} id={`step-${s.n}`} data-rv>
