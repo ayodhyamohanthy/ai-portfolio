@@ -43,9 +43,16 @@ export default function HomeProcess() {
     const mark = () => {
       moved = true;
     };
-    window.addEventListener('wheel', mark, {passive: true});
-    window.addEventListener('touchstart', mark, {passive: true});
-    window.addEventListener('keydown', mark);
+    /* A click on the section's own nav chip scrolls the page here on purpose, so
+       pointer and mouse presses count as the reader moving too. */
+    const events: [string, AddEventListenerOptions][] = [
+      ['wheel', {passive: true}],
+      ['touchstart', {passive: true}],
+      ['pointerdown', {passive: true}],
+      ['mousedown', {passive: true}],
+      ['keydown', {}],
+    ];
+    events.forEach(([name, opts]) => window.addEventListener(name, mark, opts));
     const y = window.scrollY;
     const timers = [180, 650, 1300, 2200].map((ms) =>
       window.setTimeout(() => {
@@ -54,9 +61,7 @@ export default function HomeProcess() {
     );
     return () => {
       timers.forEach(clearTimeout);
-      window.removeEventListener('wheel', mark);
-      window.removeEventListener('touchstart', mark);
-      window.removeEventListener('keydown', mark);
+      events.forEach(([name, opts]) => window.removeEventListener(name, mark, opts));
     };
   }, [live]);
 
