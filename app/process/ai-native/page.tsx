@@ -34,7 +34,7 @@ export default function AiNativeProcess() {
 
       <section className="anp-live" id="prototype">
         <div className="anp-bar">
-          <p>LIVE PROTOTYPE · CLICK ANYTHING · IT SCROLLS INSIDE</p>
+          <p>LIVE PROTOTYPE · CLICK ANYTHING<span className="anp-hint"> · IT SCROLLS INSIDE</span></p>
           <a href="/prototype/" target="_blank" rel="noopener noreferrer">Open full screen ↗</a>
         </div>
         <div className="anp-frame">

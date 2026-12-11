@@ -1347,3 +1347,4 @@ button.gu-btn{cursor:pointer}
 .anp .anp-where .eyebrow{color:#5f6368!important}
 .anp .anp-where .eyebrow:after{content:' ↳';letter-spacing:0}
 @media(max-width:800px){.anp .principles{margin:0 20px 20px;padding:22px;grid-template-columns:1fr;gap:14px}}
+@media(max-width:800px){.anp .anp-hint{display:none}}
