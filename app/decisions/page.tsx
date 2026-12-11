@@ -17,10 +17,6 @@ const groups:{g:string;href:string;rows:Row[]}[]=[
 {d:'D1',t:'Compact text ad in unused menu-bar space',w:'Shown only in categories the user chose. Less revenue per slot, more consent.',s:'DECISIONS.md, public repo'},
 {d:'D2',t:'Say what is true',w:'Honest zeros and demo labels over a more impressive dashboard. The manual records misdescription as the costliest bug class.',s:'AGENTS.md rule 6, public repo'},
 {d:'D3',t:'Staged launch access',w:'Access opens in stages, not all at once.',s:'Live site banner'}]},
-{g:'SciSpace concept · unaffiliated',href:'/work/scispace',rows:[
-{d:'D1',t:'Verification over export speed',w:'Flagging unsourced claims slows export. One wrong citation costs more than a minute.',s:'Concept, section 10'},
-{d:'D2',t:'Plan screens vs flow',w:'A plan card adds a step. It only appears for multi-step jobs, so reading stays instant.',s:'Concept, section 10'},
-{d:'D3',t:'Record inside vs lighter product',w:'A built-in review record adds surface. It appears only when a structured review starts.',s:'Concept, section 10'}]},
 {g:'ayodhya. system · own work',href:'/work/ayodhya-system',rows:[
 {d:'D1',t:'Open by default',w:'Publishing the rules makes them testable, at the cost of exposing gaps.',s:'This site'},
 {d:'D2',t:'Curate, credit, never claim',w:'Third-party tools on the shelves keep authorship clear.',s:'This site'},

@@ -2,11 +2,10 @@ import Link from 'next/link';
 export const metadata={title:'Agentic and AI-native work | Ayodhya Mohanthy',description:'Every agentic-first and AI-native project of mine, each as its own case study with the step-by-step process and real artifacts, labeled by provenance.'};
 const items=[
 {href:'/work/skipwait',n:'01',t:'Skipwait',k:'OWN PRODUCT · LIVE · PUBLIC BUILD',d:'A private referral network designed agent-first: consent-gated assistants, approval cards, reviewable activity. Full step-by-step case.'},
-{href:'/work/scispace/visual',n:'02',t:'SciSpace, agent-first',k:'CONCEPT · NOT AFFILIATED',d:'An unaffiliated design exploration of an AI research assistant, from public sources. Five moves, labeled concept.'},
-{href:'/work/freecoffee',n:'03',t:'FreeCoffee',k:'OWN PRODUCT · PUBLIC REPO · DEMO DATA',d:'Mac advertising on your terms. An operating manual for AI engineers and honest states as the design rule.'},
-{href:'/work/seatswap',n:'04',t:'SeatSwap',k:'OWN PRODUCT · PUBLIC BUILD PACK · LIVE PWA',d:'A train berth-swap PWA designed as a build pack for many AI agents working in claimed lanes.'},
-{href:'/work/ayodhya-system',n:'05',t:'ayodhya. design system',k:'OWN WORK · LIVE ON THIS SITE',d:'An agent-readable design system, process kit, harness reference and dated benchmark mirror.'},
-{href:'/decisions',n:'00',t:'Decisions and tradeoffs',k:'LIBRARY · ALL WORKS',d:'Every agentic decision across the works below, with the tradeoff it accepted and its source.'},{href:'/process/in-practice',n:'06',t:'The process, applied',k:'PROCESS KIT · 10 STEPS',d:'The AI-native design process run end to end on Skipwait, with copyable artifacts and provenance chips.'}];
+{href:'/work/freecoffee',n:'02',t:'FreeCoffee',k:'OWN PRODUCT · PUBLIC REPO · DEMO DATA',d:'Mac advertising on your terms. An operating manual for AI engineers and honest states as the design rule.'},
+{href:'/work/seatswap',n:'03',t:'SeatSwap',k:'OWN PRODUCT · PUBLIC BUILD PACK · LIVE PWA',d:'A train berth-swap PWA designed as a build pack for many AI agents working in claimed lanes.'},
+{href:'/work/ayodhya-system',n:'04',t:'ayodhya. design system',k:'OWN WORK · LIVE ON THIS SITE',d:'An agent-readable design system, process kit, harness reference and dated benchmark mirror.'},
+{href:'/decisions',n:'00',t:'Decisions and tradeoffs',k:'LIBRARY · ALL WORKS',d:'Every agentic decision across the works below, with the tradeoff it accepted and its source.'},{href:'/process/in-practice',n:'05',t:'The process, applied',k:'PROCESS KIT · 10 STEPS',d:'The AI-native design process run end to end on Skipwait, with copyable artifacts and provenance chips.'}];
 
 const internal=[
 {n:'07',t:'ayodhya.lens',k:'IN DEVELOPMENT · NO PUBLIC ARTIFACT YET',d:'A local design-review layer I am building as a Chrome extension: four lenses (States, Authority, Evidence, Craft), overlay markers on the page, and a "copy for agent" export. Shown here because it is mine and in progress; there is no public build to link yet.'},

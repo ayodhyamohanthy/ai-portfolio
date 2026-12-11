@@ -9,6 +9,21 @@
       "source": "/work/orbit/",
       "destination": "/work/ai-interface-exploration",
       "permanent": true
+    },
+    {
+      "source": "/work/scispace",
+      "destination": "/agentic-work",
+      "permanent": true
+    },
+    {
+      "source": "/work/scispace/",
+      "destination": "/agentic-work",
+      "permanent": true
+    },
+    {
+      "source": "/work/scispace/:path*",
+      "destination": "/agentic-work",
+      "permanent": true
     }
   ]
 }

@@ -152,7 +152,7 @@ return <main className="native-case-page"><aside className="native-case-rail"><L
 </Section>
 
 <Section n="18 · HUMAN NATURE BY RULE" title="The habit levers, written as binding rules.">
-<p>Skipwait is a marketplace where careers are at stake, so the psychology consumer apps use to hook people is governed by written, binding rules in DESIGN.md (public repo), not left to taste. Each row names a documented lever and the rule that aims or refuses it. This is the same human-nature layer I mapped for the <Link href="/work/scispace">SciSpace concept</Link>, except here the lines are shipped rules, not proposals.</p>
+<p>Skipwait is a marketplace where careers are at stake, so the psychology consumer apps use to hook people is governed by written, binding rules in DESIGN.md (public repo), not left to taste. Each row names a documented lever and the rule that aims or refuses it. Here the lines are shipped rules, not proposals.</p>
 <div className="sci-table" role="table" aria-label="Psychology levers and Skipwait rules">
 <div role="row" className="scimap"><b role="rowheader">Variable reward and streaks: refused</b><span>Rule 11 bans streaks, response-rate chips, rankings, read receipts and per-referrer counts. The only responsiveness signal is company-level, needs a minimum of 3 referrers and 3 answered asks, and otherwise says &quot;Not enough data yet&quot; (D-104).</span></div>
 <div role="row" className="scimap"><b role="rowheader">Loss aversion and honest money</b><span>Rule 13: money lines say what the code does; a balance that failed to load says so instead of showing 0; basic referring stays free and referrers are never paid (D-055). Loss framing is never used to push a purchase.</span></div>

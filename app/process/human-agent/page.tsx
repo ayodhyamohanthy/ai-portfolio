@@ -48,7 +48,7 @@ const agentSide:[string,string,string,string|null][]=[
 ];
 
 export default function HumanAgentProcess(){return <main>
-<nav><Link href="/" className="wordmark">Ayodhya Mohanthy</Link><div><Link href="/process">Process manual</Link><Link href="/process/in-practice">In practice</Link><Link href="/work/skipwait">Skipwait case</Link><Link href="/work/scispace">SciSpace case</Link></div></nav>
+<nav><Link href="/" className="wordmark">Ayodhya Mohanthy</Link><div><Link href="/process">Process manual</Link><Link href="/process/in-practice">In practice</Link><Link href="/work/skipwait">Skipwait case</Link></div></nav>
 <header className="process-hero hal-hero">
 <p className="eyebrow">THE CHECKABLE LOOP · A NAMED AI DESIGN PROCESS</p>
 <h1>Humans at the center.<br/>Agents in the loop.<br/>Every step checkable.</h1>
@@ -78,13 +78,13 @@ export default function HumanAgentProcess(){return <main>
 <div className="hal-table">
 {agentSide.map(([t,src,d,href])=><div key={t}><b>{t}</b><span>{d}{href?<a className="hal-src" href={href} target="_blank" rel="noopener noreferrer">Source: {src} ↗</a>:<span className="hal-src">Source: {src}</span>}</span></div>)}
 </div>
-<p className="hal-note">The human side of this table is applied to a full product concept in the <Link href="/work/scispace">SciSpace case, section 14</Link>; the agent side becomes shipped rules in the <Link href="/work/skipwait">Skipwait case</Link>.</p>
+<p className="hal-note">The agent side of this table becomes shipped rules in the <Link href="/work/skipwait">Skipwait case</Link>.</p>
 </section>
 
 <section className="hal-gatesec">
 <p className="eyebrow">WHY GATES, NOT REVIEW</p>
 <h2 className="hal-h2">A gate is a designed moment, not a vibe.</h2>
-<p className="hal-body">Most &quot;human in the loop&quot; claims mean someone glances at the output at the end. A gate is different: a named point the work cannot pass without a human decision, placed where a mistake would cost the most. The same thinking runs inside the products this process designs: the SciSpace concept&apos;s plan-before-run card, evidence tray and review record, and Skipwait&apos;s approval cards and autonomy ladder, are gates too, drawn for the person using the product.</p>
+<p className="hal-body">Most &quot;human in the loop&quot; claims mean someone glances at the output at the end. A gate is different: a named point the work cannot pass without a human decision, placed where a mistake would cost the most. The same thinking runs inside the products this process designs: Skipwait&apos;s approval cards and autonomy ladder are gates too, drawn for the person using the product.</p>
 </section>
 
 <section className="principles hal-rules">
@@ -100,7 +100,7 @@ export default function HumanAgentProcess(){return <main>
 <section className="hal-run">
 <p className="eyebrow">WHERE THE LOOP HAS RUN</p>
 <h2 className="hal-h2">Not a poster. A working method.</h2>
-<p className="hal-body"><Link href="/work/skipwait">Skipwait</Link> ran it over months, brief to a live product with a public repo. The <Link href="/work/scispace">SciSpace concept</Link> ran it in a day, from a job link to this deep-dive case. The <Link href="/process">process manual</Link> holds the ten steps and templates; <Link href="/process/in-practice">process in practice</Link> shows them filled for a real product, block by block.</p>
+<p className="hal-body"><Link href="/work/skipwait">Skipwait</Link> ran it over months, brief to a live product with a public repo. The <Link href="/process">process manual</Link> holds the ten steps and templates; <Link href="/process/in-practice">process in practice</Link> shows them filled for a real product, block by block.</p>
 </section>
 
 <footer className="hal-foot"><span>Ayodhya Mohanthy · The Checkable Loop</span><span>Named 3 Dec 2026 · sources linked inline · no invented claims</span></footer>
