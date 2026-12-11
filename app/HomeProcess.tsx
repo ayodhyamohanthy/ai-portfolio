@@ -1,0 +1,98 @@
+'use client';
+import Link from 'next/link';
+import {useEffect, useRef, useState} from 'react';
+
+const moves: [string, string, string][] = [
+  ['01', 'Discover', '21 real papers, metadata checked against OpenAlex'],
+  ['02', 'Frame', 'One composer in place of a menu of tools'],
+  ['03', 'Explore', 'Citations that quote their passage; agents where the model picker was'],
+  ['04', 'Prototype', 'Running code, not drawings'],
+  ['05', 'Validate', 'The limits and open questions, stated inside the artifact'],
+];
+
+/* The prototype autofocuses its composer, which drags the host page down to the
+   frame on load. Mount it only when the reader is near it, and put the page back
+   where they left it unless they have scrolled themselves. */
+export default function HomeProcess() {
+  const box = useRef<HTMLDivElement>(null);
+  const [live, setLive] = useState(false);
+
+  useEffect(() => {
+    const el = box.current;
+    if (!el || live) return;
+    if (!('IntersectionObserver' in window)) {
+      setLive(true);
+      return;
+    }
+    const io = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setLive(true);
+          io.disconnect();
+        }
+      },
+      {rootMargin: '400px'}
+    );
+    io.observe(el);
+    return () => io.disconnect();
+  }, [live]);
+
+  useEffect(() => {
+    if (!live) return;
+    let moved = false;
+    const mark = () => {
+      moved = true;
+    };
+    window.addEventListener('wheel', mark, {passive: true});
+    window.addEventListener('touchstart', mark, {passive: true});
+    window.addEventListener('keydown', mark);
+    const y = window.scrollY;
+    const timers = [180, 650, 1300, 2200].map((ms) =>
+      window.setTimeout(() => {
+        if (!moved && Math.abs(window.scrollY - y) > 24) window.scrollTo(0, y);
+      }, ms)
+    );
+    return () => {
+      timers.forEach(clearTimeout);
+      window.removeEventListener('wheel', mark);
+      window.removeEventListener('touchstart', mark);
+      window.removeEventListener('keydown', mark);
+    };
+  }, [live]);
+
+  return (
+    <section className="home-process" id="ai-native-process" data-rv>
+      <p className="hp-eyebrow">THE AI-NATIVE DESIGN PROCESS · LIVE PROTOTYPE, NOT A DIAGRAM</p>
+      <h2>Five moves, in a product you can click.</h2>
+      <p className="hp-lede">
+        Discover, frame, explore, prototype, validate. This is how I design AI products, shown on one artifact instead of described in a diagram: a working AI research workspace with real papers, real citations and answers written in advance, built by an AI coding agent under my direction. Click a demo inside the frame, then open a citation and read the passage it rests on.
+      </p>
+      <div className="hp-frame" ref={box}>
+        <div className="hp-bar">
+          <p>LIVE PROTOTYPE · CLICK A DEMO<span className="hp-hint"> · THEN OPEN A CITATION</span></p>
+          <a href="/prototype/" target="_blank" rel="noopener noreferrer">Full screen ↗</a>
+        </div>
+        {live ? (
+          <iframe src="/prototype/" title="Interactive AI research workspace prototype by Ayodhya Mohanthy" />
+        ) : (
+          <a className="hp-poster" href="/process/ai-native">
+            <img src="/process/ai-native/02-frame.jpg" alt="The prototype's composer: one input with the research tools as chips beneath it." />
+            <span>Loading the live prototype</span>
+          </a>
+        )}
+      </div>
+      <ol className="hp-moves">
+        {moves.map(([n, name, what]) => (
+          <li key={n}>
+            <span>{n}</span>
+            <b>{name}</b>
+            <p>{what}</p>
+          </li>
+        ))}
+      </ol>
+      <Link className="hp-cta" href="/process/ai-native">
+        The whole process, move by move: the screen each move produced, what I fed the agent, what I rejected, and the evidence I checked <i>↗</i>
+      </Link>
+    </section>
+  );
+}
