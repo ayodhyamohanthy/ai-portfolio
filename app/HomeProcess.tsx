@@ -90,6 +90,10 @@ export default function HomeProcess() {
       <p className="hp-lede">
         Discover, frame, explore, prototype, validate. This is how I design AI products, shown on one artifact instead of described in a diagram: a working AI research workspace with real papers, real citations and answers written in advance, built by an AI coding agent under my direction. Click a demo inside the frame, then open a citation and read the passage it rests on.
       </p>
+      <p style={{display:"flex",gap:18,flexWrap:"wrap",margin:"0 0 14px"}}>
+        <a href="/prototype/" target="_blank" rel="noopener noreferrer"><b>Open the prototype ↗</b></a>
+        <Link href="/process/ai-native">What each move produced ↗</Link>
+      </p>
       <div className="hp-frame" ref={box}>
         <div className="hp-bar">
           <p>LIVE PROTOTYPE · CLICK A DEMO<span className="hp-hint"> · THEN OPEN A CITATION</span></p>

@@ -24,7 +24,7 @@ export default function ProcessHub() {
       <header>
         <Link href="/">Ayodhya Mohanthy</Link>
         <p>PROCESS RECORDS · SEVEN PROJECTS · STAGE BY STAGE</p>
-        <h1>Every project, with the process that produced it.</h1>
+        <h1>Every project, and the process behind it.</h1>
         <span>
           Each record runs the same way: the problem and its constraints, the people it was for, how the evidence was
           gathered, what that evidence changed, the directions rejected, the interface decisions, the states, the

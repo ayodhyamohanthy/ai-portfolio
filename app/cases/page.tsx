@@ -26,7 +26,7 @@ export default function AllWork() {
       <header>
         <Link href="/">Ayodhya Mohanthy</Link>
         <p>ALL WORK · ONE WALK · CASE STUDIES, PROCESS RECORDS AND THE SYSTEM</p>
-        <h1>Every case, in one place.</h1>
+        <h1>Every case, on one page.</h1>
         <span>
           Three published case studies, three live products of my own, the design system this site runs on, and the full
           process record behind each one. Every artifact is hosted on this site. Nothing here sends you somewhere else to
@@ -35,7 +35,7 @@ export default function AllWork() {
       </header>
 
       <section className="hub-internal">
-        <h2>01 · Published case studies</h2>
+        <h2>01 · Published cases</h2>
         <p>Client work published as case studies. Outcome figures are source-reported; each case states its measurement limits.</p>
         <div className="agentic-hub-grid">
           {published.map((s, i) => (
@@ -53,7 +53,7 @@ export default function AllWork() {
       </section>
 
       <section className="hub-internal">
-        <h2>02 · Products of my own</h2>
+        <h2>02 · My own products</h2>
         <p>Live or public builds, each with its own case study and process record. No outcome metrics are claimed on any of them.</p>
         <div className="agentic-hub-grid">
           {own.map((o, i) => (
@@ -71,7 +71,7 @@ export default function AllWork() {
       </section>
 
       <section className="hub-internal">
-        <h2>03 · The process behind all seven</h2>
+        <h2>03 · The process behind each case</h2>
         <p>Twelve stages each: the problem, the evidence and what it changed, the directions rejected, the states, the tools, the governance, the measurement limits and the stated gaps.</p>
         <div className="agentic-hub-grid">
           {dossiers.map((d, i) => (
@@ -101,7 +101,7 @@ export default function AllWork() {
       )}
 
       <section className="hub-internal">
-        <h2>05 · The method</h2>
+        <h2>05 · The method behind it</h2>
         <div className="agentic-hub-grid">
           <Link href="/process"><span>MANUAL</span><b>Ten-step process manual</b><p>Brief to shipped, with tools, templates and failure modes.</p><i>Open ↗</i></Link>
           <Link href="/process/human-agent"><span>METHOD</span><b>The Checkable Loop</b><p>Humans at the center, agents in the loop, three gates.</p><i>Open ↗</i></Link>

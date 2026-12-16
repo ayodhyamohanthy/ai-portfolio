@@ -78,8 +78,8 @@ export default async function ProcessRecord({ params }: { params: Promise<{ slug
 
         <section className="native-story-block text-block" id="leadership" data-rv>
           <div className="native-story-copy">
-            <span>THE LEADERSHIP READ</span>
-            <h2>What a head-of-design reader looks for.</h2>
+            <span>LEADERSHIP</span>
+            <h2>What a design leader needs to see.</h2>
             <p>
               The org, the operating model, the call that had to be argued for, the business outcome and its limits, and
               what was done by hand. Where the record has nothing, the row says so instead of inventing a team.
@@ -102,7 +102,7 @@ export default async function ProcessRecord({ params }: { params: Promise<{ slug
         <section className="native-story-block text-block" id="stages" data-rv>
           <div className="native-story-copy">
             <span>01–{String(c.stages).padStart(2, '0')} · THE PROCESS</span>
-            <h2>The stages, in the order they happened.</h2>
+            <h2>The twelve stages, in order.</h2>
             <p>
               Read top to bottom for the process, or jump to the stage you care about. Each one states what happened and
               what artifact supports it.
@@ -150,7 +150,7 @@ export default async function ProcessRecord({ params }: { params: Promise<{ slug
         <section className="native-story-block text-block" id="states" data-rv>
           <div className="native-story-copy">
             <span>STATES</span>
-            <h2>The states this work had to design.</h2>
+            <h2>The states this work had to handle.</h2>
             <p>Not a checklist of every state in software: the ones this project actually had to answer for, and where the evidence for each sits.</p>
             <div className="agentic-facts">
               {d.states.map(s => (
@@ -178,8 +178,8 @@ export default async function ProcessRecord({ params }: { params: Promise<{ slug
 
         <section className="native-story-block text-block" id="artifacts" data-rv>
           <div className="native-story-copy">
-            <span>THE ARTIFACTS</span>
-            <h2>The real screens, hosted here.</h2>
+            <span>ARTIFACTS</span>
+            <h2>Every artifact, hosted on this page.</h2>
             <p>
               Every artifact below lives on this site rather than behind a link to somewhere else. Each caption says what
               the screen is and where it comes from. Select one to open it full size.
@@ -204,7 +204,7 @@ export default async function ProcessRecord({ params }: { params: Promise<{ slug
         <section className="native-story-block text-block" id="limits" data-rv>
           <div className="native-story-copy">
             <span>LIMITS AND GAPS</span>
-            <h2>Where this record stops.</h2>
+            <h2>Where the record stops.</h2>
             <p>{d.measure}</p>
             <div className="agentic-facts">
               {d.gaps.map(g => (
