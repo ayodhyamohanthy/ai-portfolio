@@ -85,10 +85,10 @@ export default function HomeProcess() {
 
   return (
     <section className="home-process" id="ai-native-process" data-rv>
-      <p className="hp-eyebrow">THE AI-NATIVE DESIGN PROCESS · LIVE PROTOTYPE, NOT A DIAGRAM</p>
-      <h2>Five moves, in a product you can click.</h2>
+      <p className="hp-eyebrow">THE PROCESS · SHOWN ON A PRODUCT THAT RUNS</p>
+      <h2>Five moves, on a product you can click.</h2>
       <p className="hp-lede">
-        Discover, frame, explore, prototype, validate. This is how I design AI products, shown on one artifact instead of described in a diagram: a working AI research workspace with real papers, real citations and answers written in advance, built by an AI coding agent under my direction. Click a demo inside the frame, then open a citation and read the passage it rests on.
+        The five moves I ran on the enterprise work, run here on one artifact: a working AI research workspace with 21 real papers and real citations. Click a demo in the frame, then open a citation and read the passage it quotes.
       </p>
       <p style={{display:"flex",gap:16,flexWrap:"wrap",alignItems:"center",margin:"0 0 16px"}}>
         <a href="/prototype/" target="_blank" rel="noopener noreferrer" style={{display:"inline-flex",alignItems:"center",gap:8,background:"#111",color:"#fff",padding:"13px 22px",borderRadius:999,fontWeight:600,fontSize:15,textDecoration:"none",border:"1px solid #111"}}>Open the prototype full screen ↗</a>
@@ -105,7 +105,7 @@ export default function HomeProcess() {
         ))}
       </ol>
       <Link className="hp-cta" href="/process/ai-native">
-        The whole process, move by move: the screen each move produced, what I fed the agent, what I rejected, and the evidence I checked <i>↗</i>
+        Each move: the screen it produced, the prompt I gave the agent, what I rejected <i>↗</i>
       </Link>
     </section>
   );

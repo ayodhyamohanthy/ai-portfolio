@@ -34,13 +34,13 @@ export default async function ProcessRecord({ params }: { params: Promise<{ slug
           <div>{d.chips.map(chip => <i key={chip}>{chip}</i>)}</div>
         </div>
         <nav>
-          <a href="#glance">The glance ↓</a>
+          <a href="#glance">At a glance ↓</a>
           <a href="#leadership">Leadership ↓</a>
-          <a href="#stages">The stages ↓</a>
+          <a href="#stages">Stages ↓</a>
           <a href="#decisions">Decisions ↓</a>
           <a href="#states">States ↓</a>
-          <a href="#system">Tools and governance ↓</a>
-          <a href="#artifacts">The artifacts ↓</a>
+          <a href="#system">Tools ↓</a>
+          <a href="#artifacts">Artifacts ↓</a>
           <a href="#limits">Limits and gaps ↓</a>
           <Link href={d.caseHref}>{d.caseLabel} ↗</Link>
           {d.links.map(l => l.href.startsWith('/')
@@ -54,7 +54,7 @@ export default async function ProcessRecord({ params }: { params: Promise<{ slug
         <header className="native-case-hero dense" id="glance" data-rv>
           <div>
             <p>{d.status} · UPDATED {d.updated}</p>
-            <h2>{d.title}, stage by stage.</h2>
+            <h2>{d.title}: twelve stages, and the artifact behind each.</h2>
             <div className="native-impact-line">
               <span>How to read this</span>
               <b>
@@ -79,10 +79,9 @@ export default async function ProcessRecord({ params }: { params: Promise<{ slug
         <section className="native-story-block text-block" id="leadership" data-rv>
           <div className="native-story-copy">
             <span>LEADERSHIP</span>
-            <h2>What a design leader needs to see.</h2>
+            <h2>The org, the call, the outcome, and what I did by hand.</h2>
             <p>
-              The org, the operating model, the call that had to be argued for, the business outcome and its limits, and
-              what was done by hand. Where the record has nothing, the row says so instead of inventing a team.
+              Where the record has nothing, the row says GAP instead of inventing a team.
             </p>
             <div className="autonomy-ladder">
               {(leadership[d.slug] ?? []).map(item => (
@@ -102,10 +101,9 @@ export default async function ProcessRecord({ params }: { params: Promise<{ slug
         <section className="native-story-block text-block" id="stages" data-rv>
           <div className="native-story-copy">
             <span>01–{String(c.stages).padStart(2, '0')} · THE PROCESS</span>
-            <h2>The twelve stages, in order.</h2>
+            <h2>Twelve stages, in order.</h2>
             <p>
-              Read top to bottom for the process, or jump to the stage you care about. Each one states what happened and
-              what artifact supports it.
+              Each stage says what happened and which artifact supports it. The order is the process; jump to any one.
             </p>
           </div>
         </section>
@@ -150,7 +148,7 @@ export default async function ProcessRecord({ params }: { params: Promise<{ slug
         <section className="native-story-block text-block" id="states" data-rv>
           <div className="native-story-copy">
             <span>STATES</span>
-            <h2>The states this work had to handle.</h2>
+            <h2>The states this work had to answer for.</h2>
             <p>Not a checklist of every state in software: the ones this project actually had to answer for, and where the evidence for each sits.</p>
             <div className="agentic-facts">
               {d.states.map(s => (
@@ -163,10 +161,9 @@ export default async function ProcessRecord({ params }: { params: Promise<{ slug
         <section className="native-story-block text-block" id="system" data-rv>
           <div className="native-story-copy">
             <span>SYSTEM, TOOLS AND GOVERNANCE</span>
-            <h2>The system work behind the screens.</h2>
+            <h2>Tools by name, and the rules I would not break.</h2>
             <p>
-              Tools by name, the system and governance decisions, who the work was done with, and the guardrails that
-              kept it honest. Where a tool or a ritual is not in the record, it says that rather than filling the gap.
+              Who the work was done with, and the guardrails that kept it honest. Where a tool or a ritual is not in the record, it says that rather than filling the gap.
             </p>
             <div className="agentic-facts">
               {(craft[d.slug] ?? []).map(item => (
@@ -179,10 +176,9 @@ export default async function ProcessRecord({ params }: { params: Promise<{ slug
         <section className="native-story-block text-block" id="artifacts" data-rv>
           <div className="native-story-copy">
             <span>ARTIFACTS</span>
-            <h2>Every artifact, hosted on this page.</h2>
+            <h2>Every artifact, on this page.</h2>
             <p>
-              Every artifact below lives on this site rather than behind a link to somewhere else. Each caption says what
-              the screen is and where it comes from. Select one to open it full size.
+              Nothing below is a link to somewhere else. Each caption says what the screen is and where it came from; select one to open it full size.
             </p>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(260px,1fr))', gap: 20, marginTop: 8 }}>
               {(artifacts[d.slug] ?? []).map(a => (
@@ -217,7 +213,7 @@ export default async function ProcessRecord({ params }: { params: Promise<{ slug
         <section className="native-story-block text-block" data-rv>
           <div className="native-story-copy">
             <span>NEXT LOOP</span>
-            <h2>What I would do with the next iteration.</h2>
+            <h2>What I would do next.</h2>
             <p>{d.nextLoop}</p>
           </div>
         </section>
