@@ -13,7 +13,7 @@ export default function ProcessGuide(){return <main className="pg2">
 {steps.map((s,i)=><section className={`pg2-step ${i%2?'alt':''}`} key={s.n} id={`step-${s.n}`} data-rv>
 <div className="pg2-step-inner">
 <span className="pg2-ghost">{s.n}</span>
-<div className="pg2-step-head"><p className="pg2-step-eyebrow">STEP {s.n} / {steps.length}</p><h2>{s.name}<br/><i>{s.claim}</i></h2><p className="pg2-step-body">{s.body}</p></div>
+<div className="pg2-step-head"><p className="pg2-step-eyebrow">STEP {s.n} OF {steps.length}</p><h2>{s.name}<br/><i>{s.claim}</i></h2><p className="pg2-step-body">{s.body}</p></div>
 <div className="pg2-block"><p className="pg2-label">THE TOOLS · AND WHEN TO PICK WHICH</p><div className="pg2-tools">{s.tools.map(t=>t.url.startsWith('/')?<Link key={t.name} href={t.url} className="pg2-tool"><b>{t.name}</b><span>{t.what}</span><em>Pick it: {t.pick}</em><i>↗</i></Link>:<a key={t.name} href={t.url} target="_blank" rel="noopener noreferrer" className="pg2-tool"><b>{t.name}</b><span>{t.what}</span><em>Pick it: {t.pick}</em><i>↗</i></a>)}</div></div>
 <div className="pg2-block"><p className="pg2-label">{s.templates.length>1?'THE TEMPLATES':'THE TEMPLATE'}</p>{s.templates.map(t=><CopyBlock key={t.label} label={t.label} text={t.text}/>)}</div>
 <div className="pg2-block"><p className="pg2-label">WHERE THIS STEP GOES WRONG</p><ul className="pg2-failures">{s.failures.map(f=><li key={f}>{f}</li>)}</ul></div>

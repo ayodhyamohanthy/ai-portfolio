@@ -13,7 +13,7 @@ export default function InPractice(){return <main className="pg2">
 {appliedSteps.map((s,i)=><section className={`pg2-step ${i%2?'alt':''}`} key={s.n} id={`applied-${s.n}`} data-rv>
 <div className="pg2-step-inner">
 <span className="pg2-ghost">{s.n}</span>
-<div className="pg2-step-head"><p className="pg2-step-eyebrow">STEP {s.n} / {appliedSteps.length} · <Link href={`/process#step-${s.n}`}>THE MANUAL STEP ↗</Link></p><h2>{s.name}</h2><span className={`ip-status ${s.status==='FROM THE BUILD'?'build':s.status.startsWith('RECONSTRUCTED')?'recon':''}`}>{s.status}</span></div>
+<div className="pg2-step-head"><p className="pg2-step-eyebrow">STEP {s.n} OF {appliedSteps.length} · <Link href={`/process#step-${s.n}`}>THE MANUAL STEP ↗</Link></p><h2>{s.name}</h2><span className={`ip-status ${s.status==='FROM THE BUILD'?'build':s.status.startsWith('RECONSTRUCTED')?'recon':''}`}>{s.status}</span></div>
 <div className="pg2-block"><CopyBlock label={s.artifactLabel} text={s.artifact}/></div>
 <div className="pg2-block"><p className="pg2-label">WHAT IT PRODUCED</p><p className="pg2-step-body">{s.produced}</p>
 <p className="ip-ev">{s.evidence.map(e=>e.href?<Link key={e.text} href={e.href} target={e.href.startsWith('http')?'_blank':undefined} rel={e.href.startsWith('http')?'noopener noreferrer':undefined}>{e.text}</Link>:<span key={e.text}>{e.text}</span>)}</p></div>
