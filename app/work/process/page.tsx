@@ -84,6 +84,7 @@ export default function ProcessHub() {
       <section className="hub-internal">
         <h2>The work itself</h2>
         <div className="agentic-hub-grid">
+          <Link href="/cases"><span>ONE WALK</span><b>Every case in one place</b><p>All case studies and all seven process records on a single page, so nothing depends on guessing which door leads where.</p><i>Open the index ↗</i></Link>
           <Link href="/#cases"><span>SELECTED WORK</span><b>Three deep case studies</b><p>The published projects, with every original artifact and the evidence notes.</p><i>Read the cases ↗</i></Link>
           <Link href="/agentic-work"><span>OWN PRODUCTS</span><b>Agentic and AI-native work</b><p>Every project of mine, each as its own case study with the step-by-step process.</p><i>Open the hub ↗</i></Link>
           <Link href="/process"><span>METHOD</span><b>The process manual</b><p>The ten-step AI-native process this site documents, with tools, templates and failure modes.</p><i>Open the manual ↗</i></Link>

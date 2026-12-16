@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { dossiers, dossierCounts, craft, artifacts } from '../data';
+import { dossiers, dossierCounts, craft, artifacts, leadership, stageDetail } from '../data';
 
 export function generateStaticParams() {
   return dossiers.map(d => ({ slug: d.slug }));
@@ -21,6 +21,7 @@ export default async function ProcessRecord({ params }: { params: Promise<{ slug
   const idx = dossiers.indexOf(d);
   const next = dossiers[(idx + 1) % dossiers.length];
   const c = dossierCounts(d);
+  const detail = stageDetail[d.slug] ?? [];
 
   return (
     <main className="native-case-page process-record">
@@ -34,6 +35,7 @@ export default async function ProcessRecord({ params }: { params: Promise<{ slug
         </div>
         <nav>
           <a href="#glance">The glance ↓</a>
+          <a href="#leadership">Leadership ↓</a>
           <a href="#stages">The stages ↓</a>
           <a href="#decisions">Decisions ↓</a>
           <a href="#states">States ↓</a>
@@ -73,6 +75,30 @@ export default async function ProcessRecord({ params }: { params: Promise<{ slug
           </div>
         </header>
 
+
+        <section className="native-story-block text-block" id="leadership" data-rv>
+          <div className="native-story-copy">
+            <span>THE LEADERSHIP READ</span>
+            <h2>What a head-of-design reader looks for.</h2>
+            <p>
+              The org, the operating model, the call that had to be argued for, the business outcome and its limits, and
+              what was done by hand. Where the record has nothing, the row says so instead of inventing a team.
+            </p>
+            <div className="autonomy-ladder">
+              {(leadership[d.slug] ?? []).map(item => (
+                <article key={item.label}>
+                  <b>{item.prov === 'NOT IN THE PUBLIC RECORD' ? 'GAP' : 'HERE'}</b>
+                  <div>
+                    <h3>{item.label}</h3>
+                    <p>{item.body}</p>
+                    <p style={{ fontSize: 11, letterSpacing: '.08em', color: '#9a9a9a', textTransform: 'uppercase' }}>{item.prov}</p>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
         <section className="native-story-block text-block" id="stages" data-rv>
           <div className="native-story-copy">
             <span>01–{String(c.stages).padStart(2, '0')} · THE PROCESS</span>
@@ -84,12 +110,13 @@ export default async function ProcessRecord({ params }: { params: Promise<{ slug
           </div>
         </section>
 
-        {d.stages.map(s => (
+        {d.stages.map((s, idx) => (
           <section className="native-story-block text-block" key={s.n} data-rv>
             <div className="native-story-copy">
               <span>{s.n} · {s.prov}</span>
               <h2>{s.name}</h2>
               <p>{s.what}</p>
+              {detail[idx] && <p>{detail[idx]}</p>}
               <div className="agentic-facts">
                 {s.artifacts.map(a => (
                   <article key={a}><b>ARTIFACT</b><span>{a}</span></article>
@@ -159,10 +186,10 @@ export default async function ProcessRecord({ params }: { params: Promise<{ slug
             </p>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(260px,1fr))', gap: 20, marginTop: 8 }}>
               {(artifacts[d.slug] ?? []).map(a => (
-                <figure key={a.src} style={{ margin: 0, display: 'grid', gap: 8 }}>
+                <figure key={a.src} style={{ margin: 0, display: 'grid', gap: 8, alignContent: 'start' }}>
                   <a href={a.src} target="_blank" rel="noopener noreferrer" aria-label={`Open full size: ${a.caption}`}>
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={a.src} alt={a.caption} loading="lazy" style={{ width: '100%', height: 'auto', display: 'block', border: '1px solid #e3e3e6', borderRadius: 12, background: '#fff' }} />
+                    <img src={a.src} alt={a.caption} loading="lazy" style={{ width: '100%', aspectRatio: '16 / 10', objectFit: 'contain', objectPosition: 'top center', display: 'block', border: '1px solid #e3e3e6', borderRadius: 12, background: '#fff' }} />
                   </a>
                   <figcaption style={{ fontSize: 12, lineHeight: 1.5, color: '#5c5c5c' }}>
                     <b style={{ display: 'block', color: '#9a9a9a', fontSize: 10, letterSpacing: '.08em', marginBottom: 4 }}>{a.prov}</b>
