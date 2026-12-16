@@ -23,6 +23,17 @@
 <style>
   /* The portfolio embed shows the product, not the interview scaffolding. */
   div[class*="h-dvh"] > div[class*="bg-tooltip"] { display: none !important; }
+
+  /* Phone widths: the four starter chips are 741px of content in a ~366px row,
+     so the row was silently clipped with its scrollbar hidden. Wrap it instead
+     so every chip is visible and nothing is cut. */
+  @media (max-width: 767px) {
+    [data-testid="home-chips"] {
+      flex-wrap: wrap;
+      overflow-x: visible;
+      row-gap: 0.5rem;
+    }
+  }
 </style>
 
 </head>
