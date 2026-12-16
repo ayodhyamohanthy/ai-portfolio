@@ -73,3 +73,13 @@ Main's closeout review, two corrections:
 
 - Homepage benchmark strip now names its cut: "Kimi K3 leads open-weight text-to-HTML at 1335 Elo" instead of an unqualified "ranked first in this snapshot" (the all-categories leader is GPT-6 Astra xhigh at 1395). Strip text reads from a `strip` field on the snapshot, not a hardcode.
 - /process/in-practice: three provenance labels instead of two. FROM THE BUILD is now reserved for artifacts that are the shipped product itself (07 Prototype, 09 Ship). RECONSTRUCTED FROM THE BUILD (sand chip) covers documents written after the fact from what the build enforces (01 Brief, 02 Eval, 03 Research, 04 Structure, 06 Visual design) - the hero legend says so explicitly, and the Eval/Object-map block labels no longer claim "written before the screens / named before drawn". PLANNED unchanged (05, 08, 10).
+
+## 2026-12-16: Process records for every project
+
+User request (16 December 2026, iMessage): "I want ayodhya.work to be super extensive and have every detailed design process because its being reviewed by google meta designers", extended in the same thread to every detail, every tool, every process step and every decision, at the level a head of design works at.
+
+- Add /work/process (hub) and /work/process/[slug] (one record per project) covering all seven: application-automation, data-product-design, ad-platform, skipwait, freecoffee, seatswap, ayodhya-system. Twelve stages each: brief and constraints, users, evidence gathering, what the evidence changed, the frame, structure and flows, directions rejected, interface decisions, states and failure, accessibility and craft, evaluation and its limits, delivery and iteration.
+- Each stage carries a provenance label (PUBLISHED CASE / PUBLIC REPO / LIVE PRODUCT / OWN RECORD / NOT IN THE PUBLIC RECORD). A stage with no artifact behind it is labeled as a gap rather than filled in. Every project also carries decisions with the alternative rejected and the cost accepted, a designed-states list, tools by name, system and governance decisions, collaboration, evals and guardrails, measurement limits and stated gaps.
+- Content is drawn only from the published cases, the public repositories, the live products and the recorded decisions log. No metric, tool, client, date, team size, org ritual or accessibility audit is invented. Where the published case does not name a tool or an audit, the record says so.
+- Entry points: a Learn row on the homepage inbox, a band on /agentic-work, and a "Full process record" link in the deep-study index and the agentic case rails.
+- No spend. Build, TypeScript check and desktop/390px visual inspection precede release.
