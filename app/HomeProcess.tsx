@@ -94,30 +94,7 @@ export default function HomeProcess() {
         <a href="/prototype/" target="_blank" rel="noopener noreferrer" style={{display:"inline-flex",alignItems:"center",gap:8,background:"#111",color:"#fff",padding:"13px 22px",borderRadius:999,fontWeight:600,fontSize:15,textDecoration:"none",border:"1px solid #111"}}>Open the prototype full screen ↗</a>
         <Link href="/process/ai-native">What each move produced ↗</Link>
       </p>
-      <div className="hp-frame" ref={box}>
-        <div className="hp-bar">
-          <p>LIVE PROTOTYPE · CLICK A DEMO<span className="hp-hint"> · THEN OPEN A CITATION</span></p>
-          <a href="/prototype/" target="_blank" rel="noopener noreferrer">Full screen ↗</a>
-        </div>
-        {phone ? (
-          <div className="hp-phone">
-            <a href="/prototype/" target="_blank" rel="noopener noreferrer">
-              <img
-                src="/process/ai-native/phone-answer.jpg"
-                alt="The prototype at phone width: a literature review answer with its citation pill and the run's counts."
-              />
-            </a>
-            <p>The prototype on a phone, mid-run: a cited answer with the counts behind it. <a href="/prototype/" target="_blank" rel="noopener noreferrer">Open full screen ↗</a></p>
-          </div>
-        ) : live ? (
-          <iframe src="/prototype/" title="Interactive AI research workspace prototype by Ayodhya Mohanthy" />
-        ) : (
-          <a className="hp-poster" href="/process/ai-native">
-            <img src="/process/ai-native/02-frame.jpg" alt="The prototype's composer: one input with the research tools as chips beneath it." />
-            <span>Loading the live prototype</span>
-          </a>
-        )}
-      </div>
+      <p style={{margin:"0 0 8px"}}><a href="/prototype/" target="_blank" rel="noopener noreferrer">Open the prototype on its own ↗</a></p>
       <ol className="hp-moves">
         {moves.map(([n, name, what]) => (
           <li key={n}>
