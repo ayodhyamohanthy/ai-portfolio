@@ -6,7 +6,7 @@ export type StudySection = {
 export type DeepStudy = {
   slug: string; number: string; category: string; title: string; summary: string;
   image: string; signal: string; role: string; scope: string; collaboration: string;
-  question: string; answer: string; source: string; sourceTitle: string;
+  question: string; answer: string; sourceTitle: string;
   results: { value: string; label: string }[]; measurement: string;
   sections: StudySection[]; reflection: string;
 };
@@ -21,7 +21,6 @@ export const deepStudies: DeepStudy[] = [
     collaboration: 'Design, product and engineering across the UK, Canada, Sweden, Spain and Belgium; research partnership with the UX Research team.',
     question: 'How do you absorb a capable product without absorbing its fragmentation?',
     answer: 'Treat integration as a workflow problem, not a visual reskin. Help people find a starting point, build with guidance, and understand what happened when the automation runs.',
-    source: 'https://www.behance.net/gallery/240200425/Re-designing-the-productwith-new-acquired-startup',
     sourceTitle: 'Re-designing the product with a newly acquired startup',
     results: [{ value: '40%', label: 'faster automation setup' }, { value: '35%', label: 'increase in successful automation runs' }],
     measurement: 'These are the outcomes reported in the original published case. Baselines, sample sizes, measurement windows and attribution controls are not included in the public material. They are not presented here as a new experiment or independent verification.',
@@ -58,7 +57,7 @@ export const deepStudies: DeepStudy[] = [
     collaboration: 'Product, Marketing, Sales, Services, Support, executive stakeholders, developers and QA.',
     question: 'Which business problem should the next design decision solve?',
     answer: 'Start with behavior, compare it with what users say, and narrow the scope around a measurable opportunity. The design is the result of that framing, not its substitute.',
-    source: 'https://www.behance.net/gallery/204843885/Deep-Data-based-Product-Designing', sourceTitle: 'Deep Data based Product Designing',
+    sourceTitle: 'Deep Data based Product Designing',
     results: [{ value: '129%', label: 'conversion increase' }, { value: '35%', label: 'increase in demo requests' }, { value: '27%', label: 'increase in retained customers' }],
     measurement: 'All figures reproduce the published case, which also reports 38% more sales chats and 113% more calls. It does not supply raw experiment data, confidence intervals, exact time windows or a complete attribution model. These figures should not be read as independently audited causal estimates.',
     sections: [
@@ -96,7 +95,7 @@ export const deepStudies: DeepStudy[] = [
     collaboration: 'Account managers, a design teammate, Product, Engineering and the front-end team.',
     question: 'Where should a platform rebuild begin?',
     answer: 'Choose a consequential workflow using task severity and delivery effort. Then solve the specific interaction failures before broadening the scope.',
-    source: 'https://www.behance.net/gallery/218071655/Redesigning-a-new-Ad-Platform', sourceTitle: 'Redesigning a new Ad Platform',
+    sourceTitle: 'Redesigning a new Ad Platform',
     results: [{ value: '7', label: 'users in the focused research' }, { value: '3', label: 'specific usability problems addressed' }, { value: '↓', label: 'service-desk complaints, qualitatively reported' }],
     measurement: 'The source reports fewer service-desk complaints and positive feedback after release, but no numerical reduction or task-time measurement. Research percentages are descriptive of a seven-user study, not population estimates. No conversion lift is claimed for this project.',
     sections: [

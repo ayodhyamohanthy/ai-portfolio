@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { dossiers, dossierCounts, craft } from '../data';
+import { dossiers, dossierCounts, craft, artifacts } from '../data';
 
 export function generateStaticParams() {
   return dossiers.map(d => ({ slug: d.slug }));
@@ -38,6 +38,7 @@ export default async function ProcessRecord({ params }: { params: Promise<{ slug
           <a href="#decisions">Decisions ↓</a>
           <a href="#states">States ↓</a>
           <a href="#system">Tools and governance ↓</a>
+          <a href="#artifacts">The artifacts ↓</a>
           <a href="#limits">Limits and gaps ↓</a>
           <Link href={d.caseHref}>{d.caseLabel} ↗</Link>
           {d.links.map(l => l.href.startsWith('/')
@@ -143,6 +144,31 @@ export default async function ProcessRecord({ params }: { params: Promise<{ slug
             <div className="agentic-facts">
               {(craft[d.slug] ?? []).map(item => (
                 <article key={item.label}><b>{item.label}</b><span>{item.body}</span></article>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="native-story-block text-block" id="artifacts" data-rv>
+          <div className="native-story-copy">
+            <span>THE ARTIFACTS</span>
+            <h2>The real screens, hosted here.</h2>
+            <p>
+              Every artifact below lives on this site rather than behind a link to somewhere else. Each caption says what
+              the screen is and where it comes from. Select one to open it full size.
+            </p>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(260px,1fr))', gap: 20, marginTop: 8 }}>
+              {(artifacts[d.slug] ?? []).map(a => (
+                <figure key={a.src} style={{ margin: 0, display: 'grid', gap: 8 }}>
+                  <a href={a.src} target="_blank" rel="noopener noreferrer" aria-label={`Open full size: ${a.caption}`}>
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={a.src} alt={a.caption} loading="lazy" style={{ width: '100%', height: 'auto', display: 'block', border: '1px solid #e3e3e6', borderRadius: 12, background: '#fff' }} />
+                  </a>
+                  <figcaption style={{ fontSize: 12, lineHeight: 1.5, color: '#5c5c5c' }}>
+                    <b style={{ display: 'block', color: '#9a9a9a', fontSize: 10, letterSpacing: '.08em', marginBottom: 4 }}>{a.prov}</b>
+                    {a.caption}
+                  </figcaption>
+                </figure>
               ))}
             </div>
           </div>

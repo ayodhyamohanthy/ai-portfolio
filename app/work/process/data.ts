@@ -34,7 +34,7 @@ export const dossiers: Dossier[] = [
     status: 'PUBLISHED CASE · ARTIFACTS FROM THE ORIGINAL PROJECT',
     caseHref: '/work/application-automation',
     caseLabel: 'Read the case study',
-    links: [{ label: 'Original published project', href: 'https://www.behance.net/gallery/240200425/Re-designing-the-productwith-new-acquired-startup' }],
+    links: [{ label: 'Every original artifact', href: '/work/application-automation#full-gallery' }],
     chips: ['ENTERPRISE', 'PRODUCT INTEGRATION', 'RESEARCH-LED'],
     role: 'Re-architected setup, template discovery and monitoring UX.',
     scope: 'Cloud hub, template picker, workflow builder and execution monitoring.',
@@ -83,7 +83,7 @@ export const dossiers: Dossier[] = [
     status: 'PUBLISHED CASE · ARTIFACTS FROM THE ORIGINAL PROJECT',
     caseHref: '/work/data-product-design',
     caseLabel: 'Read the case study',
-    links: [{ label: 'Original published project', href: 'https://www.behance.net/gallery/204843885/Deep-Data-based-Product-Designing' }],
+    links: [{ label: 'Every original artifact', href: '/work/application-automation#full-gallery' }],
     chips: ['GROWTH', 'RESEARCH', 'INFORMATION ARCHITECTURE'],
     role: 'Research, synthesis, information architecture, visual direction, testing and measurement design.',
     scope: 'A multi-product, multi-language website across six languages and more than 90 conversion journeys.',
@@ -132,7 +132,7 @@ export const dossiers: Dossier[] = [
     status: 'PUBLISHED CASE · ARTIFACTS FROM THE ORIGINAL PROJECT',
     caseHref: '/work/ad-platform',
     caseLabel: 'Read the case study',
-    links: [{ label: 'Original published project', href: 'https://www.behance.net/gallery/218071655/Redesigning-a-new-Ad-Platform' }],
+    links: [{ label: 'Every original artifact', href: '/work/application-automation#full-gallery' }],
     chips: ['B2B', 'RESEARCH', 'PRIORITIZATION'],
     role: 'User research, synthesis, prioritization, interaction design, usability testing and implementation review.',
     scope: 'A B2B advertising platform beta, narrowed to the Audience Wizard.',
@@ -439,5 +439,60 @@ export const craft: Record<string, Craft[]> = {
     { label: 'SYSTEM AND GOVERNANCE', body: 'Tokens and rules are published in a form an agent can consume, not only a form a person can read. Accessibility is a published contract (keyboard, motion and responsive rules), artifacts carry provenance labels, and docs/DECISIONS.md records every structural change with the request that caused it, append-only.' },
     { label: 'COLLABORATION', body: 'The site is built with agents working against the same rule set: validation scripts catch broken references and missing artifacts before release, and review corrections are logged with the request that produced them so the reasoning survives the change.' },
     { label: 'EVALS AND GUARDRAILS', body: 'Evaluation is mechanical where it can be: build, validation scripts, route checks and inspection at desktop and 390px before release. The guardrail is that nothing claims more than its evidence: claims are mapped to proof on the capabilities page, and library entries that link out rather than host a working example are labeled that way.' },
+  ],
+};
+
+export type Artifact = { src: string; caption: string; prov: string };
+
+export const artifacts: Record<string, Artifact[]> = {
+  'application-automation': [
+    { src: '/cases/application-automation/02.png', caption: 'The acquired builder as it arrived: the experience the case describes as disconnected from the surrounding platform.', prov: 'PUBLISHED ARTIFACT' },
+    { src: '/cases/application-automation/05.jpg', caption: 'Template selection. The redesign reorganized categories so a novice has a starting point without capping an expert.', prov: 'PUBLISHED ARTIFACT' },
+    { src: '/cases/application-automation/08.png', caption: 'Structure and configuration work from the published case, the stage where setup was rebuilt around grouped steps.', prov: 'PUBLISHED ARTIFACT' },
+    { src: '/cases/application-automation/11.png', caption: 'The integrated builder with contextual configuration. Trigger, logic and action revealed as they become relevant.', prov: 'PUBLISHED ARTIFACT' },
+    { src: '/cases/application-automation/18.png', caption: 'Execution monitoring and run detail: state, errors, logs and settings in one surface.', prov: 'PUBLISHED ARTIFACT' },
+    { src: '/cases/application-automation/20.png', caption: 'Published screen from the original gallery, reproduced unchanged. The source does not caption it individually.', prov: 'PUBLISHED ARTIFACT' },
+  ],
+  'data-product-design': [
+    { src: '/cases/data-product-design/02.png', caption: 'Analytics and research artifacts from the original case: the instruments behind the findings.', prov: 'PUBLISHED ARTIFACT' },
+    { src: '/cases/data-product-design/03.png', caption: 'Heat-map and scroll-map artifact. The source reports weak engagement with critical elements and fewer than 25% of visitors scrolling.', prov: 'PUBLISHED ARTIFACT' },
+    { src: '/cases/data-product-design/10.png', caption: 'Wireframe and information-structure artifact. The final direction grew from alternative layouts, not one proposal.', prov: 'PUBLISHED ARTIFACT' },
+    { src: '/cases/data-product-design/15.png', caption: 'Published interface composition showing the modular direction, built for six languages.', prov: 'PUBLISHED ARTIFACT' },
+    { src: '/cases/data-product-design/19.png', caption: 'Reporting artifact. It supports the documented measurement process; the underlying dataset is not published.', prov: 'PUBLISHED ARTIFACT' },
+    { src: '/cases/data-product-design/05.png', caption: 'Published screen from the original gallery, reproduced unchanged. The source does not caption it individually.', prov: 'PUBLISHED ARTIFACT' },
+  ],
+  'ad-platform': [
+    { src: '/cases/ad-platform/03.jpg', caption: 'Affinity mapping from the seven account-manager interviews, synthesized with a design teammate.', prov: 'PUBLISHED ARTIFACT' },
+    { src: '/cases/ad-platform/05.png', caption: 'Epic prioritization table: severity, UX effort and issue counts. This is how one workflow was chosen over a platform rebuild.', prov: 'PUBLISHED ARTIFACT' },
+    { src: '/cases/ad-platform/08.png', caption: 'Wireframe of grouped audience configuration fields, the fix for the hierarchy problem the research found.', prov: 'PUBLISHED ARTIFACT' },
+    { src: '/cases/ad-platform/11.png', caption: 'High-fidelity audience creation screen connecting grouping, required fields and collapsible advanced settings to specific findings.', prov: 'PUBLISHED ARTIFACT' },
+    { src: '/cases/ad-platform/12.png', caption: 'A further configuration state from the published case, where the blocked-form problem was answered.', prov: 'PUBLISHED ARTIFACT' },
+    { src: '/cases/ad-platform/09.png', caption: 'Published screen from the original gallery, reproduced unchanged. The source does not caption it individually.', prov: 'PUBLISHED ARTIFACT' },
+  ],
+  skipwait: [
+    { src: '/cases/skipwait/01.jpg', caption: 'Skipwait mobile product design, from the published case.', prov: 'PUBLISHED ARTIFACT' },
+    { src: '/cases/skipwait/02-operator-console.png', caption: 'The operator trust console: moderation, payments and flow health in a standalone admin surface. Design preview, example data, no live user data.', prov: 'FIRST-PARTY BUILD EVIDENCE' },
+    { src: '/cases/skipwait/03-assistant-activity.png', caption: 'The connected-assistants activity log: every action logged, approval and blocked states visible. Design preview, example data.', prov: 'FIRST-PARTY BUILD EVIDENCE' },
+    { src: '/cases/skipwait/04-assistant-consent.png', caption: 'Assistant OAuth consent states, the gate before an assistant can act on a person\'s account. Design preview, example data.', prov: 'FIRST-PARTY BUILD EVIDENCE' },
+  ],
+  freecoffee: [
+    { src: '/cases/freecoffee/fc-home.jpg', caption: 'Landing page: built-in-public banner, the 70% share promise, and an illustration labeled as such. Captured from freecoffee.tech on 3 Dec 2026.', prov: 'LIVE PRODUCT CAPTURE' },
+    { src: '/cases/freecoffee/fc-dash.jpg', caption: 'Earner dashboard: demo badge, simulated-data statement, ledger and payout progress. No paid campaign is running.', prov: 'LIVE PRODUCT CAPTURE' },
+    { src: '/cases/freecoffee/fc-flywheel.jpg', caption: 'Flywheel page: the growth loop as a system, with an audit of what is live and what is not.', prov: 'LIVE PRODUCT CAPTURE' },
+    { src: '/cases/freecoffee/fc-model.jpg', caption: 'Payout model in plain numbers, with the honesty policy the product is built against.', prov: 'LIVE PRODUCT CAPTURE' },
+  ],
+  seatswap: [
+    { src: '/cases/seatswap/design-01-start.jpg', caption: 'Design 01: start. Three phone screens per image, used by the building agents for layout and wording.', prov: 'BUILD PACK DESIGN' },
+    { src: '/cases/seatswap/design-03-ask-pay.jpg', caption: 'Design 03: ask and pay. The request and payment flow, with the price disclosed before payment.', prov: 'BUILD PACK DESIGN' },
+    { src: '/cases/seatswap/design-04-accept.jpg', caption: 'Design 04: accept and travel. The acceptor side of the swap.', prov: 'BUILD PACK DESIGN' },
+    { src: '/cases/seatswap/design-06-problems.jpg', caption: 'Design 06: alerts, problems, sharing. Failure and safety states designed rather than defaulted.', prov: 'BUILD PACK DESIGN' },
+    { src: '/cases/seatswap/design-15-admin-log.jpg', caption: 'Design 15: admin activity log. The one-person admin team sees every action.', prov: 'BUILD PACK DESIGN' },
+    { src: '/cases/seatswap/live-language.png', caption: 'The running PWA at 390px: language choice, English and Hindi ready. Captured from the live app.', prov: 'LIVE PRODUCT CAPTURE' },
+  ],
+  'ayodhya-system': [
+    { src: '/cases/system/system-page.jpg', caption: 'The design system page: tokens and rules published in a form both a reader and an agent can consume.', prov: 'LIVE SITE CAPTURE' },
+    { src: '/cases/system/system-live.png', caption: 'The system page on ayodhya.work, captured 16 Dec 2026 after the process records shipped.', prov: 'LIVE SITE CAPTURE' },
+    { src: '/cases/system/components-live.png', caption: 'The component catalogue: twelve AI-native component jobs with the states that must be designed for each.', prov: 'LIVE SITE CAPTURE' },
+    { src: '/cases/system/process-live.png', caption: 'The process manual: ten steps, tools, templates and the failure modes the site publishes as its method.', prov: 'LIVE SITE CAPTURE' },
   ],
 };
