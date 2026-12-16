@@ -23,7 +23,7 @@ export default async function ProcessRecord({ params }: { params: Promise<{ slug
   const c = dossierCounts(d);
 
   return (
-    <main className="native-case-page">
+    <main className="native-case-page process-record">
       <aside className="native-case-rail">
         <Link href="/">Ayodhya Mohanthy</Link>
         <div>

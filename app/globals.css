@@ -1406,3 +1406,16 @@ button.gu-btn{cursor:pointer}
 .hp-phone p{color:#9aa392;font-size:12px;line-height:1.55;margin:12px auto 14px;max-width:34ch;text-align:center}
 .hp-phone p a{display:inline;width:auto;margin:0;border:0;border-radius:0;background:none;box-shadow:none;color:#d7ff7a;text-decoration:none;border-bottom:1px solid #3a4a2a}
 .home-process{margin:0 0 6px}
+
+/* Process records: the mobile rail must not eat the first screen. Scoped to the record pages only. */
+@media(max-width:760px){
+.process-record .native-case-rail{min-height:0;height:auto;padding:16px 16px 12px;display:block}
+.process-record .native-case-rail>div{gap:8px;margin-top:10px}
+.process-record .native-case-rail h1{font-size:30px;line-height:1.04}
+.process-record .native-case-rail span{font-size:13px;line-height:1.42;max-width:none;color:#5c5c5c}
+.process-record .native-case-rail nav{display:none}
+.process-record .native-case-hero{min-height:0}
+.process-record .native-case-hero>div{padding:18px 16px 24px;gap:12px}
+.process-record .native-case-hero h2{font-size:30px;line-height:1.04;max-width:none}
+.process-record .native-case-hero .native-impact-line b{font-size:13px;line-height:1.45}
+}
