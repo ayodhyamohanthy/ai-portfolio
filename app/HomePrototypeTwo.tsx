@@ -25,14 +25,6 @@ export default function HomePrototypeTwo() {
           <a className="hp2-quiet" href="/houzecheck">
             What it is ↗
           </a>
-          <a
-            className="proto-cta"
-            href="/prototype/houzecheck/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Click for interactive prototype ↗
-          </a>
         </div>
       </div>
       <div className="hp2-frame">
