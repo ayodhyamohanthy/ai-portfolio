@@ -11,8 +11,13 @@ export default function HomePrototypeTwo() {
     <section className="home-proto2" id="houzecheck" aria-label="Houzecheck survey concept prototype">
       <div className="hp2-cap">
         <p>
-          <b>Live prototype</b> — a RICS home survey guide I designed and built for Houzecheck.
-          <span className="hp2-long"> Concept, sample data, not affiliated.</span>
+          <b>Live prototype</b>
+          <span className="hp2-full">
+            {' '}
+            — a RICS home survey guide I designed and built for Houzecheck. Concept, sample data,
+            not affiliated.
+          </span>
+          <span className="hp2-short"> — a home survey guide for Houzecheck</span>
         </p>
         <div>
           <a href="/houzecheck">What it is ↗</a>

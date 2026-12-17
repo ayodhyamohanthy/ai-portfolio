@@ -1458,6 +1458,8 @@ button.gu-btn{cursor:pointer}
 .hp2-cap{display:flex;justify-content:space-between;align-items:baseline;gap:6px 20px;flex-wrap:wrap;padding:13px 30px;border-bottom:1px solid #ececf0}
 .hp2-cap p{margin:0;font-size:13.5px;line-height:1.45;color:#4a4a50;max-width:80ch}
 .hp2-cap b{font-weight:600;color:#111}
+.hp2-short{display:none}
+.lt-short{display:none}
 .hp2-cap div{display:flex;gap:20px;font-size:12px;white-space:nowrap}
 .hp2-cap a{border-bottom:1px solid #d5d5da;padding-bottom:2px}
 .hp2-frame{position:relative;flex:1;min-height:0;background:#fff}
@@ -1466,11 +1468,14 @@ button.gu-btn{cursor:pointer}
 @media(max-width:700px){
   .lt-in{flex-wrap:nowrap;align-items:center;gap:10px;padding:10px 14px}
   .lt-name{font-size:15px;white-space:nowrap}
-  .lt-line{font-size:11.5px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#6b6b70}
+  .lt-line{font-size:11.5px;line-height:1.25;white-space:nowrap;color:#6b6b70}
+  .lt-full{display:none}
+  .lt-short{display:inline}
   .lt-in a{display:none}
   .hp2-cap{padding:8px 14px;flex-wrap:nowrap;align-items:center;gap:10px}
-  .hp2-cap p{font-size:11.5px;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .hp2-long{display:none}
+  .hp2-cap p{font-size:11.5px;line-height:1.3;white-space:nowrap}
+  .hp2-full{display:none}
+  .hp2-short{display:inline}
   .hp2-cap div{gap:0}
   .hp2-cap div a:first-child{display:none}
   .hp2-cap a{font-size:11px;white-space:nowrap}
