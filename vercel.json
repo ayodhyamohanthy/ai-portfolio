@@ -20,5 +20,11 @@
       "destination": "/work/ai-interface-exploration",
       "permanent": true
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/prototype/houzecheck/:path*",
+      "destination": "/prototype/houzecheck/index.html"
+    }
   ]
 }

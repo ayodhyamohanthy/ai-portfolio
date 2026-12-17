@@ -14,9 +14,15 @@
     <meta property="og:image" content="/prototype/houzecheck/media/garden.jpg" />
     <link rel="preload" href="/prototype/houzecheck/media/garden.jpg" as="image" />
     <link rel="icon" href="/prototype/houzecheck/mark.svg" type="image/svg+xml" />
-    <script type="module" crossorigin src="/prototype/houzecheck/assets/index-DBoITGvv.js"></script>
-    <link rel="stylesheet" crossorigin href="/prototype/houzecheck/assets/index-ZRfGdy_Y.css">
+    <script type="module" crossorigin src="/prototype/houzecheck/assets/index-DkVJYWvo.js"></script>
+    <link rel="stylesheet" crossorigin href="/prototype/houzecheck/assets/index-D3UY0669.css">
     <link rel="stylesheet" href="/prototype/houzecheck/assets/host-frame.css">
+  <style>
+  /* The build ships with a "Built on Vibecode" pill loaded from a third-party
+     script. The script tag is gone from this copy; this keeps any late-injected
+     badge off the portfolio too. */
+  [class*="vibecode" i],[id*="vibecode" i],a[href*="vibecodeapp.com" i],iframe[src*="vibecodeapp.com" i]{display:none !important}
+  </style>
   <script>
   /* When this prototype is embedded in a host page, its composer autofocus
      scrolled the host page down to the frame. Focus the same elements, but
@@ -32,7 +38,7 @@
        it in the full-screen tab. */
     document.addEventListener('DOMContentLoaded', function () {
       var st = document.createElement('style');
-      st.textContent = 'nav.dock{display:none !important}.finder-actions button{display:none !important}';
+      st.textContent = 'nav.dock{display:none !important}';
       document.head.appendChild(st);
       var lock = document.createElement('style');
       lock.textContent = 'html,body{overflow:hidden !important;height:100% !important;overscroll-behavior:none !important}';
@@ -58,31 +64,5 @@
 </head>
   <body>
     <div id="root"></div>
-<script>
-  /* The hero video is 4.5MB. Show its poster first, and only fetch and play it
-     when it is actually on screen and the connection is not metered or slow. */
-  (function () {
-    var c = navigator.connection || {};
-    var light = !(c.saveData || /(^|-)2g$|(^|-)3g$/.test(c.effectiveType || ''));
-    function attach(v) {
-      if (v.dataset.hp2 === '1') return;
-      v.dataset.hp2 = '1';
-      if (!light) { v.controls = true; return; }
-      if (!('IntersectionObserver' in window)) { v.play().catch(function () { }); return; }
-      var io = new IntersectionObserver(function (entries) {
-        entries.forEach(function (e) {
-          if (e.isIntersecting) { v.play().catch(function () { }); }
-          else { v.pause(); }
-        });
-      }, {threshold: 0.3});
-      io.observe(v);
-    }
-    var mo = new MutationObserver(function () {
-      var v = document.querySelector('video[data-hero-video]');
-      if (v) { attach(v); mo.disconnect(); }
-    });
-    mo.observe(document.documentElement, {childList: true, subtree: true});
-  })();
-</script>
   </body>
 </html>
