@@ -41,13 +41,19 @@ export default function FeaturedStudies() {
     <section className="case-covers" id="cases" aria-label="Case studies, one cover each">
       <p className="case-covers-note">Case covers · open the one you want to read</p>
       {covers.map((c) => (
-        <Link className="case-cover" href={c.href} key={c.slug} aria-label={`${c.alt} Open the case.`}>
-          <picture>
-            <source media="(max-width:700px)" srcSet={`/covers/${c.slug}-phone.jpg`} />
-            <img src={`/covers/${c.slug}.jpg`} alt={c.alt} width={1600} height={1000} loading="lazy" />
-          </picture>
-          <span className="case-cover-go">Open case ↗</span>
-        </Link>
+        <div className="case-item" key={c.slug}>
+          <div className="case-item-head">
+            <Link className="case-cover-go" href={c.href} aria-label={`Open ${c.alt}`}>
+              Open case ↗
+            </Link>
+          </div>
+          <Link className="case-cover" href={c.href} aria-label={`${c.alt} Open the case.`}>
+            <picture>
+              <source media="(max-width:700px)" srcSet={`/covers/${c.slug}-phone.jpg`} />
+              <img src={`/covers/${c.slug}.jpg`} alt={c.alt} width={1600} height={1000} loading="lazy" />
+            </picture>
+          </Link>
+        </div>
       ))}
     </section>
   );
