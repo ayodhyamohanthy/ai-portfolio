@@ -1433,7 +1433,8 @@ button.gu-btn{cursor:pointer}
    first prototype does, with a slim bar that names it and links out. */
 @media(max-width:700px){.landing-top{padding:12px 14px;font-size:12.5px}.landing-top a{margin-left:0}.home-proto2{height:calc(100svh - 78px);min-height:520px}}
 .hp2-frame{position:relative;flex:1;min-height:0;background:#fff}
-.hp2-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.hp2-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;opacity:0;transition:opacity 240ms ease}
+.hp2-frame.is-ready iframe{opacity:1}
 .hp2-placeholder{position:absolute;inset:0;display:grid;place-content:center;gap:12px;text-align:center;padding:24px;font-size:15px;color:#6b6b70}
 .hp2-placeholder a{font-weight:600;color:#111}
 @media(max-width:700px){
@@ -1455,16 +1456,17 @@ button.gu-btn{cursor:pointer}
 .lt-line{margin:0;color:#5f5f66;font-size:15px;line-height:1.45;max-width:64ch}
 .lt-in a{margin-left:auto;font-size:12px;border-bottom:1px solid #d5d5da;padding-bottom:2px}
 .home-proto2{flex:1;min-height:0;display:flex;flex-direction:column;background:#fff}
-.hp2-cap{display:flex;justify-content:space-between;align-items:baseline;gap:6px 20px;flex-wrap:wrap;padding:13px 30px;border-bottom:1px solid #ececf0}
-.hp2-cap p{margin:0;font-size:13.5px;line-height:1.45;color:#4a4a50;max-width:80ch}
+.hp2-cap{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:6px 24px;padding:13px 30px;border-bottom:1px solid #ececf0}
+.hp2-cap p{margin:0;font-size:13.5px;line-height:1.45;color:#4a4a50;max-width:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .hp2-cap b{font-weight:600;color:#111}
 .hp2-short{display:none}
 .lt-short{display:none}
 .hp2-cap div{display:flex;gap:20px;font-size:12px;white-space:nowrap}
 .hp2-cap a{border-bottom:1px solid #d5d5da;padding-bottom:2px}
 .hp2-frame{position:relative;flex:1;min-height:0;background:#fff}
-.hp2-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
-.proves{margin:0 0 14px;font:11px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:#8a8a8e}
+.hp2-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;opacity:0;transition:opacity 240ms ease}
+.hp2-frame.is-ready iframe{opacity:1}
+.proves{margin:0 0 16px;font-family:inherit;font-size:13.5px;line-height:1.5;letter-spacing:0;text-transform:none;color:#6b6b70}
 @media(max-width:700px){
   .lt-in{flex-wrap:nowrap;align-items:center;gap:10px;padding:10px 14px}
   .lt-name{font-size:15px;white-space:nowrap}
@@ -1479,4 +1481,29 @@ button.gu-btn{cursor:pointer}
   .hp2-cap div{gap:0}
   .hp2-cap div a:first-child{display:none}
   .hp2-cap a{font-size:10.5px;white-space:nowrap}
+}
+/* One visual language down the page: the wall becomes a single column of
+   full-width blocks, each opening with a sentence saying what it proves. */
+.portfolio-shell{display:block;background:#fff}
+.portfolio-rail{position:static;height:auto;background:#fff;color:#272727;border-right:0;border-bottom:1px solid #ececf0;display:flex;align-items:center;gap:10px 26px;flex-wrap:wrap;padding:16px 30px;z-index:1}
+.portfolio-rail>div{display:flex;gap:18px;font-size:12px;align-items:center}
+.portfolio-rail>div a{color:#3a3a3f}
+.portfolio-rail>section{display:flex;align-items:center;gap:18px;flex-wrap:wrap;flex:1;order:2}
+.portfolio-rail>section>p,.portfolio-rail>section>span,.portfolio-rail>section>h1{display:none}
+.portfolio-rail>section>nav{display:flex;gap:16px;font-size:12px;flex-wrap:wrap}
+.portfolio-rail>section>nav a{color:#3a3a3f}
+.portfolio-rail footer{display:flex;gap:14px;font-size:11px;color:#6b6b70;order:3}
+.portfolio-rail .card-search{flex:1 1 240px;max-width:340px;order:1;margin:0}
+.portfolio-rail>div:first-child{order:0}
+.portfolio-field{display:block;padding:0}
+.portfolio-field>div{display:block}
+.portfolio-field .front-doors,.portfolio-field .design-kit{max-width:1320px;margin:0 auto;padding:64px 30px 24px}
+.portfolio-field .front-doors .eyebrow{color:#6b6b70}
+.portfolio-field .design-kit .ds-eyebrow{color:#6b6b70}
+.portfolio-field .fresh-strip{margin:24px auto;max-width:1260px}
+.home-process{max-width:1320px;margin:0 auto;padding:64px 30px 24px}
+@media(max-width:700px){
+  .portfolio-rail{padding:12px 14px;gap:8px 14px}
+  .portfolio-rail>section>nav{display:none}
+  .portfolio-field .front-doors,.portfolio-field .design-kit,.home-process{padding:40px 14px 18px}
 }

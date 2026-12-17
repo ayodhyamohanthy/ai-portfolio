@@ -85,6 +85,7 @@ export default function HomeProcess() {
 
   return (
     <section className="home-process" id="ai-native-process" data-rv>
+      <p className="proves">Proof of process: five moves, each with the screen it produced and what I rejected.</p>
       <p className="hp-eyebrow">THE PROCESS · SHOWN ON A PRODUCT THAT RUNS</p>
       <h2>Five moves, on a product you can click.</h2>
       <p className="hp-lede">
