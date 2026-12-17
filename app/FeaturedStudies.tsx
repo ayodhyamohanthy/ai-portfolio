@@ -8,13 +8,16 @@
 import Link from 'next/link';
 import './deep-studies.css';
 
-const cases = [
+type CaseRow = { slug: string; short: string; href: string; line: string; alt: string; proto?: string };
+
+const cases: CaseRow[] = [
   {
     slug: 'scispace',
     short: 'Case 01 · SciSpace, shown not told',
     href: '/work/scispace/visual',
     line: 'SciSpace, shown not told: a near-zero-text visual case for a research platform.',
     alt: 'SciSpace, shown not told: a near-zero-text visual case. First page of the case.',
+    proto: '/vibe-proto',
   },
   {
     slug: 'application-automation',
@@ -68,6 +71,17 @@ export default function FeaturedStudies() {
               <span className="cap-short">{c.short}</span>
             </p>
             <div className="case-cap-actions">
+              {c.proto ? (
+                <a
+                  className="case-proto-go"
+                  href={c.proto}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Open the interactive SciSpace prototype in a new tab"
+                >
+                  Open prototype ↗
+                </a>
+              ) : null}
               <Link className="case-cover-go" href={c.href} aria-label={`Open the ${c.alt}`}>
                 Open case ↗
               </Link>
