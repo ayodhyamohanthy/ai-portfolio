@@ -1,0 +1,5 @@
+/* Host-frame adjustment, added when this page is mirrored into ayodhya.work.
+   On a phone the landing shows the prototype inside a short frame, where the
+   floating dock sat on the frame's bottom edge and read as clipped. Lift it so
+   it has air under it in a frame as well as full screen. */
+.dock{bottom:max(2.25rem,calc(env(safe-area-inset-bottom) + 1.25rem))}

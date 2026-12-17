@@ -1508,3 +1508,18 @@ button.gu-btn{cursor:pointer}
   .portfolio-rail>section>nav{display:none}
   .portfolio-field .front-doors,.portfolio-field .design-kit,.home-process{padding:40px 14px 18px}
 }
+
+/* Second pass: the blocks below SciSpace take the page's own type rather than
+   the older Arial wall, the proves line opens its block instead of floating
+   between two, and the phone caption keeps both routes. */
+.portfolio-field .selected-studies,.portfolio-field .design-kit{font-family:inherit}
+.proves{margin:0 0 12px}
+.portfolio-field .selected-studies{padding-top:8px}
+.portfolio-field .design-kit{padding-top:14px}
+.portfolio-field .design-kit .proves{margin-bottom:14px}
+@media(max-width:700px){
+  .hp2-cap p{font-size:11px}
+  .hp2-cap div{gap:12px}
+  .hp2-cap div a:first-child{display:inline}
+  .hp2-cap a{font-size:10px}
+}

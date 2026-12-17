@@ -48,3 +48,21 @@
 
 .contributions-proof{display:block;max-width:460px;margin:22px 0 30px;border:1px solid #e0e4db;border-radius:8px;padding:16px;background:#fff}.contributions-proof img{display:block;width:100%;height:auto}.contributions-proof span{display:block;font:8px/1.7 monospace;letter-spacing:1px;color:#687360;margin-top:8px}
 @media(max-width:800px){.portfolio-wall-page .portfolio-rail{gap:12px;padding-bottom:20px}.portfolio-wall-page .portfolio-rail footer{display:none}.portfolio-wall-page .portfolio-rail nav{margin-top:16px}.portfolio-wall-page .portfolio-rail h1{margin-top:13px;margin-bottom:16px}.portfolio-wall-page .portfolio-rail section>span{font-size:13px}.portfolio-wall-page .selected-studies>header{margin-bottom:20px}.portfolio-wall-page .selected-studies h2{font-size:31px}.portfolio-wall-page .selected-studies>header>p:last-child{font-size:12px;line-height:1.7}.portfolio-wall-page .selected-studies{padding-top:18px}}
+
+/* The case card's right half carried a lot of empty space once the wall became
+   one full-width column. It now holds the numbers the case actually reports,
+   set the way the case pages set them, so the space earns itself. */
+.selected-card{grid-template-columns:1fr 1fr}
+.selected-copy{padding:32px 34px;gap:0}
+.selected-copy>p{font-size:9.5px;letter-spacing:1.5px;margin:0 0 15px;color:#6b7266}
+.selected-copy>h3{font-size:29px;line-height:1.14;letter-spacing:-1px;margin:0 0 14px;max-width:20ch}
+.selected-copy>span{font-size:14px;line-height:1.7;color:#5f685a;max-width:46ch}
+.selected-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(112px,1fr));gap:18px 22px;margin-top:auto;padding-top:28px}
+.selected-stats>div{border-top:2px solid #a4cb66;padding-top:13px}
+.selected-stats b{display:block;font-size:33px;font-weight:450;letter-spacing:-1.4px;line-height:1.05;margin-bottom:7px;color:#21261f}
+.selected-stats i{font-style:normal;display:block;font-size:11px;line-height:1.45;color:#6b7266;max-width:19ch}
+.selected-foot{display:flex;align-items:baseline;justify-content:space-between;gap:18px;border-top:1px solid #e6e9e1;margin-top:22px;padding-top:14px}
+.selected-copy .selected-foot>small{font-size:10.5px;line-height:1.5;margin:0;color:#6b7266;max-width:36ch}
+.selected-copy .selected-foot>b{font-size:11.5px;padding:0;margin:0;white-space:nowrap;display:inline-flex;gap:6px;align-items:baseline;font-weight:500}
+@media(max-width:1000px){.selected-card{grid-template-columns:1fr}.selected-copy{padding:24px}.selected-copy>h3{font-size:26px}.selected-stats{padding-top:22px}.selected-stats b{font-size:29px}}
+@media(max-width:760px){.selected-copy>span{font-size:13.5px}.selected-copy>h3{font-size:27px;max-width:none}.selected-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.selected-foot{flex-wrap:wrap;gap:10px}}

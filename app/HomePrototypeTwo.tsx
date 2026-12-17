@@ -19,7 +19,7 @@ export default function HomePrototypeTwo() {
             — a RICS home survey guide I designed and built for Houzecheck. Concept, sample data,
             not affiliated.
           </span>
-          <span className="hp2-short"> — Houzecheck survey guide</span>
+          <span className="hp2-short"> — Houzecheck</span>
         </p>
         <div>
           <a href="/houzecheck">What it is ↗</a>
