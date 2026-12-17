@@ -1450,7 +1450,7 @@ button.gu-btn{cursor:pointer}
 .landing-next a{font-weight:600;border-bottom:1px solid #111;padding-bottom:2px}
 @media(max-width:700px){.landing-next{padding:48px 16px 44px}.landing-next h2{max-width:none}}
 /* The first screen: who this is, then the artifact itself, running. */
-.landing-first{display:flex;flex-direction:column;height:100svh;min-height:560px;background:#fff}
+.landing-first{display:flex;flex-direction:column;min-height:min(100svh,860px);background:#fff}
 .landing-top{background:#fff;border-bottom:1px solid #ececf0}
 .lt-in{display:flex;align-items:baseline;gap:6px 22px;flex-wrap:wrap;padding:24px 30px 18px}
 .lt-name{margin:0;font-family:'Overused Grotesk',-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;font-size:clamp(26px,2.5vw,38px);font-weight:450;letter-spacing:-.025em;line-height:1.02}
@@ -1528,7 +1528,7 @@ button.gu-btn{cursor:pointer}
    then the process record. Proximity snapping keeps the steps aligned without
    trapping the longer blocks below, which have no snap point of their own. */
 html:has(.landing-first){scroll-snap-type:y proximity}
-.landing-first,.sci-block,.home-process{scroll-snap-align:start}
+.landing-first,.sci-block,.home-process,.case-covers{scroll-snap-align:start}
 .proto-cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#111;color:#fff;border:0;border-radius:999px;padding:11px 20px;font-size:13px;font-weight:600;line-height:1;white-space:nowrap;letter-spacing:-.01em;transition:background .18s ease}
 .proto-cta:hover{background:#000}
 .hp2-actions{display:flex;align-items:center;gap:18px}
@@ -1585,7 +1585,8 @@ html:has(.landing-first){scroll-snap-type:y proximity}
 .case-count{font:9px/1 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.18em;color:#8a8a8e;font-variant-numeric:tabular-nums}
 .case-cover-go{display:inline-block;padding:6px 12px;border-radius:999px;border:1px solid #e6e6ea;background:#fff;color:#111;font-size:11.5px;font-weight:600;line-height:1;white-space:nowrap;text-decoration:none}
 .case-cover-go:hover{background:#111;color:#fff;border-color:#111}
-.case-stage{position:relative;display:block;width:100%;max-width:calc((100vh - 64px) * 1.6);margin:0 auto;padding:0;border:0;background:#0b0b0c;border-radius:3px;overflow:hidden;aspect-ratio:1600/1000;cursor:pointer;box-shadow:0 1px 2px rgba(17,17,17,.1);-webkit-tap-highlight-color:transparent;font:inherit;text-align:left}
+.case-frame{max-width:calc((100vh - 64px) * 1.6);margin:0 auto}
+.case-stage{position:relative;display:block;width:100%;height:0;padding:0 0 62.5%;border:0;background:#0b0b0c;border-radius:3px;overflow:hidden;cursor:pointer;box-shadow:0 1px 2px rgba(17,17,17,.1);-webkit-tap-highlight-color:transparent;font:inherit;text-align:left}
 .case-stage:focus-visible{outline:2px solid #111;outline-offset:3px}
 .case-slide{position:absolute;inset:0;display:block;opacity:0;transform:translateX(100%);transition:none;will-change:transform,opacity}
 .case-slide picture{display:block;width:100%;height:100%}
@@ -1593,7 +1594,7 @@ html:has(.landing-first){scroll-snap-type:y proximity}
 .case-slide[data-pos="active"]{opacity:1;transform:none;z-index:2;transition:transform .62s cubic-bezier(.22,.61,.24,1),opacity .5s ease}
 .case-slide[data-pos="prev"]{opacity:.42;transform:translateX(-100%);z-index:1;transition:transform .62s cubic-bezier(.22,.61,.24,1),opacity .5s ease}
 @media(prefers-reduced-motion:reduce){.case-slide[data-pos="active"],.case-slide[data-pos="prev"]{transition:none}}
-@media(max-width:700px){.case-covers{padding:10px 0 6px}.case-head{padding:0 0 8px;max-width:calc((100vh - 76px) * 0.4621)}.case-covers-note{font-size:8.5px;letter-spacing:.16em}.case-stage{aspect-ratio:585/1266;max-width:calc((100vh - 76px) * 0.4621)}.case-cover-go{padding:6px 11px;font-size:11px}}
+@media(max-width:700px){.case-covers{padding:10px 0 6px}.case-head{padding:0 0 8px;max-width:calc((100vh - 76px) * 0.4621)}.case-frame{max-width:calc((100vh - 76px) * 0.4621)}.case-covers-note{font-size:8.5px;letter-spacing:.16em}.case-stage{padding:0 0 216.41%}.case-cover-go{padding:6px 11px;font-size:11px}}
 
 /* The cover sequence sits directly under the prototype, before the rail and the
    process blocks, so the scroll stays in one language until the reader is done

@@ -78,7 +78,8 @@ export default function FeaturedStudies() {
         </div>
       </div>
 
-      <button type="button" className="case-stage" onClick={advance} aria-label="Show the next case">
+      <div className="case-frame">
+        <button type="button" className="case-stage" onClick={advance} aria-label="Show the next case">
         {covers.map((c, i) => {
           const pos = i === active ? 'active' : i === prev ? 'prev' : 'away';
           return (
@@ -97,7 +98,8 @@ export default function FeaturedStudies() {
             </span>
           );
         })}
-      </button>
+        </button>
+      </div>
     </section>
   );
 }
