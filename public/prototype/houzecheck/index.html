@@ -17,7 +17,18 @@
     <script type="module" crossorigin src="/prototype/houzecheck/assets/index-DBoITGvv.js"></script>
     <link rel="stylesheet" crossorigin href="/prototype/houzecheck/assets/index-ZRfGdy_Y.css">
     <link rel="stylesheet" href="/prototype/houzecheck/assets/host-frame.css">
-  </head>
+  <script>
+  /* When this prototype is embedded in a host page, its composer autofocus
+     scrolled the host page down to the frame. Focus the same elements, but
+     without asking the browser to scroll them into view. */
+  if (window.self !== window.top) {
+    var real = HTMLElement.prototype.focus;
+    HTMLElement.prototype.focus = function () {
+      try { real.call(this, {preventScroll: true}); } catch (e) { /* older browsers */ }
+    };
+  }
+</script>
+</head>
   <body>
     <div id="root"></div>
 <script>

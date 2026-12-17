@@ -23,7 +23,7 @@ export default function HomePrototypeSci() {
           setLive(true);
         }
       },
-      {rootMargin: '400px 0px'}
+      {threshold: 0.25}
     );
     io.observe(el);
     return () => io.disconnect();
@@ -60,7 +60,17 @@ export default function HomePrototypeSci() {
         ) : (
           <p className="hp2-placeholder">The SciSpace prototype loads here as you reach it.</p>
         )}
+        <span className="hp2-fade" aria-hidden="true" />
+        <a className="frame-pill" href="/prototype/" target="_blank" rel="noopener noreferrer">
+          Open in full screen ↗
+        </a>
       </div>
+      <a className="scroll-cue" href="#cases">
+        <span className="scroll-cue-label">More below</span>
+        <span className="scroll-cue-arrow" aria-hidden="true">
+          ↓
+        </span>
+      </a>
     </section>
   );
 }
