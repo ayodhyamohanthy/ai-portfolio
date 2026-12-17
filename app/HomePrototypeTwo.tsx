@@ -41,6 +41,13 @@ export default function HomePrototypeTwo() {
           title="Houzecheck survey concept prototype by Ayodhya Mohanthy"
           loading="eager"
         />
+        <a
+          className="frame-hit"
+          href="/prototype/houzecheck/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Open the Houzecheck prototype in a new tab"
+        />
         <span className="hp2-fade" aria-hidden="true" />
         <a
           className="frame-pill"

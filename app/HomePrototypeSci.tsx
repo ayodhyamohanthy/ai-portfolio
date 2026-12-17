@@ -59,6 +59,13 @@ export default function HomePrototypeSci() {
         ) : (
           <p className="hp2-placeholder">The SciSpace prototype loads here as you reach it.</p>
         )}
+        <a
+          className="frame-hit"
+          href="/prototype/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Open the SciSpace prototype in a new tab"
+        />
         <span className="hp2-fade" aria-hidden="true" />
         <a className="frame-pill" href="/prototype/" target="_blank" rel="noopener noreferrer">
           Click to open full interactive prototype
