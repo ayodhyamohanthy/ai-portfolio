@@ -1433,8 +1433,9 @@ button.gu-btn{cursor:pointer}
    first prototype does, with a slim bar that names it and links out. */
 @media(max-width:700px){.landing-top{padding:12px 14px;font-size:12.5px}.landing-top a{margin-left:0}.home-proto2{height:calc(100svh - 78px);min-height:520px}}
 .hp2-frame{position:relative;flex:1;min-height:0;background:#fff}
-.hp2-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;opacity:0;transition:opacity 240ms ease}
-.hp2-frame.is-ready iframe{opacity:1}
+.hp2-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;animation:hp2-in 260ms ease 320ms both}
+@keyframes hp2-in{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.hp2-frame iframe{animation:none}}
 .hp2-placeholder{position:absolute;inset:0;display:grid;place-content:center;gap:12px;text-align:center;padding:24px;font-size:15px;color:#6b6b70}
 .hp2-placeholder a{font-weight:600;color:#111}
 @media(max-width:700px){
@@ -1464,8 +1465,8 @@ button.gu-btn{cursor:pointer}
 .hp2-cap div{display:flex;gap:20px;font-size:12px;white-space:nowrap}
 .hp2-cap a{border-bottom:1px solid #d5d5da;padding-bottom:2px}
 .hp2-frame{position:relative;flex:1;min-height:0;background:#fff}
-.hp2-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;opacity:0;transition:opacity 240ms ease}
-.hp2-frame.is-ready iframe{opacity:1}
+.hp2-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;animation:hp2-in 260ms ease 320ms both}
+@media(prefers-reduced-motion:reduce){.hp2-frame iframe{animation:none}}
 .proves{margin:0 0 16px;font-family:inherit;font-size:13.5px;line-height:1.5;letter-spacing:0;text-transform:none;color:#6b6b70}
 @media(max-width:700px){
   .lt-in{flex-wrap:nowrap;align-items:center;gap:10px;padding:10px 14px}
