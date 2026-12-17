@@ -1419,3 +1419,12 @@ button.gu-btn{cursor:pointer}
 .process-record .native-case-hero h2{font-size:30px;line-height:1.04;max-width:none}
 .process-record .native-case-hero .native-impact-line b{font-size:13px;line-height:1.45}
 }
+
+/* Prototype 02 strip: the mono label is nowrap, so on a phone it squeezed the
+   headline into a narrow column. Stack it instead. */
+@media(max-width:640px){
+  .fresh-strip.hz-strip{flex-wrap:wrap;row-gap:6px;padding:14px 16px}
+  .fresh-strip.hz-strip span{white-space:normal}
+  .fresh-strip.hz-strip b{flex:1 1 100%;line-height:1.35}
+  .fresh-strip.hz-strip i{display:none}
+}
