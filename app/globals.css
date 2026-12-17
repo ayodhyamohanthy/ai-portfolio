@@ -1573,10 +1573,10 @@ html:has(.landing-first){scroll-snap-type:y proximity}
 /* Case covers: one per screenful, the case's own first page, nothing else. */
 .case-covers{display:flex;flex-direction:column;gap:20px;padding:26px 0 10px}
 .case-covers-note{margin:0;font:9px/1 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.2em;text-transform:uppercase;color:#8a8a8e}
-.case-cover{position:relative;display:block;height:min(82vh,720px);overflow:hidden;background:#0b0b0c;border-radius:3px;box-shadow:0 1px 2px rgba(17,17,17,.1)}
-.case-cover picture,.case-cover img{display:block;width:100%;height:100%}
-.case-cover img{object-fit:cover;object-position:top center;transition:transform .7s cubic-bezier(.2,.6,.2,1)}
+.case-cover{position:relative;display:block;overflow:hidden;background:#0b0b0c;border-radius:3px;box-shadow:0 1px 2px rgba(17,17,17,.1)}
+.case-cover picture{display:block}
+.case-cover img{display:block;width:100%;height:auto;transition:transform .7s cubic-bezier(.2,.6,.2,1)}
 .case-cover:hover img,.case-cover:focus-visible img{transform:scale(1.015)}
 .case-cover:focus-visible{outline:2px solid #111;outline-offset:3px}
 .case-cover-go{position:absolute;right:14px;bottom:14px;padding:7px 13px;border-radius:999px;background:rgba(255,255,255,.92);backdrop-filter:blur(10px) saturate(1.2);-webkit-backdrop-filter:blur(10px) saturate(1.2);color:#111;font-size:11.5px;font-weight:600;line-height:1;white-space:nowrap}
-@media(max-width:700px){.case-covers{gap:12px;padding:18px 0 8px}.case-cover{height:min(76vh,640px)}.case-cover-go{right:10px;bottom:10px;padding:6px 11px;font-size:11px}}
+@media(max-width:700px){.case-covers{gap:12px;padding:18px 0 8px}.case-cover-go{right:10px;bottom:10px;padding:6px 11px;font-size:11px}}

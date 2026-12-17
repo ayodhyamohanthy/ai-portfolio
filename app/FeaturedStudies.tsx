@@ -44,7 +44,7 @@ export default function FeaturedStudies() {
         <Link className="case-cover" href={c.href} key={c.slug} aria-label={`${c.alt} Open the case.`}>
           <picture>
             <source media="(max-width:700px)" srcSet={`/covers/${c.slug}-phone.jpg`} />
-            <img src={`/covers/${c.slug}.jpg`} alt={c.alt} width={1600} height={1125} loading="lazy" />
+            <img src={`/covers/${c.slug}.jpg`} alt={c.alt} width={1600} height={1000} loading="lazy" />
           </picture>
           <span className="case-cover-go">Open case ↗</span>
         </Link>
