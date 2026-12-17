@@ -1433,7 +1433,7 @@ button.gu-btn{cursor:pointer}
    first prototype does, with a slim bar that names it and links out. */
 @media(max-width:700px){.landing-top{padding:12px 14px;font-size:12.5px}.landing-top a{margin-left:0}.home-proto2{height:auto;flex:1 1 auto;min-height:0}.hp2-frame{min-height:360px}}
 .hp2-frame{position:relative;flex:1;min-height:0;background:#fff}
-.hp2-frame iframe{position:absolute;top:0;left:0;width:100%;height:calc(100% - 78px);border:0;display:block;animation:hp2-in 260ms ease 320ms both}
+.hp2-frame iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0;display:block;animation:hp2-in 260ms ease 320ms both}
 @keyframes hp2-in{from{opacity:0}to{opacity:1}}
 @media(prefers-reduced-motion:reduce){.hp2-frame iframe{animation:none}}
 .hp2-placeholder{position:absolute;inset:0;display:grid;place-content:center;gap:12px;text-align:center;padding:24px;font-size:15px;color:#6b6b70}
@@ -1450,7 +1450,7 @@ button.gu-btn{cursor:pointer}
 .landing-next a{font-weight:600;border-bottom:1px solid #111;padding-bottom:2px}
 @media(max-width:700px){.landing-next{padding:48px 16px 44px}.landing-next h2{max-width:none}}
 /* The first screen: who this is, then the artifact itself, running. */
-.landing-first{display:flex;flex-direction:column;min-height:min(100svh,860px);background:#fff}
+.landing-first{display:flex;flex-direction:column;height:100svh;min-height:560px;background:#fff}
 .landing-top{background:#fff;border-bottom:1px solid #ececf0}
 .lt-in{display:flex;align-items:baseline;gap:6px 22px;flex-wrap:wrap;padding:24px 30px 18px}
 .lt-name{margin:0;font-family:'Overused Grotesk',-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;font-size:clamp(26px,2.5vw,38px);font-weight:450;letter-spacing:-.025em;line-height:1.02}
@@ -1464,8 +1464,10 @@ button.gu-btn{cursor:pointer}
 .lt-short{display:none}
 .hp2-cap div{display:flex;gap:20px;font-size:12px;white-space:nowrap}
 .hp2-cap a{border-bottom:1px solid #d5d5da;padding-bottom:2px}
+.hp2-cap .hp2-open{border:1px solid #d5d5da;border-radius:999px;padding:6px 12px;font-size:11.5px;font-weight:600;color:#111;text-decoration:none}
+.hp2-cap .hp2-open:hover{background:#111;color:#fff;border-color:#111}
 .hp2-frame{position:relative;flex:1;min-height:0;background:#fff}
-.hp2-frame iframe{position:absolute;top:0;left:0;width:100%;height:calc(100% - 78px);border:0;display:block;animation:hp2-in 260ms ease 320ms both}
+.hp2-frame iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0;display:block;animation:hp2-in 260ms ease 320ms both}
 @media(prefers-reduced-motion:reduce){.hp2-frame iframe{animation:none}}
 .proves{margin:0 0 16px;font-family:inherit;font-size:13.5px;line-height:1.5;letter-spacing:0;text-transform:none;color:#6b6b70}
 @media(max-width:700px){
@@ -1528,7 +1530,7 @@ button.gu-btn{cursor:pointer}
    then the process record. Proximity snapping keeps the steps aligned without
    trapping the longer blocks below, which have no snap point of their own. */
 html:has(.landing-first){scroll-snap-type:y proximity}
-.landing-first,.sci-block,.home-process,.case-covers{scroll-snap-align:start}
+.landing-first,.case-panel,.sci-block,.home-process{scroll-snap-align:start}
 .proto-cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#111;color:#fff;border:0;border-radius:999px;padding:11px 20px;font-size:13px;font-weight:600;line-height:1;white-space:nowrap;letter-spacing:-.01em;transition:background .18s ease}
 .proto-cta:hover{background:#000}
 .hp2-actions{display:flex;align-items:center;gap:18px}
@@ -1574,43 +1576,31 @@ html:has(.landing-first){scroll-snap-type:y proximity}
 
 @keyframes cueBounce{0%,100%{transform:translateY(0);opacity:.5}50%{transform:translateY(3px);opacity:1}}
 @media(prefers-reduced-motion:reduce){.scroll-cue svg{animation:none}}
-@media(max-width:700px){.hp2-frame iframe{height:calc(100% - 70px)}.hp2-fade{bottom:70px}.frame-pill{bottom:14px;padding:10px 16px;font-size:11.5px;max-width:calc(100% - 32px)}.hp2-fade{height:92px}.scroll-cue{width:38px;height:38px;margin:18px auto 28px}}
+@media(max-width:700px){.hp2-frame iframe{height:100%}.hp2-fade{bottom:70px}.frame-pill{bottom:14px;padding:10px 16px;font-size:11.5px;max-width:calc(100% - 32px)}.hp2-fade{height:92px}.scroll-cue{width:38px;height:38px;margin:18px auto 28px}}
 
-/* Case covers: one case study on screen at a time. A click on the cover brings
-   the next one in from the right; the sixth wraps round to the first. */
-.case-covers{padding:12px 0 6px}
-.case-head{display:flex;align-items:center;justify-content:space-between;gap:10px 14px;flex-wrap:wrap;padding:0 0 8px;max-width:calc((100vh - 64px) * 1.6);margin:0 auto}
-.case-covers-note{margin:0;font:9px/1 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.2em;text-transform:uppercase;color:#8a8a8e}
-.case-head-right{display:flex;align-items:center;gap:12px}
-.case-count{font:9px/1 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.18em;color:#8a8a8e;font-variant-numeric:tabular-nums}
+/* The case run: one case per screen. A caption line, then the case's own first
+   page filling the rest, and the panel is a snap point so a scroll lands whole. */
+.case-panels{display:block}
+.case-panel{height:100svh;min-height:520px;display:flex;flex-direction:column;background:#fff;scroll-snap-align:start;scroll-snap-stop:always}
+.case-cap{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:6px 24px;padding:13px 30px;border-bottom:1px solid #ececf0}
+.case-cap p{margin:0;font-size:13.5px;line-height:1.45;color:#4a4a50;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.case-cap b{font-weight:600;color:#111}
+.case-cap-actions{display:flex;gap:20px;font-size:12px;white-space:nowrap}
 .case-cover-go{display:inline-block;padding:6px 12px;border-radius:999px;border:1px solid #e6e6ea;background:#fff;color:#111;font-size:11.5px;font-weight:600;line-height:1;white-space:nowrap;text-decoration:none}
 .case-cover-go:hover{background:#111;color:#fff;border-color:#111}
-.case-frame{max-width:calc((100vh - 64px) * 1.6);margin:0 auto}
-.case-stage{position:relative;display:block;width:100%;height:0;padding:0 0 62.5%;border:0;background:#0b0b0c;border-radius:3px;overflow:hidden;cursor:pointer;box-shadow:0 1px 2px rgba(17,17,17,.1);-webkit-tap-highlight-color:transparent;font:inherit;text-align:left}
-.case-stage:focus-visible{outline:2px solid #111;outline-offset:3px}
-.case-slide{position:absolute;inset:0;display:block;opacity:0;transform:translateX(100%);transition:none;will-change:transform,opacity}
-.case-slide picture{display:block;width:100%;height:100%}
-.case-slide img{display:block;width:100%;height:100%;object-fit:cover;object-position:top center}
-.case-slide[data-pos="active"]{opacity:1;transform:none;z-index:2;transition:transform .62s cubic-bezier(.22,.61,.24,1),opacity .5s ease}
-.case-slide[data-pos="prev"]{opacity:.42;transform:translateX(-100%);z-index:1;transition:transform .62s cubic-bezier(.22,.61,.24,1),opacity .5s ease}
-@media(prefers-reduced-motion:reduce){.case-slide[data-pos="active"],.case-slide[data-pos="prev"]{transition:none}}
-@media(max-width:700px){.case-covers{padding:10px 0 6px}.case-head{padding:0 0 8px;max-width:calc((100vh - 76px) * 0.4621)}.case-frame{max-width:calc((100vh - 76px) * 0.4621)}.case-covers-note{font-size:8.5px;letter-spacing:.16em}.case-stage{padding:0 0 216.41%}.case-cover-go{padding:6px 11px;font-size:11px}}
+.case-shot{position:relative;flex:1;min-height:0;display:block;overflow:hidden;background:#0b0b0c}
+.case-shot picture{display:block;width:100%;height:100%}
+.case-shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:top center}
+.case-shot:focus-visible{outline:2px solid #111;outline-offset:-2px}
+@media(max-width:700px){.case-cap{padding:8px 14px;gap:10px}.case-cap p{font-size:11.5px;line-height:1.3}.case-cap-actions{gap:0}.case-cover-go{padding:6px 11px;font-size:10.5px}}
 
 /* The cover sequence sits directly under the prototype, before the rail and the
    process blocks, so the scroll stays in one language until the reader is done
    with the cases. */
-.covers-band{padding:0 30px 44px;background:#fff}
+.covers-band{padding:0;background:#fff}
 .covers-band .proves{margin:0 0 4px}
-@media(max-width:700px){.covers-band{padding:0 14px 30px}}
+@media(max-width:700px){.covers-band{padding:0}}
 
-/* Desktop: the frame is exactly tall enough to show the prototype's whole first
-   screen - search field and trust row both fully inside - with the label strip
-   below it. The crop lands on empty space under the trust row, never through an
-   element. */
-@media(min-width:701px){
-  .hp2-frame{height:630px;flex:0 0 auto}
-  .hp2-frame iframe{height:566px}
-  .hp2-fade{display:none}
-  .frame-pill{bottom:16px}
-  .scroll-cue{margin:14px auto 24px}
-}
+/* The frame fills whatever the caption line leaves, so the prototype's first
+   screen is the panel: no fixed height, no reserved strip, nothing cropped. */
+

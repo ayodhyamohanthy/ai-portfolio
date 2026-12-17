@@ -25,6 +25,9 @@ export default function HomePrototypeTwo() {
           <a className="hp2-quiet" href="/houzecheck">
             What it is ↗
           </a>
+          <a className="hp2-open" href="/prototype/houzecheck/" target="_blank" rel="noopener noreferrer">
+            Open full screen ↗
+          </a>
         </div>
       </div>
       <div className="hp2-frame">
@@ -40,32 +43,7 @@ export default function HomePrototypeTwo() {
           rel="noopener noreferrer"
           aria-label="Open the Houzecheck prototype in a new tab"
         />
-        <span className="hp2-fade" aria-hidden="true" />
-        <a
-          className="frame-pill"
-          href="/prototype/houzecheck/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Click to open full interactive prototype
-        </a>
       </div>
-      <a
-        className="scroll-cue"
-        href="#cases"
-        aria-label="Next: the case covers"
-        onClick={(e) => {
-          const target = document.getElementById('cases');
-          if (!target) return;
-          e.preventDefault();
-          const top = Math.round(target.getBoundingClientRect().top + window.scrollY);
-          window.scrollTo({top, behavior: 'instant' as ScrollBehavior});
-        }}
-      >
-        <svg viewBox="0 0 14 14" aria-hidden="true" focusable="false">
-          <path d="M7 1.5v10M2.4 7.2 7 11.9l4.6-4.7" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-        </svg>
-      </a>
     </section>
   );
 }
