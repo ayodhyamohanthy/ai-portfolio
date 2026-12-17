@@ -1596,3 +1596,15 @@ html:has(.landing-first){scroll-snap-type:y proximity}
 .covers-band{padding:0 30px 44px;background:#fff}
 .covers-band .proves{margin:0 0 4px}
 @media(max-width:700px){.covers-band{padding:0 14px 30px}}
+
+/* Desktop: the frame is exactly tall enough to show the prototype's whole first
+   screen - search field and trust row both fully inside - with the label strip
+   below it. The crop lands on empty space under the trust row, never through an
+   element. */
+@media(min-width:701px){
+  .hp2-frame{height:630px;flex:0 0 auto}
+  .hp2-frame iframe{height:566px}
+  .hp2-fade{bottom:64px;height:96px}
+  .frame-pill{bottom:16px}
+  .scroll-cue{margin:14px auto 24px}
+}
