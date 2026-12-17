@@ -26,6 +26,15 @@
     HTMLElement.prototype.focus = function () {
       try { real.call(this, {preventScroll: true}); } catch (e) { /* older browsers */ }
     };
+    /* Embedded on the portfolio landing: the prototype's own floating dock sits
+       over the hero's "Find my survey" button when the frame is short. The host
+       page already carries the prototype links, so hide the dock here and keep
+       it in the full-screen tab. */
+    document.addEventListener('DOMContentLoaded', function () {
+      var st = document.createElement('style');
+      st.textContent = 'nav.dock{display:none !important}';
+      document.head.appendChild(st);
+    });
   }
 </script>
 </head>
