@@ -63,7 +63,7 @@ export default function FeaturedStudies() {
     <div className="case-panels" id="cases">
       {cases.map((c, i) => (
         <section className="case-panel" key={c.slug} aria-label={c.alt}>
-          <div className="case-cap">
+          <div className={c.proto ? 'case-cap case-cap-duo' : 'case-cap'}>
             <p>
               <span className="cap-long">
                 <b>Case {pad(i)}</b> — {c.line}
