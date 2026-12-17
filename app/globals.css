@@ -1604,7 +1604,7 @@ html:has(.landing-first){scroll-snap-type:y proximity}
 @media(min-width:701px){
   .hp2-frame{height:630px;flex:0 0 auto}
   .hp2-frame iframe{height:566px}
-  .hp2-fade{bottom:64px;height:96px}
+  .hp2-fade{display:none}
   .frame-pill{bottom:16px}
   .scroll-cue{margin:14px auto 24px}
 }
