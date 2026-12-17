@@ -61,7 +61,7 @@ export default function HomePrototypeSci() {
         )}
         <span className="hp2-fade" aria-hidden="true" />
         <a className="frame-pill" href="/prototype/" target="_blank" rel="noopener noreferrer">
-          Open in full screen ↗
+          Click to open full interactive prototype
         </a>
       </div>
       <a className="scroll-cue" href="#cases">

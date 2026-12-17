@@ -48,7 +48,7 @@ export default function HomePrototypeTwo() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          Open in full screen ↗
+          Click to open full interactive prototype
         </a>
       </div>
       <a className="scroll-cue" href="#scispace">

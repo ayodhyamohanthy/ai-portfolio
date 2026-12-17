@@ -64,6 +64,30 @@
     HTMLElement.prototype.focus = function () {
       try { real.call(this, {preventScroll: true}); } catch (e) { /* older browsers */ }
     };
+ 
+    /* Embedded on the landing: the frame shows the prototype's first screen and
+       holds still. The landing page owns the scroll, so wheel and touch are
+       stopped here and handed to the host page instead of scrolling the frame. */
+    document.addEventListener('DOMContentLoaded', function () {
+      var st = document.createElement('style');
+      st.textContent = 'html,body{overflow:hidden !important;height:100% !important;overscroll-behavior:none !important}';
+      document.head.appendChild(st);
+      window.addEventListener('wheel', function (e) {
+        e.preventDefault();
+        try { window.parent.scrollBy(0, e.deltaY); } catch (err) { }
+      }, {passive: false});
+      var lastY = null;
+      window.addEventListener('touchstart', function (e) {
+        lastY = e.touches[0] ? e.touches[0].clientY : null;
+      }, {passive: true});
+      window.addEventListener('touchmove', function (e) {
+        if (lastY === null || !e.touches[0]) return;
+        e.preventDefault();
+        var y = e.touches[0].clientY;
+        try { window.parent.scrollBy(0, lastY - y); } catch (err) { }
+        lastY = y;
+      }, {passive: false});
+    });
   }
 </script>
 </head>

@@ -1560,15 +1560,15 @@ html:has(.landing-first){scroll-snap-type:y proximity}
 /* The bottom of the prototype frame shades into the page with a scroll cue,
    so it is obvious the landing continues; the full-screen control floats over
    the top of the frame, where both prototypes leave the centre empty. */
-.hp2-fade{position:absolute;left:0;right:0;bottom:0;height:76px;background:linear-gradient(to bottom,rgba(11,11,12,0) 0%,rgba(11,11,12,.72) 58%,#0b0b0c 100%);pointer-events:none;z-index:2}
-.frame-pill{position:absolute;top:8px;left:50%;transform:translateX(-50%);z-index:3;display:inline-flex;align-items:center;gap:6px;padding:7px 15px;border-radius:999px;background:rgba(255,255,255,.9);backdrop-filter:blur(12px) saturate(1.2);-webkit-backdrop-filter:blur(12px) saturate(1.2);border:1px solid rgba(17,17,17,.07);box-shadow:0 8px 24px rgba(17,17,17,.18),0 1px 2px rgba(17,17,17,.1);font-size:11.5px;font-weight:600;line-height:1;color:#111;white-space:nowrap}
+.hp2-fade{position:absolute;left:0;right:0;bottom:0;height:96px;background:linear-gradient(to bottom,rgba(255,255,255,0) 0%,rgba(255,255,255,.8) 52%,rgba(255,255,255,.97) 82%,#fff 100%);pointer-events:none;z-index:2}
+.frame-pill{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);z-index:3;display:inline-flex;align-items:center;justify-content:center;padding:10px 19px;border-radius:999px;background:rgba(255,255,255,.97);backdrop-filter:blur(12px) saturate(1.2);-webkit-backdrop-filter:blur(12px) saturate(1.2);border:1px solid rgba(17,17,17,.1);box-shadow:0 12px 30px rgba(17,17,17,.16),0 2px 4px rgba(17,17,17,.08);font-size:12px;font-weight:600;line-height:1;color:#111;white-space:nowrap}
 .frame-pill:hover{background:#fff}
-.scroll-cue{display:flex;flex-direction:column;align-items:center;gap:5px;padding:11px 0 13px;background:#0b0b0c;color:rgba(255,255,255,.62);flex:0 0 auto}
+.scroll-cue{display:flex;flex-direction:column;align-items:center;gap:5px;padding:9px 0 12px;background:#fff;color:#8a8a8e;flex:0 0 auto}
 .scroll-cue-label{font:9px/1 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.2em;text-transform:uppercase}
-.scroll-cue-arrow{font-size:14px;line-height:1;color:#fff;animation:cueBounce 1.9s ease-in-out infinite}
+.scroll-cue-arrow{font-size:14px;line-height:1;color:#8a8a8e;animation:cueBounce 1.9s ease-in-out infinite}
 @keyframes cueBounce{0%,100%{transform:translateY(0);opacity:.5}50%{transform:translateY(3px);opacity:1}}
 @media(prefers-reduced-motion:reduce){.scroll-cue-arrow{animation:none;opacity:.8}}
-@media(max-width:700px){.frame-pill{display:none}.hp2-fade{height:60px}.scroll-cue{padding:7px 0 9px}}
+@media(max-width:700px){.frame-pill{bottom:12px;padding:9px 15px;font-size:11.5px;max-width:calc(100% - 28px)}.hp2-fade{height:84px}.scroll-cue{padding:7px 0 10px}}
 
 /* Case covers: one per screenful, the case's own first page, nothing else. */
 .case-covers{display:flex;flex-direction:column;gap:10px;padding:26px 0 10px}
