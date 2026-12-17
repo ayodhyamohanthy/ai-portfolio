@@ -1589,3 +1589,10 @@ html:has(.landing-first){scroll-snap-type:y proximity}
 .case-cover-go{display:inline-block;padding:6px 12px;border-radius:999px;border:1px solid #e6e6ea;background:#fff;color:#111;font-size:11.5px;font-weight:600;line-height:1;white-space:nowrap;text-decoration:none}
 .case-cover-go:hover{background:#111;color:#fff;border-color:#111}
 @media(max-width:700px){.case-covers{gap:8px;padding:18px 0 8px}.case-cover img{aspect-ratio:585/1266}.case-item-head{padding:4px 0 6px}.case-cover-go{padding:6px 11px;font-size:11px}}
+
+/* The cover sequence sits directly under the prototype, before the rail and the
+   process blocks, so the scroll stays in one language until the reader is done
+   with the cases. */
+.covers-band{padding:0 30px 44px;background:#fff}
+.covers-band .proves{margin:0 0 4px}
+@media(max-width:700px){.covers-band{padding:0 14px 30px}}
