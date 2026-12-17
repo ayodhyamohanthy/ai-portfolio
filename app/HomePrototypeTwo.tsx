@@ -2,8 +2,8 @@
 
 /* The landing opens on this: the artifact itself, running, filling the first
    screen under the line that says whose it is. The frame mounts on load
-   because an interviewer must see it live without a click; the caption says
-   whose work it is and where the full-screen route lives.
+   because an interviewer must see it live without a click; the control beside
+   the caption opens the same prototype on its own, in a new tab.
 
    The frame fades in through CSS alone (see .hp2-frame iframe). It used to
    wait on a JS timer, which left the prototype invisible in a background tab
@@ -21,10 +21,17 @@ export default function HomePrototypeTwo() {
           </span>
           <span className="hp2-short"> — Houzecheck</span>
         </p>
-        <div>
-          <a href="/houzecheck">What it is ↗</a>
-          <a href="/prototype/houzecheck/" target="_blank" rel="noopener noreferrer">
-            Open full screen ↗
+        <div className="hp2-actions">
+          <a className="hp2-quiet" href="/houzecheck">
+            What it is ↗
+          </a>
+          <a
+            className="proto-cta"
+            href="/prototype/houzecheck/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Click for interactive prototype ↗
           </a>
         </div>
       </div>
