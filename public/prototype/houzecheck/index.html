@@ -32,7 +32,7 @@
        it in the full-screen tab. */
     document.addEventListener('DOMContentLoaded', function () {
       var st = document.createElement('style');
-      st.textContent = 'nav.dock{display:none !important}';
+      st.textContent = 'nav.dock{display:none !important}.finder-actions button{display:none !important}';
       document.head.appendChild(st);
       var lock = document.createElement('style');
       lock.textContent = 'html,body{overflow:hidden !important;height:100% !important;overscroll-behavior:none !important}';

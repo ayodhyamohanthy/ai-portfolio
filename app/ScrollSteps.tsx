@@ -1,7 +1,7 @@
 'use client';
 import {useEffect} from 'react';
 
-/* The landing is a sequence: Houzecheck, SciSpace, then one published case per
+/* The landing is a sequence: the Houzecheck prototype, then one case cover per
    screenful. Each block starts at a screen boundary, so a step of the scroll
    brings the next one whole. This only finishes a stop the reader was already
    close to (within about a quarter of a screen) and never inside the process
@@ -9,12 +9,12 @@ import {useEffect} from 'react';
 export default function ScrollSteps() {
   useEffect(() => {
     if (!('onscrollend' in window)) return;
-    const sel = '.landing-first,.sci-block,.home-process,.selected-studies,.selected-card';
+    const sel = '.landing-first,.home-process,.case-item';
     let timer = 0;
     const finish = () => {
       window.clearTimeout(timer);
       timer = window.setTimeout(() => {
-        const cards = [...document.querySelectorAll<HTMLElement>('.selected-card')];
+        const cards = [...document.querySelectorAll<HTMLElement>('.case-cover')];
         const last = cards[cards.length - 1];
         if (!last) return;
         const lastBox = last.getBoundingClientRect();
@@ -28,7 +28,7 @@ export default function ScrollSteps() {
         if (!tops.length) return;
         const near = tops.reduce((a, b) => (Math.abs(b - y) < Math.abs(a - y) ? b : a), tops[0]);
         const delta = near - y;
-        if (Math.abs(delta) > 10 && Math.abs(delta) < window.innerHeight * 0.35) {
+        if (Math.abs(delta) > 10 && Math.abs(delta) < window.innerHeight * 0.25) {
           window.scrollTo({top: near, behavior: 'smooth'});
         }
       }, 140);

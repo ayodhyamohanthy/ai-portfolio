@@ -10,6 +10,11 @@ import './deep-studies.css';
 
 const covers = [
   {
+    slug: 'scispace',
+    href: '/work/scispace/visual',
+    alt: 'SciSpace, shown not told: a near-zero-text visual case. First page of the case.',
+  },
+  {
     slug: 'application-automation',
     href: '/work/application-automation',
     alt: 'Make an acquired builder feel like part of the platform. First page of the case.',

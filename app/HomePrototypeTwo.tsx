@@ -58,7 +58,7 @@ export default function HomePrototypeTwo() {
           Click to open full interactive prototype
         </a>
       </div>
-      <a className="scroll-cue" href="#scispace" aria-label="Next: the SciSpace case">
+      <a className="scroll-cue" href="#cases" aria-label="Next: the case covers">
         <svg viewBox="0 0 14 14" aria-hidden="true" focusable="false">
           <path d="M7 1.5v10M2.4 7.2 7 11.9l4.6-4.7" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
         </svg>
