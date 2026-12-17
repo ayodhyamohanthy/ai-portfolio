@@ -1,24 +1,22 @@
 'use client';
 import {useEffect} from 'react';
 
-/* The landing is a sequence: the Houzecheck prototype, then one case cover per
-   screenful. Each block starts at a screen boundary, so a step of the scroll
-   brings the next one whole. This only finishes a stop the reader was already
+/* The landing is a sequence: the Houzecheck prototype, then the case block,
+   which shows one case study at a time. Each block starts at a screen boundary,
+   so a step of the scroll brings the next one whole. This only finishes a stop the reader was already
    close to (within about a quarter of a screen) and never inside the process
    record or the footer, so nothing below becomes hard to reach. */
 export default function ScrollSteps() {
   useEffect(() => {
     if (!('onscrollend' in window)) return;
-    const sel = '.landing-first,.home-process,.case-item';
+    const sel = '.landing-first,.home-process,.case-covers';
     let timer = 0;
     const finish = () => {
       window.clearTimeout(timer);
       timer = window.setTimeout(() => {
-        const cards = [...document.querySelectorAll<HTMLElement>('.case-cover')];
-        const last = cards[cards.length - 1];
-        if (!last) return;
-        const lastBox = last.getBoundingClientRect();
-        const regionEnd = lastBox.bottom + window.scrollY;
+        const block = document.querySelector<HTMLElement>('.case-covers');
+        if (!block) return;
+        const regionEnd = block.getBoundingClientRect().bottom + window.scrollY;
         const y = window.scrollY;
         if (y >= regionEnd) return;
         const tops = [...document.querySelectorAll<HTMLElement>(sel)]
