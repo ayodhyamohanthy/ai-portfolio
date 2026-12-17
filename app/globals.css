@@ -1561,14 +1561,18 @@ html:has(.landing-first){scroll-snap-type:y proximity}
    so it is obvious the landing continues; the full-screen control floats over
    the top of the frame, where both prototypes leave the centre empty. */
 .hp2-fade{position:absolute;left:0;right:0;bottom:0;height:96px;background:linear-gradient(to bottom,rgba(255,255,255,0) 0%,rgba(255,255,255,.8) 52%,rgba(255,255,255,.97) 82%,#fff 100%);pointer-events:none;z-index:2}
-.frame-pill{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);z-index:3;display:inline-flex;align-items:center;justify-content:center;padding:10px 19px;border-radius:999px;background:rgba(255,255,255,.97);backdrop-filter:blur(12px) saturate(1.2);-webkit-backdrop-filter:blur(12px) saturate(1.2);border:1px solid rgba(17,17,17,.1);box-shadow:0 12px 30px rgba(17,17,17,.16),0 2px 4px rgba(17,17,17,.08);font-size:12px;font-weight:600;line-height:1;color:#111;white-space:nowrap}
+.frame-pill{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);z-index:3;display:inline-flex;align-items:center;justify-content:center;padding:13px 24px;border-radius:999px;background:#fff;border:1px solid rgba(17,17,17,.08);box-shadow:0 16px 34px rgba(17,17,17,.12),0 3px 8px rgba(17,17,17,.06);font-family:'Overused Grotesk',system-ui,sans-serif;font-size:12.5px;font-weight:500;letter-spacing:.01em;line-height:1;color:#111;white-space:nowrap;transition:transform .25s ease,box-shadow .25s ease}
+.frame-pill:hover{transform:translateX(-50%) translateY(-1px);box-shadow:0 20px 38px rgba(17,17,17,.16),0 3px 8px rgba(17,17,17,.07)}
 .frame-pill:hover{background:#fff}
-.scroll-cue{display:flex;flex-direction:column;align-items:center;gap:5px;padding:9px 0 12px;background:#fff;color:#8a8a8e;flex:0 0 auto}
-.scroll-cue-label{font:9px/1 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.2em;text-transform:uppercase}
-.scroll-cue-arrow{font-size:14px;line-height:1;color:#8a8a8e;animation:cueBounce 1.9s ease-in-out infinite}
+.scroll-cue{display:flex;align-items:center;justify-content:center;width:42px;height:42px;margin:24px auto 36px;border-radius:50%;background:#fff;border:1px solid rgba(17,17,17,.07);box-shadow:0 14px 30px rgba(17,17,17,.09),0 3px 8px rgba(17,17,17,.05);color:#5f5f64;flex:0 0 auto;text-decoration:none;transition:color .25s ease,box-shadow .25s ease,transform .25s ease}
+.scroll-cue:hover{color:#111;transform:translateY(-1px);box-shadow:0 18px 34px rgba(17,17,17,.13),0 3px 8px rgba(17,17,17,.06)}
+.scroll-cue:focus-visible{outline:2px solid #111;outline-offset:3px}
+.scroll-cue svg{width:13px;height:13px;display:block;animation:cueFloat 2.8s cubic-bezier(.45,0,.55,1) infinite}
+@keyframes cueFloat{0%,100%{transform:translateY(-1.5px)}50%{transform:translateY(2px)}}
+
 @keyframes cueBounce{0%,100%{transform:translateY(0);opacity:.5}50%{transform:translateY(3px);opacity:1}}
-@media(prefers-reduced-motion:reduce){.scroll-cue-arrow{animation:none;opacity:.8}}
-@media(max-width:700px){.frame-pill{bottom:12px;padding:9px 15px;font-size:11.5px;max-width:calc(100% - 28px)}.hp2-fade{height:84px}.scroll-cue{padding:7px 0 10px}}
+@media(prefers-reduced-motion:reduce){.scroll-cue svg{animation:none}}
+@media(max-width:700px){.frame-pill{bottom:18px;padding:10px 16px;font-size:11.5px;max-width:calc(100% - 32px)}.hp2-fade{height:84px}.scroll-cue{width:38px;height:38px;margin:18px auto 28px}}
 
 /* Case covers: one per screenful, the case's own first page, nothing else. */
 .case-covers{display:flex;flex-direction:column;gap:10px;padding:26px 0 10px}
