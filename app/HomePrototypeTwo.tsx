@@ -2,15 +2,18 @@
 import {useRef} from 'react';
 
 /* The landing opens on this: the artifact itself, running, filling the first
-   screen under the one line that says whose it is. The frame mounts on load
-   because it is the first thing an interviewer sees, so it has to be live
-   without a click; the full-screen route stays for the deep look. */
+   screen under the line that says whose it is. The frame mounts on load
+   because an interviewer must see it live without a click; the caption says
+   whose work it is and where the full-screen route lives. */
 export default function HomePrototypeTwo() {
   const box = useRef<HTMLDivElement>(null);
   return (
     <section className="home-proto2" id="houzecheck" aria-label="Houzecheck survey concept prototype">
-      <div className="hp2-bar">
-        <p>LIVE PROTOTYPE · HOUZECHECK · CONCEPT, SAMPLE DATA, NOT AFFILIATED</p>
+      <div className="hp2-cap">
+        <p>
+          <b>Live prototype</b> — a RICS home survey guide I designed and built for Houzecheck.
+          <span className="hp2-long"> Concept, sample data, not affiliated.</span>
+        </p>
         <div>
           <a href="/houzecheck">What it is ↗</a>
           <a href="/prototype/houzecheck/" target="_blank" rel="noopener noreferrer">

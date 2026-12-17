@@ -18,5 +18,32 @@
     <link rel="stylesheet" crossorigin href="/prototype/houzecheck/assets/index-ZRfGdy_Y.css">
   </head>
   <body>
-    <div id="root"></div></body>
+    <div id="root"></div>
+<script>
+  /* The hero video is 4.5MB. Show its poster first, and only fetch and play it
+     when it is actually on screen and the connection is not metered or slow. */
+  (function () {
+    var c = navigator.connection || {};
+    var light = !(c.saveData || /(^|-)2g$|(^|-)3g$/.test(c.effectiveType || ''));
+    function attach(v) {
+      if (v.dataset.hp2 === '1') return;
+      v.dataset.hp2 = '1';
+      if (!light) { v.controls = true; return; }
+      if (!('IntersectionObserver' in window)) { v.play().catch(function () { }); return; }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { v.play().catch(function () { }); }
+          else { v.pause(); }
+        });
+      }, {threshold: 0.3});
+      io.observe(v);
+    }
+    var mo = new MutationObserver(function () {
+      var v = document.querySelector('video[data-hero-video]');
+      if (v) { attach(v); mo.disconnect(); }
+    });
+    mo.observe(document.documentElement, {childList: true, subtree: true});
+  })();
+</script>
+  </body>
 </html>
