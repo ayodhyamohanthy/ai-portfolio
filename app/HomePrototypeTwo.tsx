@@ -1,39 +1,16 @@
 'use client';
-import {useEffect, useRef, useState} from 'react';
+import {useRef} from 'react';
 
-/* Prototype 02 sits on the landing under the first prototype, the same way:
-   the artifact itself filling the screen, with the full-screen route still
-   there. The frame only mounts as the reader approaches it, so the landing
-   keeps a light first paint and the section never shows a dead frame: until
-   it mounts the placeholder carries the same label and the same link. */
+/* The landing opens on this: the artifact itself, running, filling the first
+   screen under the one line that says whose it is. The frame mounts on load
+   because it is the first thing an interviewer sees, so it has to be live
+   without a click; the full-screen route stays for the deep look. */
 export default function HomePrototypeTwo() {
   const box = useRef<HTMLDivElement>(null);
-  const [live, setLive] = useState(false);
-
-  useEffect(() => {
-    const el = box.current;
-    if (!el || live) return;
-    if (!('IntersectionObserver' in window)) {
-      setLive(true);
-      return;
-    }
-    const io = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          io.disconnect();
-          setLive(true);
-        }
-      },
-      {rootMargin: '600px'}
-    );
-    io.observe(el);
-    return () => io.disconnect();
-  }, [live]);
-
   return (
     <section className="home-proto2" id="houzecheck" aria-label="Houzecheck survey concept prototype">
       <div className="hp2-bar">
-        <p>PROTOTYPE 02 · CONCEPT · SAMPLE DATA · NOT AFFILIATED WITH HOUZECHECK</p>
+        <p>LIVE PROTOTYPE · HOUZECHECK · CONCEPT, SAMPLE DATA, NOT AFFILIATED</p>
         <div>
           <a href="/houzecheck">What it is ↗</a>
           <a href="/prototype/houzecheck/" target="_blank" rel="noopener noreferrer">
@@ -42,17 +19,11 @@ export default function HomePrototypeTwo() {
         </div>
       </div>
       <div className="hp2-frame" ref={box}>
-        {live ? (
-          <iframe
-            src="/prototype/houzecheck/"
-            title="Houzecheck survey concept prototype by Ayodhya Mohanthy"
-          />
-        ) : (
-          <div className="hp2-placeholder">
-            <span>Houzecheck: choosing a home survey, from the buyer&apos;s side.</span>
-            <a href="/prototype/houzecheck/">Open it full screen ↗</a>
-          </div>
-        )}
+        <iframe
+          src="/prototype/houzecheck/"
+          title="Houzecheck survey concept prototype by Ayodhya Mohanthy"
+          loading="eager"
+        />
       </div>
     </section>
   );
