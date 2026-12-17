@@ -55,7 +55,6 @@ export default function HomePrototypeSci() {
           <iframe
             src="/prototype/"
             title="SciSpace research workspace concept prototype by Ayodhya Mohanthy"
-            loading="lazy"
           />
         ) : (
           <p className="hp2-placeholder">The SciSpace prototype loads here as you reach it.</p>
