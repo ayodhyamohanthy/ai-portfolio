@@ -45,6 +45,8 @@ const css = `
 .sprint-playbook>div>*{border-right:0;padding:6px 14px}
 }
 @media(max-width:520px){.sprint-strip{grid-template-columns:1fr}}
+@media(max-width:760px){.native-case-rail{min-height:auto;padding-bottom:26px}}
+
 `;
 
 export const metadata = {
