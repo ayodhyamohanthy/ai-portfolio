@@ -160,8 +160,8 @@ export default function SkipwaitSprintCase() {
             </div>
           </div>
           <Image
-            src="/cases/skipwait/sprint/safety-1440.png"
-            alt="The live Skipwait safety page at 1440 pixels"
+            src="/cases/skipwait/sprint/home-hero.png"
+            alt="The live Skipwait landing page at 1440 pixels, headline reading Get referred by people who work at the company you want to join"
             width={1440}
             height={1000}
             priority
@@ -456,13 +456,26 @@ export default function SkipwaitSprintCase() {
             <p>FROM THE PROTOTYPE · LIVE PRODUCT · 1440 AND 390</p>
             <h2>What is actually running.</h2>
             <p>
-              Four captures from <a href="https://skipwait.me" target="_blank" rel="noopener noreferrer">skipwait.me</a>{' '}
-              on 18 December 2026. Desktop at 1440, phone at 390. No mockups, no composed frames.
-              One screen is missing on purpose: the landing page rotates a company wordmark into
-              &ldquo;Get referred by people who work at&hellip;&rdquo; while no sampled company has a
-              verified referrer, so it is left out until that claim is true.
+              Four captures from <a href="https://skipwait.me" target="_blank" rel="noopener noreferrer">skipwait.me</a>,
+              taken on 18 and 19 December 2026: the landing page at 1440 and at 390, a company page
+              with its empty state, and the directory at phone width. No mockups, no composed frames.
+              The landing page is the one re-captured after the hero fix, so it shows the neutral
+              headline rather than a rotating company name.
             </p>
           </div>
+          <figure>
+            <Image
+              src="/cases/skipwait/sprint/landing-full-1440.png"
+              alt="The live Skipwait landing page at 1440 pixels, headline reading Get referred by people who work at the company you want to join"
+              width={1440}
+              height={2225}
+            />
+            <figcaption>
+              <b>The landing page, re-captured on 19 December.</b> The headline reads the neutral
+              text, the company logos are marked illustrative, and no wordmark rotates into the
+              sentence while no sampled company has a verified referrer.
+            </figcaption>
+          </figure>
           <figure>
             <Image
               src="/cases/skipwait/sprint/wipro-1440.png"
@@ -473,6 +486,18 @@ export default function SkipwaitSprintCase() {
             <figcaption>
               <b>The honest empty state.</b> A real company page on 18 December: no listed jobs from
               the latest careers check, a retry, and a referral path that still works.
+            </figcaption>
+          </figure>
+          <figure className="phone-shot">
+            <Image
+              src="/cases/skipwait/sprint/landing-390.png"
+              alt="The Skipwait landing page at 390 pixels wide, headline reading Get referred by people who work at the company you want to join"
+              width={390}
+              height={844}
+            />
+            <figcaption>
+              <b>Phone, 390.</b> The same neutral headline at phone width, with the logos marked
+              illustrative underneath.
             </figcaption>
           </figure>
           <figure className="phone-shot">
@@ -798,9 +823,10 @@ export default function SkipwaitSprintCase() {
 
         <Section n="09 · THE PLAYBOOK, RUN AGAINST THIS PRODUCT" title="A record of what changed, not a promise.">
           <p>
-            These are the rules from the firms above, run against the live product. The column that
-            matters is the last two: what changed, and the proof it changed. They stay empty until
-            the audit reports, because a table of intentions is not evidence.
+            These are the rules from the firms above, run against the live product on 19 December
+            2026. Three failed. Two already held. One defect the audit found is closed, and its row
+            carries the commit and the live response that prove it. The failing rows say plainly
+            that nothing changed, because there was nothing there to change yet.
           </p>
           <div className="sprint-playbook">
             <div className="head">
@@ -814,17 +840,24 @@ export default function SkipwaitSprintCase() {
                 <div>
                   <b>{r.firm}</b>
                   <strong>{r.rule}</strong>
-                  <p>“{r.words}”</p>
-                  <a href={r.source} target="_blank" rel="noopener noreferrer">
-                    {r.sourceLabel} ↗
-                  </a>
+                  {r.words ? <p>“{r.words}”</p> : null}
+                  {r.source ? (
+                    <a href={r.source} target="_blank" rel="noopener noreferrer">
+                      {r.sourceLabel} ↗
+                    </a>
+                  ) : null}
                 </div>
                 <span>{r.before}</span>
-                <span className="pending">{r.changed || 'Audit running'}</span>
-                <span className="pending">{r.proof || 'Audit running'}</span>
+                <span className={r.open ? 'pending' : undefined}>{r.changed}</span>
+                <span>{r.proof}</span>
               </div>
             ))}
           </div>
+          <p>
+            Still open, and not counted as progress: no conversation with a seeker or a referrer has
+            been recorded, supply is still one person sending messages by hand, and nothing beyond
+            the feedback inbox is measured. Those are the three this audit failed.
+          </p>
         </Section>
 
         <Section n="10 · WHAT THE FIVE DAYS HIDE" title="What a week would have caught that four months did not.">
