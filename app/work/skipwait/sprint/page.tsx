@@ -160,8 +160,8 @@ export default function SkipwaitSprintCase() {
             </div>
           </div>
           <Image
-            src="/cases/skipwait/sprint/home-hero.png"
-            alt="The live Skipwait landing page at 1440 pixels"
+            src="/cases/skipwait/sprint/safety-1440.png"
+            alt="The live Skipwait safety page at 1440 pixels"
             width={1440}
             height={1000}
             priority
@@ -458,6 +458,9 @@ export default function SkipwaitSprintCase() {
             <p>
               Four captures from <a href="https://skipwait.me" target="_blank" rel="noopener noreferrer">skipwait.me</a>{' '}
               on 18 December 2026. Desktop at 1440, phone at 390. No mockups, no composed frames.
+              One screen is missing on purpose: the landing page rotates a company wordmark into
+              &ldquo;Get referred by people who work at&hellip;&rdquo; while no sampled company has a
+              verified referrer, so it is left out until that claim is true.
             </p>
           </div>
           <figure>
@@ -474,14 +477,14 @@ export default function SkipwaitSprintCase() {
           </figure>
           <figure className="phone-shot">
             <Image
-              src="/cases/skipwait/sprint/home-390.png"
-              alt="The Skipwait landing page at 390 pixels wide"
+              src="/cases/skipwait/sprint/explore-390.png"
+              alt="The Skipwait company directory at 390 pixels wide"
               width={390}
-              height={3748}
+              height={844}
             />
             <figcaption>
-              <b>Phone, 390.</b> The same landing page at phone width, where most of this product
-              will be used.
+              <b>Phone, 390.</b> The directory at phone width, where most of this product will be
+              used.
             </figcaption>
           </figure>
         </section>
