@@ -1,7 +1,7 @@
 'use client';
 import {useEffect} from 'react';
 
-/* The landing is a sequence: the Houzecheck prototype, then the case block,
+/* The landing is a sequence: the home-surveying prototype, then the case block,
    which shows one case study at a time. Each block starts at a screen boundary,
    so a step of the scroll brings the next one whole. This only finishes a stop the reader was already
    close to (within about a quarter of a screen) and never inside the process

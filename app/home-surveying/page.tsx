@@ -1,9 +1,10 @@
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'Houzecheck: a home survey concept prototype | Ayodhya Mohanthy',
+  title: 'Home surveying: a home survey concept prototype | Ayodhya Mohanthy',
   description:
-    'An independent redesign concept for buying a UK home survey: describe the home, check the details the guide picked up, then read a sample Level 3 report in plain English. Concept prototype, sample data, not affiliated with Houzecheck.',
+    'An independent concept for buying a UK home survey: describe the home, check the details the guide picked up, then read a sample Level 3 report in plain English. Concept prototype, sample data, independent of any survey provider.',
+  robots: { index: false, follow: false },
 };
 
 const inside: [string, string][] = [
@@ -25,11 +26,11 @@ const inside: [string, string][] = [
   ],
 ];
 
-export default function Houzecheck() {
+export default function HomeSurveying() {
   return (
     <main className="anp">
       <header className="process-hero">
-        <p className="eyebrow">CONCEPT PROTOTYPE · HOME SURVEYS · NOT AFFILIATED WITH HOUZECHECK</p>
+        <p className="eyebrow">CONCEPT PROTOTYPE · HOME SURVEYS · INDEPENDENT CONCEPT</p>
         <h1>Know what you&apos;re buying, before you book a survey.</h1>
         <p className="lede">
           A buyer choosing a RICS home survey has to work out which level they need, what it costs and what the
@@ -40,12 +41,12 @@ export default function Houzecheck() {
         <div className="chips">
           <span>Concept prototype</span>
           <span>Sample data, simulated guidance</span>
-          <span>Not affiliated with Houzecheck</span>
+          <span>Independent of any survey provider</span>
           <span>Built with an AI coding agent, directed by me</span>
         </div>
         <p style={{ display: 'flex', gap: 14, flexWrap: 'wrap', alignItems: 'center', margin: '30px 0 0' }}>
           <a
-            href="/prototype/houzecheck/"
+            href="/prototype/home-surveying/"
             style={{
               display: 'inline-flex',
               alignItems: 'center',
@@ -62,7 +63,7 @@ export default function Houzecheck() {
           >
             Open the prototype full screen ↗
           </a>
-          <a href="/prototype/houzecheck/design-process/">The design process inside it ↗</a>
+          <a href="/prototype/home-surveying/design-process/">The design process inside it ↗</a>
         </p>
       </header>
 
@@ -78,10 +79,10 @@ export default function Houzecheck() {
 
       <p className="anp-note">
         Concept prototype, built as an independent exercise: the AI guidance, estimates and bookings are simulated,
-        nothing is submitted to Houzecheck and no personal data is stored. Public pages were reviewed in December
-        2026, so prices and ratings inside are snapshots, not service guarantees, and there were no primary buyer
-        interviews or internal analytics to work from. AI helped me explore and build it; it did not interview a
-        buyer or inspect a home. Back to{' '}
+        nothing is submitted to any survey provider and no personal data is stored. Public pages were reviewed in
+        December 2026, so prices and ratings inside are snapshots, not service guarantees, and there were no primary
+        buyer interviews or internal analytics to work from. AI helped me explore and build it; it did not interview
+        a buyer or inspect a home. Back to{' '}
         <Link href="/">the portfolio</Link>.
       </p>
     </main>

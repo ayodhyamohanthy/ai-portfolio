@@ -1526,7 +1526,7 @@ button.gu-btn{cursor:pointer}
   .hp2-cap a{font-size:10px}
 }
 
-/* One screen per step. Houzecheck, then SciSpace, then each published case,
+/* One screen per step. Home surveying, then SciSpace, then each published case,
    then the process record. Proximity snapping keeps the steps aligned without
    trapping the longer blocks below, which have no snap point of their own. */
 html:has(.landing-first){scroll-snap-type:y proximity}

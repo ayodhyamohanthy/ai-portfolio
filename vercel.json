@@ -19,12 +19,96 @@
       "source": "/work/orbit/",
       "destination": "/work/ai-interface-exploration",
       "permanent": true
+    },
+    {
+      "source": "/houzecheck",
+      "destination": "/home-surveying",
+      "permanent": true
+    },
+    {
+      "source": "/houzecheck/",
+      "destination": "/home-surveying",
+      "permanent": true
+    },
+    {
+      "source": "/prototype/houzecheck",
+      "destination": "/prototype/home-surveying/",
+      "permanent": true
+    },
+    {
+      "source": "/prototype/houzecheck/",
+      "destination": "/prototype/home-surveying/",
+      "permanent": true
+    },
+    {
+      "source": "/prototype/houzecheck/:path*",
+      "destination": "/prototype/home-surveying/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/go/provider-home",
+      "destination": "https://www.houzecheck.com/",
+      "permanent": false
+    },
+    {
+      "source": "/go/provider-booking",
+      "destination": "https://www.houzecheck.com/book",
+      "permanent": false
+    },
+    {
+      "source": "/go/provider-level-2",
+      "destination": "https://www.houzecheck.com/rics-home-buyer-survey",
+      "permanent": false
+    },
+    {
+      "source": "/go/provider-level-3",
+      "destination": "https://www.houzecheck.com/rics-level-3-survey",
+      "permanent": false
+    },
+    {
+      "source": "/go/provider-valuation",
+      "destination": "https://www.houzecheck.com/rics-valuation",
+      "permanent": false
+    },
+    {
+      "source": "/go/provider-reviews",
+      "destination": "https://uk.trustpilot.com/review/houzecheck.com",
+      "permanent": false
     }
   ],
   "rewrites": [
     {
-      "source": "/prototype/houzecheck/:path*",
-      "destination": "/prototype/houzecheck/index.html"
+      "source": "/prototype/home-surveying/:path*",
+      "destination": "/prototype/home-surveying/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/home-surveying",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/home-surveying/",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/prototype/home-surveying/:path*",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
     }
   ]
 }

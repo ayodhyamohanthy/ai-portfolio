@@ -10,38 +10,38 @@
    where timers are throttled; a screener must never meet a blank frame. */
 export default function HomePrototypeTwo() {
   return (
-    <section className="home-proto2" id="houzecheck" aria-label="Houzecheck survey concept prototype">
+    <section className="home-proto2" id="home-surveying" aria-label="Home surveying concept prototype">
       <div className="hp2-cap">
         <p>
           <b>Live prototype</b>
           <span className="hp2-full">
             {' '}
-            — a RICS home survey guide I designed and built for Houzecheck. Concept, sample data,
-            not affiliated.
+            — a RICS home survey guide concept I designed and built. Concept, sample data,
+            independent of any provider.
           </span>
-          <span className="hp2-short"> — Houzecheck</span>
+          <span className="hp2-short"> — Home surveying</span>
         </p>
         <div className="hp2-actions">
-          <a className="hp2-quiet" href="/houzecheck">
+          <a className="hp2-quiet" href="/home-surveying">
             What it is ↗
           </a>
-          <a className="hp2-open" href="/prototype/houzecheck/" target="_blank" rel="noopener noreferrer">
+          <a className="hp2-open" href="/prototype/home-surveying/" target="_blank" rel="noopener noreferrer">
             Open full screen ↗
           </a>
         </div>
       </div>
       <div className="hp2-frame">
         <iframe
-          src="/prototype/houzecheck/"
-          title="Houzecheck survey concept prototype by Ayodhya Mohanthy"
+          src="/prototype/home-surveying/"
+          title="Home surveying concept prototype by Ayodhya Mohanthy"
           loading="eager"
         />
         <a
           className="frame-hit"
-          href="/prototype/houzecheck/"
+          href="/prototype/home-surveying/"
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="Open the Houzecheck prototype in a new tab"
+          aria-label="Open the home surveying prototype in a new tab"
         />
       </div>
     </section>
