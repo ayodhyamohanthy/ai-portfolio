@@ -534,7 +534,7 @@
 .pg2-close h2{font-size:clamp(44px,7vw,96px);line-height:.96;font-weight:600;letter-spacing:-.02em;margin:0 0 30px}
 .pg2-close p{font-size:clamp(16px,1.4vw,19px);line-height:1.65;max-width:640px;color:#3d3a33}
 .pg2-close p a{text-decoration:underline;text-underline-offset:3px}
-.pg2-back{display:inline-block;margin-top:36px;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:12px;letter-spacing:.1em;background:#141414;color:var(--lime);border-radius:99px;padding:14px 26px;text-decoration:none}
+.pg2 .pg2-back{display:inline-block;margin-top:36px;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:12px;letter-spacing:.1em;background:#141414;color:var(--lime);border-radius:99px;padding:14px 26px;text-decoration:none}
 .pg2-footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:26px 4vw;border-top:1px solid #ddd6c7;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:10px;letter-spacing:.08em;color:#8a8577}
 @media (max-width:640px){
 .pg2-nav>div{gap:10px;font-size:10px}
