@@ -122,7 +122,11 @@ ${lines.join(',\n')}
 }
 
 const to = todayInIST();
-const year = Number(to.slice(0, 4));
+/* August of the current year until August arrives; from then on, this year's August.
+   Without this the graph is empty every January, because Aug 1 of the new year is
+   still in the future. */
+let year = Number(to.slice(0, 4));
+if (`${year}-08-01` > to) year -= 1;
 const from = `${year}-08-01`;
 
 try {
